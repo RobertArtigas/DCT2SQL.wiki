@@ -1,1 +1,1 @@
-# # Welcome to the DCT2SQL wiki!
+# Welcome to the DCT2SQL wiki!

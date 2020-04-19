@@ -2,7 +2,7 @@
 
 You better be creating a to do list for your conversion. Even with the list, you are going to miss something. If you miss something add it to your list. At the end of your process, when you have something in production, please send me your list. That way I can upgrade the original list with the improvements, and it can be printed at the start of a new conversion. 
 
-You have to start somewhere.
+You have to start somewhere. (Your mileage might vary)
 
 * Create To Do List
 * Make dictionary SQL ready

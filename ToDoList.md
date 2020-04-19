@@ -7,13 +7,17 @@ You have to start somewhere.
 * Create To Do List
 * Make dictionary SQL ready
   * Naming conventions
-    * Do you have any?
+    * Do you have any? Documented?
+    * table aliases
+    * keys: pkey, fkey, ukey, key
+    * table prefixes
   * Check dictionary for errors
     * Tables RASQL(NO) for no generation.
     * Tables with no keys
     * Tables with no primary keys 
   * Correct and cleanup dictionaries
     * external name attributes
+    * initial values
     * tabs, ...
     * wth
   * Adjust for reserved words

@@ -6,6 +6,8 @@ You have to start somewhere.
 
 * Create To Do List
 * Make dictionary SQL ready
+  * Naming conventions
+    * Do you have any?
   * Check dictionary for errors
     * Tables RASQL(NO) for no generation.
     * Tables with no keys

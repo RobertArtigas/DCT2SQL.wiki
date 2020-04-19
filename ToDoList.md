@@ -26,6 +26,8 @@ You have to start somewhere.
 * Create SQL DDL scripts
   * Create script for backend
     * Create table
+    * Create primary index
+    * Create trigger 
   * Test against backend
   * ...
 * Generate some data

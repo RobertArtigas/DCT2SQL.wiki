@@ -1,6 +1,8 @@
 # Introduction
 
-Greetings. If you are here, you are probably investigating how to convert from an ISAM type I/O access method to an SQL backend type I/O access method. So a congratulations is in order. The choice will provide many options for the future that will become more obvious as you interact with individuals and companies that have already done this.
+Greetings - 
+
+If you are here, you are probably investigating how to convert from an ISAM type I/O access method to an SQL backend type I/O access method. So a **Congratulations!** is in order. The choice will provide many options for the future that will become more obvious as you interact with individuals and companies that have already done this.
 
 Also, a small word about caution. You will need a bit of perseverance. This involves a lot of learning of new concepts, ideas, and techniques. You will have to do some thinking on how to restructure some of your application processes to be more efficient as you go along. There will trial and error, trial and success, and quite of **AHA!** moments (where a lightbulb goes on) where you realize that this will better done a slightly different way. This is quite normal for a conversion process of this kind. You will not know all the answers before you start, but you will get a functional system by the time you finish.
 
@@ -8,4 +10,4 @@ In every programming community there are folks that have done this at least once
 
 The **DCT2SQL** templates are just a set of tools created thru many years of doing these type of conversions in many environments. They are here to help in your process. They are continually being improved. And they are **FREE** of charge.
 
-There is no Silver Bullet and no Push Button Solution for a conversion. Work will be required!
+There is no _Silver Bullet_ and no _Push Button Solution_ for a conversion. Work will be required!

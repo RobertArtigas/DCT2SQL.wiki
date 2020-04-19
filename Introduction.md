@@ -10,4 +10,4 @@ In every programming community there are folks that have done this at least once
 
 The **DCT2SQL** templates are just a set of tools created thru many years of doing these type of conversions in many environments. They are here to help in your process. They are continually being improved. And they are **FREE** of charge.
 
-There is no _Silver Bullet_ and no _Push Button Solution_ for a conversion. Work will be required!
+There is **no** _Silver Bullet_ and **no** _Push Button Solution_ for a conversion. Work will be required!

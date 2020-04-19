@@ -1,6 +1,6 @@
 # Tools
 
-There are many tools that you are going to be using for your conversion. Here is a description of a few of then.
+There are many tools that you are going to be using for your conversion and how they can be of help.
 
 ## DCT2SQL
 ### Dictionary Validation

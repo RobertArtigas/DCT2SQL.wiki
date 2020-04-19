@@ -6,4 +6,6 @@ Also, a small word about caution. You will need a bit of perseverance. This invo
 
 In every programming community there are folks that have done this at least once that are willing to help you get thru this process. So enlist their help by asking questions. Some have done it more than once and recall what it sometimes took to get past some rather difficult problems. 
 
-There is no Silver Bullet and no Push Button Solution. Work will be required.
+The **DCT2SQL** templates are just a set of tools created thru many years of doing these type of conversions in many environments. They are here to help in your process. They are continually being improved. And they are **FREE** of charge.
+
+There is no Silver Bullet and no Push Button Solution for a conversion. Work will be required!

@@ -8,9 +8,10 @@ You have to start somewhere.
 * Make dictionary SQL ready
   * Naming conventions
     * Do you have any? Documented?
+    * table prefixes
     * table aliases
     * keys: pkey, fkey, ukey, key
-    * table prefixes
+    * relations: fromtable-totable
   * Check dictionary for errors
     * Tables RASQL(NO) for no generation.
     * Tables with no keys

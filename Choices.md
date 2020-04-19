@@ -16,9 +16,9 @@ Recall that while you have might experience in an IT background, your customers 
 
 You might want to ask yourself, if while doing this conversion from ISAM to SQL, you might want to start planning to also add a web or mobile device interface. You do not have to do it all at once. The SQL will at least allow you possibility to go that direction.
 
-Consider you short term, medium term, and long term goals and choices.
+Consider you short term, medium term, and long term; goals and choices.
 
-Please give yourself a path for growth.
+Please give yourself a possible path for growth.
 
 
 

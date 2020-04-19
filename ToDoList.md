@@ -16,7 +16,6 @@ Some text here...
 * Create SQL DDL scripts
   * Create script for backend
     * Create table
-  * Create script for backend
   * Test against backend
   * ...
 * Generate some data

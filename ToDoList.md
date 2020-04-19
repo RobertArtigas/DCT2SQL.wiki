@@ -29,4 +29,12 @@ You have to start somewhere.
   * Test against backend
   * ...
 * Generate some data
+  * Initial Values
 * Convert data
+  * ...
+* Testing conversion
+  * browse, form (CRUD)
+  * reports
+  * processes
+* ...
+

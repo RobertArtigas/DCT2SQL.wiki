@@ -13,10 +13,10 @@ Some text here...
   * Adjust for reserved words
   * ...
 * Create SQL DDL scripts
-  * For each table
-    * Create script for backend
-    * Test against backend
-    * ...
-      * create table
+  * Create script for backend
+    * Create table
+  * Create script for backend
+  * Test against backend
+  * ...
 * Generate some data
 * Convert data

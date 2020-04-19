@@ -12,3 +12,11 @@ Some text here...
     * wth
   * Adjust for reserved words
   * ...
+* Create SQL DDL scripts
+  * For each table
+    * Create script for backend
+    * Test against backend
+    * ...
+      * create table
+* Generate some data
+* Convert data

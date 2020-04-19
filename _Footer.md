@@ -1,1 +1,1 @@
-Copyright (c) Roberto Artigas - roberto.artigas.dev@gmail.com
+Copyright (c) 2020, Roberto Artigas, All rights reserved world wide. - roberto.artigas.dev@gmail.com

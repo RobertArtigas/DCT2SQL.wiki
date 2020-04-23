@@ -15,7 +15,11 @@ You have to start somewhere. (Your mileage might vary)
   * Check dictionary for errors
     * Tables RASQL(NO) for no generation.
     * Tables with no keys
-    * Tables with no primary keys 
+    * Tables with no primary keys
+  * Distributed Data Base
+    * Time stamp fields (ts, sts, dts)
+    * Encryption version identifier
+    * Global Unique Identifier (guid, uuid) 
   * Correct and cleanup dictionaries
     * external name attributes
     * initial values

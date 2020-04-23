@@ -21,9 +21,9 @@ You have to start somewhere. (Your mileage might vary)
     * Encryption version identifier
     * Global Unique Identifier (guid, uuid) 
   * Correct and cleanup dictionaries
-    * external name attributes
-    * initial values
-    * tabs, ...
+    * External name attributes
+    * Initial values
+    * Tab names (Data, Internal, ...)
     * ...
   * Adjust for reserved words
   * Validate and audit dictionary

@@ -7,7 +7,9 @@ You have to start somewhere. (Your mileage might vary)
 * Create To Do List
 * Make dictionary SQL ready
   * Naming conventions
-    * Do you have any? Documented?
+    * Do you have any? 
+    * Do you document?
+    * Disciplined process?
     * table prefixes
     * table aliases
     * keys: pkey, fkey, ukey, key
@@ -28,7 +30,8 @@ You have to start somewhere. (Your mileage might vary)
   * Adjust for reserved words
   * Validate and audit dictionary
     * ...
-  * ...
+  * What did I forget?
+  * What don't I know?
 * Create SQL DDL scripts
   * Create script for backend
     * Create table

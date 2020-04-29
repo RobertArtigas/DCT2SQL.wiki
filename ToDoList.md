@@ -22,6 +22,7 @@ You have to start somewhere. (Your mileage might vary)
     * Time stamp fields (ts, sts, dts)
     * Encryption version identifier
     * Global Unique Identifier (guid, uuid) 
+    * Data Sources (internal, external)
   * Correct and cleanup dictionaries
     * External name attributes
     * Initial values

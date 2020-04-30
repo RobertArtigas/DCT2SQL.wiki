@@ -16,6 +16,8 @@ You have to start somewhere. (Why, How, What)
     * System and User Security
     * Backup and Retention
     * Upgrade Strategy
+    * Training (IT, Users)
+    * Auditing and Balancing
     * Disaster Recovery
 * Create To do List
 * Make dictionary SQL ready
@@ -31,11 +33,14 @@ You have to start somewhere. (Why, How, What)
     * Tables RASQL(NO) for no generation.
     * Tables with no keys
     * Tables with no primary keys
+    * ...
   * Distributed Data Base
     * Time stamp fields (ts, sts, dts)
     * Encryption version identifier
     * Global Unique Identifier (guid, uuid) 
     * Data Sources (internal, external)
+    * Data Synchronization 
+    * Auditing and Balancing
   * Correct and cleanup dictionaries
     * External name attributes
     * Initial values
@@ -47,6 +52,7 @@ You have to start somewhere. (Why, How, What)
   * What did I forget?
   * What don't I know?
 * Create SQL DDL scripts
+  * Connection strings
   * Create script for backend
     * Create table
     * Create primary index

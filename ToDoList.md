@@ -1,6 +1,7 @@
 # To Do List
 
-Progress increases the complexity of problems. Advancement solves those problems. And the cycle repeats.
+Progress increases the complexity of problems. Advancement solves those problems. 
+And the cycle repeats.
 
 You better be creating a to do list for your conversion. Even with the list, you are going to miss something. If you miss something add it to your list. At the end of your process, when you have something in production, please send me your list with any improvements. I will upgrade as I get a chance. And that new list can be printed at the start of a new conversion. 
 

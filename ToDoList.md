@@ -8,6 +8,7 @@ You have to start somewhere. (Why, How, What)
   * Goals, Purpose, Motivation
   * What is the plus (benefits)
   * What is the minus (costs)
+  * Short term VS Long term
   * Considerations
     * Which SQL backend
     * Additional Complexity

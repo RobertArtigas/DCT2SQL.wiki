@@ -75,7 +75,6 @@ You have to start somewhere. (Why, How, What)
 * Periodic maintenance
 * ...
 
-Progress increases the complexity of the new problems. Advancement solves those complex new problems. 
-And the cycle repeats.
+Progress increases the complexity of the new problems. Advancement solves those complex new problems. This creates new progress. And the cycle repeats.
 
 

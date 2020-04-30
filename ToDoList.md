@@ -4,7 +4,16 @@ You better be creating a to do list for your conversion. Even with the list, you
 
 You have to start somewhere. (Your mileage might vary)
 
-* Create To Do List
+* Reasons for conversion
+  * Goals, Purpose, Motivation
+  * What is the plus (benefits)
+  * What is the minus (costs)
+  * Considerations
+    * Additional Complexity
+    * System and User Security
+    * Backup and Retention
+    * Upgrade Strategy
+* Create To do List
 * Make dictionary SQL ready
   * Naming conventions
     * Do you have any? 

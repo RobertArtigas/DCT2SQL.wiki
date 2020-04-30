@@ -58,5 +58,7 @@ You have to start somewhere. (Why, How, What)
   * browse, form (CRUD)
   * reports
   * processes
+* Production
+* Periodic maintenance
 * ...
 

@@ -14,6 +14,7 @@ You have to start somewhere. (Why, How, What)
     * System and User Security
     * Backup and Retention
     * Upgrade Strategy
+    * Disaster Recovery
 * Create To do List
 * Make dictionary SQL ready
   * Naming conventions

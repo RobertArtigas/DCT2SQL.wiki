@@ -15,6 +15,7 @@ You have to start somewhere. (Why, How, What)
     * Additional Complexity
     * System and User Security
     * Backup and Retention
+    * Deployment Strategy
     * Periodic Upgrade Strategy
     * Training (IT, Users)
     * Auditing and Balancing

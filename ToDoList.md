@@ -10,7 +10,7 @@ You have to start somewhere. (Why, How, What)
   * What is the minus (costs)
   * Short term VS Long term
   * Considerations
-    * Existing System (vs New System)
+    * Existing System
     * Which SQL backend
     * Additional Complexity
     * System and User Security

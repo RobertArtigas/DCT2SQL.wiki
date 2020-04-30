@@ -22,7 +22,7 @@ You have to start somewhere. (Why, How, What)
     * Auditing and Balancing
     * Disaster Recovery
 * Create to-do List
-* Have a conversion activity log
+* Conversion activity notebook
 * Make dictionary SQL ready
   * Naming conventions
     * Do you have any? 

@@ -18,6 +18,7 @@ You have to start somewhere. (Why, How, What)
     * Backup and Retention
     * Deployment Strategy
     * Periodic Upgrade Strategy
+    * Process Automation
     * Training (IT, Users)
     * Auditing and Balancing
     * Disaster Recovery

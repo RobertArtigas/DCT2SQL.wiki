@@ -21,6 +21,7 @@ You have to start somewhere. (Why, How, What)
     * Auditing and Balancing
     * Disaster Recovery
 * Create To do List
+* Have an activity log
 * Make dictionary SQL ready
   * Naming conventions
     * Do you have any? 

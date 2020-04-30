@@ -20,8 +20,8 @@ You have to start somewhere. (Why, How, What)
     * Training (IT, Users)
     * Auditing and Balancing
     * Disaster Recovery
-* Create To do List
-* Have an activity log
+* Create to-do List
+* Have a conversion activity log
 * Make dictionary SQL ready
   * Naming conventions
     * Do you have any? 

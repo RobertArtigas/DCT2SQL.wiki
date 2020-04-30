@@ -9,6 +9,7 @@ You have to start somewhere. (Why, How, What)
   * What is the plus (benefits)
   * What is the minus (costs)
   * Considerations
+    * Which SQL backend
     * Additional Complexity
     * System and User Security
     * Backup and Retention

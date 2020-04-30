@@ -12,6 +12,7 @@ You have to start somewhere. (Why, How, What)
   * Considerations
     * Existing System
     * Which SQL backend
+    * Operations Environment
     * Additional Complexity
     * System and User Security
     * Backup and Retention

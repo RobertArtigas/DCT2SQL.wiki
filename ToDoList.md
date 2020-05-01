@@ -10,6 +10,7 @@ You have to start somewhere. (Why, How, What)
   * What is the minus (costs)
   * Short term VS Long term
   * Considerations
+    * Customers, Clients
     * Existing System
     * Which SQL backend
     * Operations Environment

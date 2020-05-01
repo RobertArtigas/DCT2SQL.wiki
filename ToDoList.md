@@ -9,20 +9,20 @@ You have to start somewhere. (Why, How, What)
   * What is the plus (benefits)
   * What is the minus (costs)
   * Short term VS Long term
-  * Considerations
-    * Customers, Clients
-    * Existing System
-    * Which SQL backend
-    * Operations Environment
-    * Additional Complexity
-    * System and User Security
-    * Backup and Retention
-    * Deployment Ease
-    * Periodic System Upgrade
-    * Process Automation
-    * Training (IT, Users)
-    * Auditing and Balancing
-    * Disaster Recovery
+* Conversion Considerations
+  * Customers, Clients
+  * Existing System
+  * Which SQL backend
+  * Operations Environment
+  * Additional Complexity
+  * System and User Security
+  * Backup and Retention
+  * Deployment Ease
+  * Periodic System Upgrade
+  * Process Automation
+  * Training (IT, Users)
+  * Auditing and Balancing
+  * Disaster Recovery
 * Create to-do List
 * Conversion activity notebook
 * Make dictionary SQL ready

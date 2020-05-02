@@ -53,7 +53,10 @@ You have to start somewhere. (Why, How, What)
     * ...
   * Adjust for reserved words
   * Validate and audit dictionary
-    * ...
+    * DCT2SQL: GUID
+    * DCT2SQL: FILE
+    * DCT2SQL: PREFIX
+    * DCT2SQL: DLO
   * What did I forget?
   * What don't I know?
 * Create SQL DDL scripts

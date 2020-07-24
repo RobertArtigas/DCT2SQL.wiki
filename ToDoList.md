@@ -112,6 +112,12 @@ You have to start somewhere. (Why, How, What)
   * reports
   * processes
   * RECALL: hot fields in browse and processes
+  * Resetting table and sequences while testing (PostgreSQL)
+    * TRUNCATE define.tablename CASCADE;
+    * DROP SEQUENCE IF EXISTS define.tablename_seq CASCADE;
+    * CREATE SEQUENCE define.tablename_seq INCREMENT 1 START 1 MINVALUE 1 MAXVALUE 9223372036854775807 CACHE 1;
+    * ALTER TABLE define.tablename ALTER COLUMN sysid SET DEFAULT NEXTVAL('define.tablename_seq');
+    * SELECT last_value AS tablename_seq FROM define.tablename_seq;
 * Production
 * Periodic maintenance
 * ...

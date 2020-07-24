@@ -1,6 +1,6 @@
 # To Do List
 
-You better be creating a to do list for your conversion. Even with the list, you are going to miss something. If you miss something add it to your list. At the end of your process, when you have something in production, please send me your list with any improvements. I will upgrade as I get a chance. And that new list can be printed at the start of a new conversion. 
+You better be creating a to-do list for your conversion. Even with the list, you are going to miss something. If you miss something add it to your list. At the end of your process, when you have something in production, please send me your list with any improvements. I will upgrade as I get a chance. And that new list can be printed at the start of a new conversion. 
 
 You have to start somewhere. (Why, How, What)
 
@@ -44,7 +44,7 @@ You have to start somewhere. (Why, How, What)
     * External name attributes
     * Initial values
     * Tab names (Data, Internal, ...)
-    * MEMO, BLOB can cause problems 
+    * MEMO, BLOB might cause problems 
     * ...
   * Adjust for reserved words  
     * SQL backends and Clarion
@@ -72,6 +72,7 @@ You have to start somewhere. (Why, How, What)
     * /AUTOINC options on drivers
     * Table options ???
     * Field options ???
+    * Side by side testing items.
 
   * Distributed Data Base
     * Time stamp fields (ts, sts, dts)
@@ -98,8 +99,14 @@ You have to start somewhere. (Why, How, What)
   * Write query to read the last ID and update sequence
 * Testing conversion (TestODBC)
   * browse, form (CRUD)
+    * Insert record (1). Save. Make changes. Save.
+    * Insert record (2). Save.
+    * Delete record (2). Gone!
+    * Insert record (3). Save.
+    * Browse should show ID 1 and 3.
   * reports
   * processes
+  * RECALL: hot fields in browse and processes
 * Production
 * Periodic maintenance
 * ...

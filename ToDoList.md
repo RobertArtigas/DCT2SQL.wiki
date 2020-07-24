@@ -38,7 +38,41 @@ You have to start somewhere. (Why, How, What)
     * Tables RASQL(NO) for no generation.
     * Tables with no keys
     * Tables with no primary keys
+    * GLOBAL: Duplicate keys
     * ...
+  * Correct and cleanup dictionaries
+    * External name attributes
+    * Initial values
+    * Tab names (Data, Internal, ...)
+    * MEMO, BLOB can cause problems 
+    * ...
+  * Adjust for reserved words  
+    * SQL backends and Clarion
+  * DCT2SQL: Useful options
+    * Add "_" add the end of reserved word
+    * Add table prefix to identifiers
+    * Add "quotes" around the identifiers
+    * Make identifiers all lower case
+    * Do not change LONG to DATE/TIME
+  * Validate and audit dictionary
+    * DCT2SQL: GUID
+    * DCT2SQL: FILE
+    * DCT2SQL: PREFIX
+    * DCT2SQL: DLO
+    * DCT2SQL: RESERVED
+    * DCT2SQL: DUPKEYS
+    * DCT2SQL: XREF FIELDS
+    * DCT2SQL: XREF KEYS
+  * What did I forget?
+  * What don't I know?
+  * Create TestODBC program
+  * Refactor ISAM dictionary
+
+  * Non-Distributed Data Base
+    * /AUTOINC options on drivers
+    * Table options ???
+    * Field options ???
+
   * Distributed Data Base
     * Time stamp fields (ts, sts, dts)
     * Encryption version identifier
@@ -46,19 +80,7 @@ You have to start somewhere. (Why, How, What)
     * Data Sources (internal, external)
     * Data Synchronization 
     * Auditing and Balancing
-  * Correct and cleanup dictionaries
-    * External name attributes
-    * Initial values
-    * Tab names (Data, Internal, ...)
-    * ...
-  * Adjust for reserved words
-  * Validate and audit dictionary
-    * DCT2SQL: GUID
-    * DCT2SQL: FILE
-    * DCT2SQL: PREFIX
-    * DCT2SQL: DLO
-  * What did I forget?
-  * What don't I know?
+
 * Create SQL DDL scripts
   * Connection strings
   * Create script for backend
@@ -70,9 +92,11 @@ You have to start somewhere. (Why, How, What)
   * ...
 * Generate some data
   * Initial Values
-* Convert data
-  * ...
-* Testing conversion
+* Convert data from ISAM to SQL
+  * Write CSV output program for each table
+  * Write SQL load query for each table
+  * Write query to read the last ID and update sequence
+* Testing conversion (TestODBC)
   * browse, form (CRUD)
   * reports
   * processes

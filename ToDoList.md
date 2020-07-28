@@ -120,17 +120,19 @@ You have to start somewhere. (Why, How, What)
     * SELECT last_value AS tablename_seq FROM define.tablename_seq;
 
 * Day-to-Day Production
-  * Automation
+  * DO Automation
 * Periodic maintenance
-  * Automation
+  * DO Automation
 * Development Changes
-  * Automation
+  * DO Automation
 * Planned Obsolescence 
   * I brought you into the world, I can take you out.
-  * Getting the DATA out of prison.
+  * It's my life, you are just here for the ride.
+  * Get the DATA out of solitary confinement.
 
 * What were the Conversion Results
   * IF it hurts, THEN do it again.
+  * FORGET the pain, KEEP the knowledge.
   * DCT2SQL: It's Alive!
 
 **Progress increases the complexity of the new problems. Advancement solves those complex new problems. This creates new progress. And the cycle repeats.**

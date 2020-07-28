@@ -125,13 +125,14 @@ You have to start somewhere. (Why, How, What)
   * Automation
 * Development Changes
   * Automation
-* Planned Obsolescence
-  * Getting the DATA out
+* Planned Obsolescence 
+  * I brought you into the world, I can take you out.
+  * Getting the DATA out of prison.
 
 * What were the Conversion Results
   * IF it hurts, THEN do it again.
-  * It's Alive: DCT2SQL
+  * DCT2SQL: It's Alive!
 
-Progress increases the complexity of the new problems. Advancement solves those complex new problems. This creates new progress. And the cycle repeats.
+**Progress increases the complexity of the new problems. Advancement solves those complex new problems. This creates new progress. And the cycle repeats.**
 
 

@@ -125,10 +125,12 @@ You have to start somewhere. (Why, How, What)
   * DO Automation
 * Development Changes
   * DO Automation
+
 * Planned Obsolescence 
   * I brought you into the world, I can take you out.
   * It's my life, you are just here for the ride.
-  * Get the DATA out of solitary confinement.
+  * Get your DATA out of the gutter.
+  * Get your DATA out solitary confinement.
 
 * What were the Conversion Results
   * IF it hurts, THEN do it again.

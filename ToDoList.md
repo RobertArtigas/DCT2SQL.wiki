@@ -128,7 +128,7 @@ You have to start somewhere. (Why, How, What)
 
 * Planned Obsolescence 
   * I brought you into the world, I can take you out.
-  * It's my life, you are just here for the ride.
+  * It's my DATA, you are just here for the ride.
   * Get your DATA out of the gutter.
   * Get your DATA out solitary confinement.
 

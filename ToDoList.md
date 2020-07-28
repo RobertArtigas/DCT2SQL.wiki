@@ -134,7 +134,7 @@ You have to start somewhere. (Why, How, What)
 
 * What were the Conversion Results
   * IF it hurts, THEN do it again.
-  * FORGET the pain, KEEP the knowledge.
+  * FORGET the pain, RECALL the knowledge.
   * DCT2SQL: It's Alive!
 
 **Progress increases the complexity of the new problems. Advancement solves those complex new problems. This creates new progress. And the cycle repeats.**

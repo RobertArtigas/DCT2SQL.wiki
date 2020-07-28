@@ -118,9 +118,19 @@ You have to start somewhere. (Why, How, What)
     * CREATE SEQUENCE define.tablename_seq INCREMENT 1 START 1 MINVALUE 1 MAXVALUE 9223372036854775807 CACHE 1;
     * ALTER TABLE define.tablename ALTER COLUMN sysid SET DEFAULT NEXTVAL('define.tablename_seq');
     * SELECT last_value AS tablename_seq FROM define.tablename_seq;
-* Production
+
+* Day-to-Day Production
+  * Automation
 * Periodic maintenance
-* ...
+  * Automation
+* Development Changes
+  * Automation
+* Planned Obsolescence
+  * Getting the DATA out
+
+* What were the Conversion Results
+  * IF it hurts, THEN do it again.
+  * It's Alive: DCT2SQL
 
 Progress increases the complexity of the new problems. Advancement solves those complex new problems. This creates new progress. And the cycle repeats.
 

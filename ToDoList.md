@@ -120,11 +120,11 @@ You have to start somewhere. (Why, How, What)
     * SELECT last_value AS tablename_seq FROM define.tablename_seq;
 
 * Day-to-Day Production
-  * DO Automation (Never send a human to do a machine's job)
+  * DO Automation or Self-Service (Never send a human to do a machine's job)
 * Periodic maintenance
-  * DO Automation (Never send a human to do a machine's job)
+  * DO Automation or Self-Service (Never send a human to do a machine's job)
 * Development Changes
-  * DO Automation (Never send a human to do a machine's job)
+  * DO Automation or Self-Service (Never send a human to do a machine's job)
 
 * Planned Obsolescence 
   * I brought you into the world, I can take you out.

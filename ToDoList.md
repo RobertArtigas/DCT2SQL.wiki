@@ -125,6 +125,10 @@ You have to start somewhere. (Why, How, What)
     * ALTER TABLE define.tablename ALTER COLUMN sysid SET DEFAULT NEXTVAL('define.tablename_seq');
     * SELECT last_value AS tablename_seq FROM define.tablename_seq;
 
+* The DEMO test
+  * Developers: Process maintainability and quality. 
+  * CEO,CFO,CTO: Meeting business goals.
+
 * Day-to-Day Production
   * DO Automation or Self-Service (Never send a human to do a machine's job)
   * Why?

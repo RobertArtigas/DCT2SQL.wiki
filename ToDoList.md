@@ -9,6 +9,8 @@ You have to start somewhere. (Why, How, What)
   * What is the plus (benefits)
   * What is the minus (costs)
   * Short term VS Long term
+  * When you sell your business?
+
 * Conversion Considerations
   * Customers, Clients
   * Existing System
@@ -23,8 +25,10 @@ You have to start somewhere. (Why, How, What)
   * Training (IT, Users)
   * Auditing and Balancing
   * Disaster Recovery
+
 * Create to-do List
 * Conversion activity notebook
+
 * Make dictionary SQL ready
   * Naming conventions
     * Do you have any? 
@@ -96,12 +100,14 @@ You have to start somewhere. (Why, How, What)
     * Create trigger 
   * Test against backend
   * ...
+
 * Generate some data
   * Initial Values
 * Convert data from ISAM to SQL
   * Write CSV output program for each table
   * Write SQL load query for each table
   * Write query to read the last ID and update sequence
+
 * Testing conversion (TestODBC)
   * browse, form (CRUD)
     * Insert record (1). Save. Make changes. Save.
@@ -121,10 +127,13 @@ You have to start somewhere. (Why, How, What)
 
 * Day-to-Day Production
   * DO Automation or Self-Service (Never send a human to do a machine's job)
+  * Why?
 * Periodic maintenance
   * DO Automation or Self-Service (Never send a human to do a machine's job)
+  * How?
 * Development Changes
   * DO Automation or Self-Service (Never send a human to do a machine's job)
+  * What?
 
 * Planned Obsolescence 
   * I brought you into the world, I can take you out.

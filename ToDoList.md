@@ -69,8 +69,11 @@ You have to start somewhere. (Why, How, What)
     * DCT2SQL: XREF KEYS
   * What did I forget?
   * What don't I know?
+
   * Create TestODBC program
+    * Use the WIZARD to generate
   * Refactor ISAM dictionary
+    * Get changes working
 
   * Non-Distributed Data Base
     * Global area (G:driver, G:owner variables)	

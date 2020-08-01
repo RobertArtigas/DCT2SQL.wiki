@@ -134,15 +134,22 @@ You have to start somewhere. (Why, How, What)
 
 * Day-to-Day Production
   * DO Automation or Self-Service (Never send a human to do a machine's job)
+  * Repeatability and Traceability
+  * Disaster scenarios and outages 
   * Why?
 * Periodic maintenance
   * DO Automation or Self-Service (Never send a human to do a machine's job)
+  * Repeatability and Traceability
+  * Disaster scenarios and outages 
   * How?
 * Development Changes
   * DO Automation or Self-Service (Never send a human to do a machine's job)
+  * Repeatability and Traceability
+  * Disaster scenarios and outages 
   * What?
 
 * Planned Obsolescence 
+  * Obsolescence is how you got here.
   * I brought you into the world, I can take you out.
   * It's my DATA, you are just here for the ride.
   * Get your DATA out of the gutter.

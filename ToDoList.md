@@ -130,7 +130,8 @@ You have to start somewhere. (Why, How, What)
 
 * The DEMO test
   * Developers: Process maintainability and quality. 
-  * CEO,CFO,CTO: Meeting business goals.
+  * CEO, CFO, CTO: Meeting business goals.
+  * ... 
 
 * Day-to-Day Production
   * DO Automation or Self-Service (Never send a human to do a machine's job)

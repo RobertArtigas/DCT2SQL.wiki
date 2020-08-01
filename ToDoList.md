@@ -128,7 +128,7 @@ You have to start somewhere. (Why, How, What)
     * ALTER TABLE define.tablename ALTER COLUMN sysid SET DEFAULT NEXTVAL('define.tablename_seq');
     * SELECT last_value AS tablename_seq FROM define.tablename_seq;
 
-* The DEMO test
+* The DEMO test (When you get it running)
   * Developers: Process maintainability and code quality. 
   * CEO, CFO, CTO: Meeting business goals. Would they buy this?
   * Let's Go Crazy: What's it all for?  

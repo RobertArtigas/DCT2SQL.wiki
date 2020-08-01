@@ -131,7 +131,7 @@ You have to start somewhere. (Why, How, What)
 * The DEMO test
   * Developers: Process maintainability and code quality. 
   * CEO, CFO, CTO: Meeting business goals. Would they buy this?
-  * ... 
+  * Let's Go Crazy: What's it all for?  
 
 * Day-to-Day Production
   * DO Automation or Self-Service (Never send a human to do a machine's job)

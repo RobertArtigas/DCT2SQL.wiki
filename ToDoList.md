@@ -129,8 +129,8 @@ You have to start somewhere. (Why, How, What)
     * SELECT last_value AS tablename_seq FROM define.tablename_seq;
 
 * The DEMO test
-  * Developers: Process maintainability and quality. 
-  * CEO, CFO, CTO: Meeting business goals.
+  * Developers: Process maintainability and code quality. 
+  * CEO, CFO, CTO: Meeting business goals. Would they buy this?
   * ... 
 
 * Day-to-Day Production

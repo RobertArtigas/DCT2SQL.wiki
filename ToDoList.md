@@ -80,24 +80,24 @@ You have to start somewhere. (Why, How, What)
   * Refactor ISAM dictionary
     * Get changes working
 
-  * Non-Distributed Data Base
-    * Global area (G:driver, G:owner variables)	
-    * G:owner = 'Driver=PostgreSQL Unicode;server=127.0.0.1;database=databasename;uid=???;password=???;port=5432;'
-    * Table: General: Driver: ODBC 
-    * Driver options: /BUSYHANDLNG=2 /NESTING=TRUE /VERIFYVIASELECT=TRUE /AUTOINC='SELECT currval(''define.tablename_seq'')'
-    * Owner Name: !G:Owner
-    * Full Path Name: define.tablename	
-    * File:   Options: STRING: EMULATEAUTONUMKEY (TRUE)
-    * Field:  Options: Predefined: SoftVelocity.ABC and Clarion.IsIdentity  IsIdentity (TRUE)
-    * Side by side testing items.
+* Non-Distributed Data Base
+  * Global area (G:driver, G:owner variables)	
+  * G:owner = 'Driver=PostgreSQL Unicode;server=127.0.0.1;database=databasename;uid=???;password=???;port=5432;'
+  * Table: General: Driver: ODBC 
+  * Driver options: /BUSYHANDLNG=2 /NESTING=TRUE /VERIFYVIASELECT=TRUE /AUTOINC='SELECT currval(''define.tablename_seq'')'
+  * Owner Name: !G:Owner
+  * Full Path Name: define.tablename	
+  * File:   Options: STRING: EMULATEAUTONUMKEY (TRUE)
+  * Field:  Options: Predefined: SoftVelocity.ABC and Clarion.IsIdentity  IsIdentity (TRUE)
+  * Side by side testing items.
 
-  * Distributed Data Base
-    * Time stamp fields (ts, sts, dts)
-    * Encryption version identifier
-    * Global Unique Identifier (guid, uuid) 
-    * Data Sources (internal, external)
-    * Data Synchronization 
-    * Auditing and Balancing
+* Distributed Data Base
+  * Time stamp fields (ts, sts, dts)
+  * Encryption version identifier
+  * Global Unique Identifier (guid, uuid) 
+  * Data Sources (internal, external)
+  * Data Synchronization 
+  * Auditing and Balancing
 
 * Create SQL DDL scripts
   * Connection strings

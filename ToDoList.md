@@ -144,17 +144,20 @@ You have to start somewhere. (Why, How, What)
 * Day-to-Day Production
   * DO Automation or Self-Service (Never send a human to do a machine's job)
   * Repeatability and Traceability
-  * Disaster scenarios and outages 
+  * Disaster scenarios and outages
+  * Describe your current state 
   * Why?
 * Periodic maintenance
   * DO Automation or Self-Service (Never send a human to do a machine's job)
   * Repeatability and Traceability
   * Disaster scenarios and outages 
+  * Describe your current state 
   * How?
 * Development Changes
   * DO Automation or Self-Service (Never send a human to do a machine's job)
   * Repeatability and Traceability
   * Disaster scenarios and outages 
+  * Describe your current state 
   * What?
 
 * Planned Obsolescence 

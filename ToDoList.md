@@ -57,28 +57,30 @@ You have to start somewhere. (Why, How, What)
     * ...
   * Adjust for reserved words  
     * SQL backends and Clarion
-  * DCT2SQL: Useful options
-    * Add "_" add the end of reserved word
-    * Add table prefix to identifiers
-    * Add "quotes" around the identifiers
-    * Make identifiers all lower case
-    * Do not change LONG to DATE/TIME
-  * Validate and audit dictionary
-    * DCT2SQL: GUID
-    * DCT2SQL: FILE
-    * DCT2SQL: PREFIX
-    * DCT2SQL: DLO
-    * DCT2SQL: RESERVED
-    * DCT2SQL: DUPKEYS
-    * DCT2SQL: XREF FIELDS
-    * DCT2SQL: XREF KEYS
-  * What did I forget?
-  * What don't I know?
 
-  * Create TestODBC program
-    * Use the WIZARD to generate
-  * Refactor ISAM dictionary
-    * Get changes working
+* DCT2SQL: Useful options
+  * Add "_" add the end of reserved word
+  * Add table prefix to identifiers
+  * Add "quotes" around the identifiers
+  * Make identifiers all lower case
+  * Do not change LONG to DATE/TIME
+* Validate and audit dictionary
+  * DCT2SQL: GUID
+  * DCT2SQL: FILE
+  * DCT2SQL: PREFIX
+  * DCT2SQL: DLO
+  * DCT2SQL: RESERVED
+  * DCT2SQL: DUPKEYS
+  * DCT2SQL: XREF FIELDS
+  * DCT2SQL: XREF KEYS
+
+* What did I forget?
+* What don't I know?
+
+* Create TestODBC program
+  * Use the WIZARD to generate
+* Refactor ISAM dictionary
+  * Get changes working
 
 * Non-Distributed Data Base
   * Global area (G:driver, G:owner variables)	

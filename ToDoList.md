@@ -11,6 +11,11 @@ You have to start somewhere. (Why, How, What)
   * Short term VS Long term
   * When you sell your business?
 
+* Who? WANTS What?
+  * Important VS Urgent
+  * Architecture VS Requirements
+  * Builder VS Stakeholder
+
 * Conversion Considerations
   * Customers, Clients
   * Existing System

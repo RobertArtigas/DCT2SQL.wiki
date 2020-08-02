@@ -76,6 +76,7 @@ You have to start somewhere. (Why, How, What)
 
 * What did I forget?
 * What don't I know?
+* What can go wrong?
 
 * Create TestODBC program
   * Use the WIZARD to generate

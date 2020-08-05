@@ -142,19 +142,19 @@ You have to start somewhere. (Why, How, What)
   * CEO, CFO, CTO: Meeting business goals. Would they buy this?
   * Let's Go Crazy: What's it all for?  
 
-*** Day-to-Day Production**
+* **Day-to-Day Production**
   * DO Automation or Self-Service (Never send a human to do a machine's job)
   * Repeatability and Traceability
   * Disaster scenarios and outages
   * Describe your current state 
   * Why?
-*** Periodic maintenance**
+* Periodic maintenance
   * DO Automation or Self-Service (Never send a human to do a machine's job)
   * Repeatability and Traceability
   * Disaster scenarios and outages 
   * Describe your current state 
   * How?
-*** Development Changes**
+* Development Changes
   * DO Automation or Self-Service (Never send a human to do a machine's job)
   * Repeatability and Traceability
   * Disaster scenarios and outages 

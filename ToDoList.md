@@ -140,6 +140,7 @@ You have to start somewhere. (**Why?**, **How?**, **What?**)
 * The DEMO test (when you get it running)
   * Developers: Process maintainability and code quality. Would they maintain this?
   * CEO, CFO, CTO: Meeting business goals. Would they buy this?
+  * Audience: The elevator speech (Punch a higher floor!)
   * Let's Go Crazy: What's it all for?  
 
 * **Day-to-Day Production**

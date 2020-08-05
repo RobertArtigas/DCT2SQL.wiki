@@ -146,19 +146,19 @@ You have to start somewhere. (**Why?**, **How?**, **What?**)
   * DO Automation or Self-Service (Never send a human to do a machine's job)
   * Repeatability and Traceability
   * Disaster scenarios and outages
-  * Describe your current state 
+  * Describe your current state: Business and Software 
   * **Why?**
 * **Periodic maintenance**
   * DO Automation or Self-Service (Never send a human to do a machine's job)
   * Repeatability and Traceability
   * Disaster scenarios and outages 
-  * Describe your current state 
+  * Describe your current state: Business and Software 
   * **How?**
 * **Development Changes**
   * DO Automation or Self-Service (Never send a human to do a machine's job)
   * Repeatability and Traceability
   * Disaster scenarios and outages 
-  * Describe your current state 
+  * Describe your current state: Business and Software 
   * **What?**
 
 * Planned Obsolescence 

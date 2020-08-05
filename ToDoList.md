@@ -148,13 +148,13 @@ You have to start somewhere. (Why, How, What)
   * Disaster scenarios and outages
   * Describe your current state 
   * Why?
-* Periodic maintenance
+* **Periodic maintenance**
   * DO Automation or Self-Service (Never send a human to do a machine's job)
   * Repeatability and Traceability
   * Disaster scenarios and outages 
   * Describe your current state 
   * How?
-* Development Changes
+* **Development Changes**
   * DO Automation or Self-Service (Never send a human to do a machine's job)
   * Repeatability and Traceability
   * Disaster scenarios and outages 

@@ -11,7 +11,7 @@ You have to start somewhere. (**Why?**, **How?**, **What?**)
   * Short term VS Long term
   * When you sell your business?
 
-* Who? _WANTS_ What?
+* **Who?** _wants_ **What?**
   * Important VS Urgent
   * Architecture VS Requirements
   * Builder VS Stakeholder

@@ -2,7 +2,7 @@
 
 You better be creating a to-do list for your conversion. Even with the list, you are going to miss something. If you miss something add it to your list. At the end of your process, when you have something in production, please send me your list with any improvements. I will upgrade as I get a chance. And that new list can be printed at the start of a new conversion. 
 
-You have to start somewhere. (Why, How, What)
+You have to start somewhere. (**Why?**, **How?**, **What?**)
 
 * Reasons for conversion
   * Goals, Purpose, Motivation
@@ -11,7 +11,7 @@ You have to start somewhere. (Why, How, What)
   * Short term VS Long term
   * When you sell your business?
 
-* Who? WANTS What?
+* Who? _WANTS_ What?
   * Important VS Urgent
   * Architecture VS Requirements
   * Builder VS Stakeholder
@@ -147,19 +147,19 @@ You have to start somewhere. (Why, How, What)
   * Repeatability and Traceability
   * Disaster scenarios and outages
   * Describe your current state 
-  * Why?
+  * **Why?**
 * **Periodic maintenance**
   * DO Automation or Self-Service (Never send a human to do a machine's job)
   * Repeatability and Traceability
   * Disaster scenarios and outages 
   * Describe your current state 
-  * How?
+  * **How?**
 * **Development Changes**
   * DO Automation or Self-Service (Never send a human to do a machine's job)
   * Repeatability and Traceability
   * Disaster scenarios and outages 
   * Describe your current state 
-  * What?
+  * **What?**
 
 * Planned Obsolescence 
   * Obsolescence is how you got here.

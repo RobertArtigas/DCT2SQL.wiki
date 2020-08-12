@@ -34,7 +34,7 @@ You have to start somewhere. (**Why?**, **How?**, **What?**)
 * Create to-do List
 * Conversion activity notebook
 
-* Make dictionary SQL ready
+* _Make dictionary SQL ready_
   * Naming conventions
     * Do you have any? 
     * Do you document?

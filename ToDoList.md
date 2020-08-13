@@ -117,7 +117,7 @@ You have to start somewhere. (**Why?**, **How?**, **What?**)
   * Initial Values
 
 * Convert data from ISAM to SQL
-  * Write CSV output program for each table [( **DUMLOAD** )](https://github.com/RobertArtigas/DumpLoad)
+  * Write CSV output program for each table [( **DUMPLOAD** )](https://github.com/RobertArtigas/DumpLoad)
   * Write SQL load query for each table
   * Write query to read the last ID and update sequence
 

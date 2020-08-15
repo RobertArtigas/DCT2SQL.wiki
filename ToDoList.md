@@ -15,6 +15,7 @@ You have to start somewhere. (**Why?**, **How?**, **What?**)
   * Important VS Urgent
   * Architecture VS Requirements
   * Builder VS Stakeholder
+  * Infinite VS Finite
 
 * Conversion Considerations
   * Customers, Clients

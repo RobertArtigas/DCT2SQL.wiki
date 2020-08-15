@@ -177,4 +177,4 @@ You have to start somewhere. (**Why?**, **How?**, **What?**)
 
 **Progress increases the complexity of the new problems. Advancement solves those complex new problems. This creates new progress. And the cycle repeats.**
 
-[Go Home](Home)
+[Home](Home)

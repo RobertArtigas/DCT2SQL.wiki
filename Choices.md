@@ -20,4 +20,4 @@ Consider you short term, medium term, and long term; goals and choices.
 
 Please give yourself a possible path for growth.
 
-[Go Home](Home)
+[Home](Home)

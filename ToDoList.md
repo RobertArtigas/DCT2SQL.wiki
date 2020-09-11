@@ -61,7 +61,7 @@ You have to start somewhere. (**Why?**, **How?**, **What?**)
 
 * DCT2SQL: Useful options
   * Add "_" add the end of reserved word
-  * Add table prefix to identifiers
+  * Add table prefix to identifiers (LOOKING INTO IT FOR INDEXES)
   * Add "quotes" around the identifiers
   * Make identifiers all lower case
   * Do not change LONG to DATE/TIME
@@ -112,7 +112,9 @@ You have to start somewhere. (**Why?**, **How?**, **What?**)
     * Create sort order index
     * Create trigger 
   * Test against backend
-  * ...
+  * Referential integrity last (by itself) thing
+    * Create for all tables that exist.
+  * Test against backend (again) 
 
 * Generate some data
   * Initial Values

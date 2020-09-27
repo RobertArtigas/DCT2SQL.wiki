@@ -180,4 +180,11 @@ You have to start somewhere. (**Why?**, **How?**, **What?**)
 
 **Progress increases the complexity of the new problems. Advancement solves those complex new problems. This creates new progress. And the cycle repeats.**
 
-[Home](Home)
+
+
+[Code](https://github.com/RobertArtigas/DCT2SQL) 
+[Wiki](https://github.com/RobertArtigas/DCT2SQL/wiki) 
+[Main](https://github.com/RobertArtigas) 
+[Repositories](https://github.com/RobertArtigas?tab=repositories)
+
+

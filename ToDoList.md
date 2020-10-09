@@ -54,7 +54,8 @@ You have to start somewhere. (**Why?**, **How?**, **What?**)
     * External name attributes
     * Initial values
     * Tab names (Data, Internal, ...)
-    * MEMO, BLOB might cause problems 
+    * MEMO, BLOB might cause problems (structure 47's)
+    * CSTRING to STRING (utf-8, utf-16)
     * ...
   * Adjust for reserved words  
     * SQL backends and Clarion

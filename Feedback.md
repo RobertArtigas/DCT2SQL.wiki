@@ -1,6 +1,6 @@
 # Feedback
 
-I occasionally get someone that provides feedback to their conversion. Not may people do. So when they do I post it here, so individuals can tell their story. 
+I occasionally get someone that provides feedback to their conversion. Not may people do. So when I get an occasional e-mail I post it here, so individuals can tell their conversion story. 
 
 ## 20201-01-08 12:30AM (Croatia) - Goran Gičev
 

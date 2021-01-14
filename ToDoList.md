@@ -173,7 +173,7 @@ You have to start somewhere. (**Why?**, **How?**, **What?**)
   * I brought you into the world, I can take you out.
   * It's my DATA, you are just here for the ride.
   * Get your DATA out of the gutter.
-  * Get your DATA out solitary confinement.
+  * Get your DATA out to play with others.
 
 * What were the Conversion Results
   * IF it hurts, THEN do it again.

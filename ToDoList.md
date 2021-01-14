@@ -48,6 +48,7 @@ You have to start somewhere. (**Why?**, **How?**, **What?**)
     * Tables RASQL(NO) for no generation.
     * Tables with no keys
     * Tables with no primary keys
+    * Multiple fields on the primary key.
     * GLOBAL: Duplicate keys
     * ...
   * Correct and cleanup dictionaries

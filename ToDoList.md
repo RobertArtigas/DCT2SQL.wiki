@@ -147,7 +147,7 @@ You have to start somewhere. (**Why?**, **How?**, **What?**)
   * Developers: Process maintainability and code quality. Would they maintain this?
   * CEO, CFO, CTO: Meeting business goals. Would they buy this?
   * Audience: The elevator speech (Punch a higher floor!)
-  * Let's Go Crazy: What's it all for?  
+  * Reason: Let's Go Crazy: What's it all for?  
 
 * **Day-to-Day Production**
   * DO Automation or Self-Service (Never send a human to do a machine's job)

@@ -125,6 +125,7 @@ You have to start somewhere. (**Why?**, **How?**, **What?**)
   * Write CSV output program for each table [( **DUMPLOAD** )](https://github.com/RobertArtigas/DumpLoad)
   * Write SQL load query for each table
   * Write query to read the last ID and update sequence
+  * Write your own conversion program
 
 * Testing conversion (TestODBC)
   * browse, form (CRUD)

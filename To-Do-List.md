@@ -91,9 +91,9 @@ You have to start somewhere. (**Why?**, **How?**, **What?**)
   * Global area (G:driver, G:owner variables)	
   * G:owner = 'Driver=PostgreSQL Unicode;server=127.0.0.1;database=databasename;uid=???;password=???;port=5432;'
   * Table: General: Driver: ODBC 
-  * Driver options: /BUSYHANDLNG=2 /NESTING=TRUE /VERIFYVIASELECT=TRUE /AUTOINC='SELECT currval(''define.tablename_seq'')'
+  * Driver options: /BUSYHANDLING=2 /NESTING=TRUE /VERIFYVIASELECT=TRUE /AUTOINC='SELECT currval(''define.tablename_seq'')'
   * Owner Name: !G:Owner
-  * Full Path Name: define.tablename	
+  * Full Path Name: define.table name	
   * File:   Options: STRING: EMULATEAUTONUMKEY (TRUE)
   * Field:  Options: Predefined: SoftVelocity.ABC and Clarion.IsIdentity  IsIdentity (TRUE)
   * Side by side testing items.

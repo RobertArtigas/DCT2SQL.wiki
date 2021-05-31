@@ -1,6 +1,6 @@
 # To Do List
 
-Do yourself a favor, create a to-do list for your ISAM to SQL conversion. Even with the list, you are going to miss something. If you miss something add it to your list. At the end of your process, when you have something in production, please send me your list with any improvements. I will upgrade as I get a chance and give you credit. And that new list can be printed at the start of a new conversion by anyone that needs it. 
+Do yourself a favor, create a to-do list for your **ISAM to SQL** conversion. Even with the list, you are going to miss something. If you miss something add it to your list. At the end of your process, when you have something in production, please send me your list with any improvements. I will upgrade as I get a chance and give you credit. And that new list can be printed at the start of a new conversion by anyone that needs it. 
 
 You have to start somewhere. (**Why?**, **How?**, **What?**)
 

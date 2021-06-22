@@ -170,7 +170,7 @@ You have to start somewhere. (**Why?**, **How?**, **What?**)
   * **What?**
 
 * Planned Obsolescence 
-  * Obsolescence is how you got here.
+  * **Obsolescence** is how you got here.
   * I brought you into the world, I can take you out.
   * It's my DATA, you are just here for the ride.
   * Get your DATA out of the gutter.

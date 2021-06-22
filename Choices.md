@@ -20,6 +20,7 @@ Consider you short term, medium term, and long term; goals and choices.
 
 Please give yourself a possible path for growth.
 
+##
 
 [Code](https://github.com/RobertArtigas/DCT2SQL) 
 [Wiki](https://github.com/RobertArtigas/DCT2SQL/wiki) 

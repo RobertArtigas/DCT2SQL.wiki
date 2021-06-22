@@ -175,6 +175,7 @@ You have to start somewhere. (**Why?**, **How?**, **What?**)
   * It's my DATA, you are just here for the ride.
   * Get your DATA out of the gutter.
   * Get your DATA out to play with others.
+  * You might want to have a **plan** to do it again!
 
 * What were the Conversion Results
   * IF it hurts, THEN do it again.

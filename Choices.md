@@ -1,4 +1,4 @@
-# Choices and Decisions
+<!-- # Choices and Decisions -->
 
 The biggest choice you have make is which SQL backend vendor you are going to implement for your solution. Most SQL vendors have a way to go from a single local installation to some form of the cloud, so that should be just a simple part of the decision. 
 

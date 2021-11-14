@@ -185,8 +185,10 @@ You have to start somewhere. (**Why?**, **How?**, **What?**)
 ##
 ### 
 Progress increases the complexity of the new problems. Advancement solves those complex new problems. 
-This creates new progress. And the cycle repeats.<BR/>
+This creates new progress. **And the cycle repeats.**<BR/>
 _Roberto Artigas y Soler_
+
+##
 
 [Code](https://github.com/RobertArtigas/DCT2SQL) 
 [Wiki](https://github.com/RobertArtigas/DCT2SQL/wiki) 

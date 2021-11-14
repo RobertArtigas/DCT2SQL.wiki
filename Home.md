@@ -9,6 +9,13 @@ This is where things start for your Clarion conversion from an ISAM access to an
 * [FeedBack](Feedback)
 
 ##
+###
+
+Can I trust you, my friend?<BR/>
+If you can't, then what is my assurance worth?<BR/>
+_Robert A. Heinlein_
+
+##
 
 [Code](https://github.com/RobertArtigas/DCT2SQL) 
 [Wiki](https://github.com/RobertArtigas/DCT2SQL/wiki) 

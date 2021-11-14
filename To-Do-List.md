@@ -184,8 +184,8 @@ You have to start somewhere. (**Why?**, **How?**, **What?**)
 
 ##
 ### 
-Progress increases the complexity of the new problems. Advancement solves those complex new problems. 
-This creates new progress. **And the cycle repeats.**<BR/>
+Progress increases the complexity of the new problems. Advancement solves those complex new difficulties. 
+This creates additional new progress. **And then, the cycle repeats.**<BR/>
 _Roberto Artigas y Soler_
 
 ##

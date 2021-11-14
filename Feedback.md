@@ -1,4 +1,4 @@
-# Feedback
+<!-- # Feedback -->
 
 I occasionally get someone that provides feedback to their conversion. Not may people do. So when I get an occasional e-mail I post it here, so individuals can tell their conversion story. 
 

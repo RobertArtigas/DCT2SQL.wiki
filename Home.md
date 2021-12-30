@@ -1,4 +1,4 @@
-# Welcome to the DCT2SQL wiki!
+## Welcome to the DCT2SQL wiki!
 
 This is where things start for your Clarion conversion from an ISAM access to an SQL backend engine.
 

@@ -18,7 +18,7 @@ _Robert A. Heinlein_
 ##
 ###
 
-**Whether you’re awake to it or not, you and your environment are the same thing.** That border where you think you stop and not-you begins is only in your head. Dreamer, dreamt and dreamstate are one.<BR/>
+Whether you’re awake to it or not, **you and your environment are the same thing.** That border where you think you stop and not-you begins is only in your head. **Dreamer, dreamt and dreamstate are one.**<BR/>
 _Jedvaita: The Way the World Unfolds_
 
 ##

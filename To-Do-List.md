@@ -124,6 +124,9 @@ You have to start somewhere. (**Why?**, **How?**, **What?**)
   * Scripts to convert database formats
   * Scripts to convert database data
   * Keeping track of the customer
+    * Hardware
+    * Operating System
+    * Software
   * Managing the customer versioning
 
 * Generate some data

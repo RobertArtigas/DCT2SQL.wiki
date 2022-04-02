@@ -118,6 +118,14 @@ You have to start somewhere. (**Why?**, **How?**, **What?**)
     * Create for all tables that exist.
   * Test against backend (again) 
 
+* Versioning the database backend
+  * Customer updates: What version do they have?
+  * Database Version: What version is the latest?
+  * Scripts to convert database formats
+  * Scripts to convert database data
+  * Keeping track of the customer
+  * Managing the customoer
+
 * Generate some data
   * Initial Values
 

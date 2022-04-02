@@ -32,6 +32,17 @@ You have to start somewhere. (**Why?**, **How?**, **What?**)
   * Auditing and Balancing
   * Disaster Recovery
 
+* Versioning the DATABASE backend
+  * Customer updates: What version do they have?
+  * Database Version: What version is the latest?
+  * Scripts to convert database formats
+  * Scripts to convert database data
+  * Keeping track of the customer
+    * Hardware
+    * Operating System
+    * Software
+  * Managing the customer versioning
+
 * Create to-do List
 * Conversion activity notebook
 
@@ -117,17 +128,6 @@ You have to start somewhere. (**Why?**, **How?**, **What?**)
   * Referential integrity last (by itself) thing
     * Create for all tables that exist.
   * Test against backend (again) 
-
-* Versioning the database backend
-  * Customer updates: What version do they have?
-  * Database Version: What version is the latest?
-  * Scripts to convert database formats
-  * Scripts to convert database data
-  * Keeping track of the customer
-    * Hardware
-    * Operating System
-    * Software
-  * Managing the customer versioning
 
 * Generate some data
   * Initial Values

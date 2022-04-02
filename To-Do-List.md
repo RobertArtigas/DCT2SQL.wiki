@@ -124,7 +124,7 @@ You have to start somewhere. (**Why?**, **How?**, **What?**)
   * Scripts to convert database formats
   * Scripts to convert database data
   * Keeping track of the customer
-  * Managing the customoer
+  * Managing the customer versioning
 
 * Generate some data
   * Initial Values

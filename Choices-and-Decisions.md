@@ -30,7 +30,7 @@ Consider your short term, medium term, and long term; goals and choices.
 
 ##
 ###
-I don't "believe" in anything. I know certain things — little things, not the Nine Billion Names of God — from experience. But I have no beliefs. Belief gets in the way of learning.<BR/>
+I don't "believe" in anything. I know certain things — little things, not the Nine Billion Names of God — from experience. But I have no beliefs. **Belief gets in the way of learning.**<BR/>
 _Robert A. Heinlein_
 
 ##

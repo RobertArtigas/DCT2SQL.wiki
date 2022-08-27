@@ -3,7 +3,7 @@
 This is where things start for your Clarion conversion from an ISAM access to an SQL backend engine.
 
 * [Introduction](Introduction)
-* [Choices and Decisions](Choices)
+* [Choices and Decisions](Choices and Decisions)
 * [Tools](Tools)
 * [To Do List](To-Do-List)
 * [FeedBack](Feedback)

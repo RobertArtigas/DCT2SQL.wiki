@@ -194,16 +194,18 @@ You have to start somewhere. (**Why?**, **How?**, **What?**)
   * DCT2SQL: It's Alive!
 
 ##
-### 
-Progress increases the complexity of the new problems. Advancement solves those complex new difficulties. 
-This creates additional new progress. **And then, the cycle repeats.**<BR/>
-_Roberto Artigas y Soler_
-
-##
 
 [Code](https://github.com/RobertArtigas/DCT2SQL) 
 [Wiki](https://github.com/RobertArtigas/DCT2SQL/wiki) 
 [Main](https://github.com/RobertArtigas) 
 [Repositories](https://github.com/RobertArtigas?tab=repositories)
 
+
+##
+### 
+_Progress_ increases the complexity of the new problems. Advancement solves those complex new difficulties. 
+This creates additional new _progress_. **And then, the cycle repeats.**<BR/>
+_Roberto Artigas y Soler_
+
+##
 

@@ -22,7 +22,21 @@ This shows some tools that you might be using for your conversion and how they c
 ##
 ###
 
-**Stupidity** cannot be cured with money, or through education, or by legislation. **Stupidity** is not a sin, the victim can't help being stupid. But **stupidity** is the only universal capital crime; the sentence is death, there is no appeal, and execution is carried out automatically and without pity.<BR/>
+**Stupidity** cannot be cured with money, or through education, or by legislation. **Stupidity** is not a sin, the victim can't help being stupid. But **stupidity** is the only _universal capital crime_; the sentence is death, there is no appeal, and execution is carried out automatically and without pity.<BR/>
 _Robert A. Heinlein_
+
+##
+
+We think we climb so high <br/>
+All up the backs we've condemned <br/>
+We face our consequence <br/>
+This is the beginning of the end <br/>
+<br/>
+We think we've come so far <br/>
+On all our lies we depend <br/>
+Facing our consequence <br/>
+This is the beginning of the end <br/>
+ <br/>
+_The Beginning of the End - Nine Inch Nails_
 
 ##

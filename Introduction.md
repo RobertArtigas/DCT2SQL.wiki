@@ -12,10 +12,6 @@ The **DCT2SQL** templates are just a set of tools created thru many years of doi
 
 There is **no** _Silver Bullet_ and **no** _Push Button Solution_ for a conversion. Work will be required!
 
-##
-###
-A human being should be able to change a diaper, plan an invasion, butcher a hog, conn a ship, design a building, write a sonnet, balance accounts, build a wall, set a bone, comfort the dying, take orders, give orders, cooperate, act alone, solve equations, analyze a new problem, pitch manure, program a computer, cook a tasty meal, fight efficiently, die gallantly. Specialization is for insects.<BR/>
-_Robert A. Heinlein_
 
 ##
 
@@ -23,3 +19,10 @@ _Robert A. Heinlein_
 [Wiki](https://github.com/RobertArtigas/DCT2SQL/wiki) 
 [Main](https://github.com/RobertArtigas) 
 [Repositories](https://github.com/RobertArtigas?tab=repositories)
+
+##
+###
+A human being should be able to change a diaper, plan an invasion, butcher a hog, conn a ship, design a building, write a sonnet, balance accounts, build a wall, set a bone, comfort the dying, take orders, give orders, cooperate, act alone, solve equations, analyze a new problem, pitch manure, program a computer, cook a tasty meal, fight efficiently, die gallantly. Specialization is for insects.<BR/>
+_Robert A. Heinlein_
+
+##

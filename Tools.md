@@ -26,7 +26,7 @@ This shows some tools that you might be using for your conversion and how they c
 _Robert A. Heinlein_
 
 ##
-
+<!--
 We think we climb so high <br/>
 All up the backs we've condemned <br/>
 We face our consequence <br/>
@@ -40,3 +40,4 @@ This is the beginning of the end <br/>
 _The Beginning of the End - Nine Inch Nails_
 
 ##
+-->

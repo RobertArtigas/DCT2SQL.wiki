@@ -202,10 +202,15 @@ You have to start somewhere. (**Why?**, **How?**, **What?**)
 
 
 ##
-### 
+
 _Progress_ increases the complexity of the new problems. Advancement solves those complex new difficulties. 
 This creates additional new _progress_. **And then, the cycle repeats.**<BR/>
 _Roberto Artigas y Soler_
 
 ##
 
+¿Quién es esta niña? <br/>
+¿Señorita más fina? <br/>
+_Who's That Girl - Madonna_
+
+##

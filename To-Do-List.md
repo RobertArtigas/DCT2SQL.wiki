@@ -210,7 +210,7 @@ _Roberto Artigas y Soler_
 ##
 
 ¿Quién es esa niña? <br/>
-¿Señorita más fina? <br/>
+Señorita más fina. <br/>
 _Who's That Girl - Madonna_
 
 ##

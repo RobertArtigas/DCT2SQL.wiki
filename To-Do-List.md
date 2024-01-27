@@ -211,7 +211,7 @@ _Roberto Artigas y Soler_
 
 ¿Quién es esta niña? <br/>
 Señorita más fina. <br/>
-Su corazón es tuyo! <br/>
+Su corazón es tuyo. <br/>
 _Who's That Girl - Madonna_
 
 ##

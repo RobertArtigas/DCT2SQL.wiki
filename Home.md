@@ -30,7 +30,7 @@ Whether you’re awake to it or not, **you and your environment are the same thi
 _Jedvaita: The Way the World Unfolds_
 
 ##
-### Standards
+###
 
 We don't rise to the standards we have when others are watching. We fall to the standards we have when no one is watching. The only work that matters is the work that no one sees. It shows who you really are, rather than who you say you are.<BR/>
 _Alex Hormozi_

@@ -41,9 +41,5 @@ I had to fall to lose it all <br/>
 But in the end, it doesn't even matter <br/>
 _In the End - Tommee Profit_
 
-##
-
-The best revenge is to be unlike the one who performed the injustice. <BR/>
-_– Marcus Aurelius_
 
 ##

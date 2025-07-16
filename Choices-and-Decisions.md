@@ -20,6 +20,15 @@ Consider your short term, medium term, and long term; goals and choices.
 
 **Please give yourself a possible path for growth.**
 
+## Primary Single-Field-Key Constraint
+
+There is one for every table and there will be validations checks for it. So you are going to need a primary single-field-key for every table you will need to convert.
+
+Furthermore, that primary key will need to be a single field index key. That single field is either a GUID type field or an Auto-Increment type field. Makes sure that you have a UNIQUE record for each record in your table. That is a design constraint for the DCT2SQL templates. 
+
+If you have a multiple-field-key for your primary record, change it to your second key, create a primary single-field-key for your dictionary and you can continue. This will eliminate a number of browse and process errors. 
+
+
 
 ##
 

@@ -2,6 +2,10 @@
 
 This shows some tools that you might be using for your conversion and how they can be of help.
 
+The main tools here are the **DCT2SQL** utility templates. There are **pre-conversion** templates to get your ISAM table dictionary ready to go to an SQL backend of choice, validate to make you correct for possible table errors, in naming conventions, reserved Clarion and SQL words. You will need to clean up the messes before converting. It is better to have a clean ready to go dictionary before you start. Conversions are demanding enough.
+
+There are conversion templates. You will have to select the type of backend you want to use. Once you select the back end SQL processing engine, then the real fun begins. Your To-Do list really helps here. After you have cleaned up your dictionary take one of the lists for all the tables 
+
 ## DCT2SQL
 ### Dictionary Validation
 

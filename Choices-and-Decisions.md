@@ -20,7 +20,7 @@ Consider your short term, medium term, and long term; goals and choices.
 
 **Please give yourself a possible path for growth.**
 
-## Primary Single-Field-Key Constraint
+## Primary Single-Field-Key
 
 There is one for every table and there will be validations checks for it. So you are going to need a primary single-field-key for every table you will need to convert.
 

@@ -4,6 +4,7 @@ This is where things start for your Clarion conversion from an ISAM access to an
 
 * [Introduction](Introduction)
 * [Choices and Decisions](Choices-and-Decisions)
+* [Templates](Templates)
 * [Tools](Tools)
 * [To Do List](To-Do-List)
 * [FeedBack](Feedback)

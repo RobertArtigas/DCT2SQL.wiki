@@ -2,6 +2,10 @@
 
 ## SQL Conversion
 
+![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/DCT2SQL_UTIL_RESERVED_01.png)
+
+
+
 ## SQL Post-Conversion
 
 ##

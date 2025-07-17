@@ -1,8 +1,8 @@
 ## SQL Pre-Conversion
 
-### Reserved Words
+### Check for RESERVED words
 
-* Reserved Words
+* Check for RESERVED words
 
 ###
 ![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/DCT2SQL_UTIL_RESERVED_01.png)

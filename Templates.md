@@ -1,6 +1,6 @@
 ## SQL Pre-Conversion
 
-### Check for RESERVED words
+### Check RESERVED words
 
 ###
 ![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/DCT2SQL_UTIL_RESERVED_01.png)
@@ -11,7 +11,8 @@
 ###
 ![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/DCT2SQL_UTIL_RESERVED_04.png)
 ![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/DCT2SQL_UTIL_RESERVED_05.png)
-###
+
+### Check DUPLICATE table keys
 
 
 ## SQL Conversion

@@ -1,4 +1,13 @@
+The templates generally have some common features. They will warn you if a table does not have a primary single-field-key. 
+You might want to choose to fix and test the changes while you are still running on the ISAM,
+before you start doing your conversion.
+
 ## SQL Pre-Conversion
+
+These templates are the check and audit verifications that you should attempt to run, before conversion.
+If you have done a few conversions from ISAM to SQL, experience will have taught you to get your ISAM dictionary as clean as possible.
+That is the "why" reason these before conversion AUDIT templates exist. 
+There is "some" cleaning up of every ISAM dictionary that has been converted by everyone that has provided feedback.
 
 ### Verify GUID Implementation
 

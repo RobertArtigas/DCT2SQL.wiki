@@ -45,5 +45,5 @@ _Alex Hormozi_
 ###
 
 It's when things go wrong that we learn the most. <BR/>
-_- Simon Sinek_ 
+_Simon Sinek_ 
 ##

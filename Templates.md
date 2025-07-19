@@ -44,6 +44,20 @@ There is "some" cleaning up of every ISAM dictionary that has been converted by 
 ![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/DCT2SQL_UTIL_DLO_06.png)
 ![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/DCT2SQL_UTIL_DLO_07.png)
 
+### Table PREFIX Order
+
+###
+![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/DCT2SQL_UTIL_PREFIX_01.png)
+###
+![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/DCT2SQL_UTIL_PREFIX_02.png)
+###
+![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/DCT2SQL_UTIL_PREFIX_03.png)
+###
+![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/DCT2SQL_UTIL_PREFIX_04.png)
+###
+![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/DCT2SQL_UTIL_PREFIX_12.png)
+###
+![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/DCT2SQL_UTIL_PREFIX_14.png)
 
 
 

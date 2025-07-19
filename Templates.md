@@ -2,6 +2,9 @@ The templates generally have some common features. They will warn you if a table
 You might want to choose to fix and test the changes while you are still running on the ISAM,
 before you start doing your conversion.
 
+Some templates might become more critical as you implement GUIDs for scalability purposes. 
+Your constraints and rules in your dictionary become more important as you get bigger and scale.
+
 ## SQL Pre-Conversion
 
 These templates are the check and audit verifications that you should attempt to run, before conversion.

@@ -41,5 +41,9 @@
 We don't rise to the standards we have when others are watching. We fall to the standards we have when no one is watching. The only work that matters is the work that no one sees. It shows who you really are, rather than who you say you are.<BR/>
 _Alex Hormozi_
 
+##
+###
 
+It's when things go wrong that we learn the most. <BR/>
+_- Simon Sinek_ 
 ##

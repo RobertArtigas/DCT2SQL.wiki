@@ -30,6 +30,8 @@ If you have a multiple-field-key for your primary record, change it to your seco
 
 ## RASQL(1,2,3,4) Options
 
+There are options available to customize the operation of the conversation at the table, field, key, and relation level. Looking at the sample reports of the before conversion templates will show some examples of the usage. Most of the options are at the field level. Where some of the dictionary field types get converted to SQL engine types.
+
 ### File: RASQL(1,2,3,4)
 
 DECLARE(%NFileOpt1)&emsp;&emsp;&emsp;&emsp;#! File option 1&emsp;&emsp;&emsp;[NO]                   #! Ignore this table <BR/>

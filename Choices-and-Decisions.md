@@ -24,12 +24,16 @@ Consider your short term, medium term, and long term; goals and choices.
 
 ## SQL engine backend
 
-Your first decision will be what SQL engine backend you will choose. Your options are **PostgreSQL**, **MySQL**, **MSSQL**, **SQLAnywhere**, and **Mimer**. You need something else, you can choose to take the templates and build the option for your preferred engine.
+Your first decision will be what SQL engine backend you will choose. Your options are **PostgreSQL**, **MySQL**, **MSSQL**, **SQLAnywhere**, and **Mimer**.These templates have been around since _**1998-1999**_ when they were started doing conversions at that time for a few individuals.  You need something else, you can choose to take the templates and build the option for your preferred engine. 
+
+**They are free, they are MIT license, they have documentation, and they are not officially supported.** I will answer questions on the forums, and will continue enhancing the documentation as time allows. I will accept new engine backend submissions, corrections, and enhancements to the template to evaluate, IF and WHEN they make it to the official DCT2SQL installer, at my discretion, choice, and timing. 
+
+These are production level tools that I use from myself. They took a while to build. **MIT license, create your own, do your own support.**
 
 Internally there is a variable called %BaseName that contains the SQL engine backend constant. When the DCT2SQL templates were refactored, parameters were passed more often. Some of the older engines were not converted, since they were not as popular.
 
-#DECLARE(%BaseName) &emsp;&emsp;&emsp;&emsp; #! Define the BACKEND here <BR/>
-#SET(%BaseName, 'PSQL') &emsp;&emsp;&emsp;&emsp; #! PSQL: ??? <BR/> 
+#DECLARE(%BaseName) &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; #! Define the BACKEND here <BR/>
+#SET(%BaseName, 'PSQL') &emsp;&emsp;&emsp;&emsp;&emsp;&emsp; #! PSQL: ??? <BR/> 
 #SET(%BaseName, 'INTERBASE') &emsp;&emsp;&emsp;&emsp; #! INTERBASE: ??? <BR/>
 #SET(%BaseName, 'PERVASIVE') &emsp;&emsp;&emsp;&emsp; #! PERVASIVE: ??? <BR/>
 #SET(%BaseName, 'FIREBIRD') &emsp;&emsp;&emsp;&emsp;  #! FIREBIRD: ??? <BR/>

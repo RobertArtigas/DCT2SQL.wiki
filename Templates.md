@@ -143,7 +143,7 @@ Please note that this template is the only one currently that will show you the 
 * Engine: MSSQL
 * Engine: MySQL
 * Engine: PostgreSQL
-[Engine: SQLAnywhere](https://github.com/RobertArtigas/DCT2SQL/wiki/Engine:-SQLAnywhere )
+*[Engine: SQLAnywhere](https://github.com/RobertArtigas/DCT2SQL/wiki/Engine:-SQLAnywhere )
 
 ## SQL Post-Conversion
 

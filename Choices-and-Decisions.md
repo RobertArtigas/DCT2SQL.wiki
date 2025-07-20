@@ -23,7 +23,9 @@ Consider your short term, medium term, and long term; goals and choices.
 
 ## RASQL(1,2,3,4) Options
 
-There are options available to customize the operation of the conversation at the table, field, key, and relation level. Looking at the sample reports of the before conversion templates will show some examples of the usage. Most of the options are at the field level. Where some of the dictionary field types get converted to SQL engine types.
+There are options available to customize the operation of the conversation at the table, field, key, and relation level. 
+
+Looking at the sample reports of the before conversion templates will show some examples of the usage. Most of the options are at the field level. Where some of the dictionary field types get converted to SQL engine types.
 
 ### File: RASQL(1,2,3,4)
 
@@ -41,17 +43,17 @@ DECLARE(%NFieldOpt4)&emsp;&emsp;&emsp;&emsp;#! Field option 4&emsp;&emsp;&emsp;[
 
 ### Keys: RASQL(1,2,3,4)
 
-DECLARE(%NKeyOpt1)&emsp;&emsp;&emsp;&emsp;#! Key option 1&emsp;&emsp;&emsp;[NO]                    #! Ignore this key <BR/>
-DECLARE(%NKeyOpt2)&emsp;&emsp;&emsp;&emsp;#! Key option 2 <BR/>
-DECLARE(%NKeyOpt3)&emsp;&emsp;&emsp;&emsp;#! Key option 3 <BR/>
-DECLARE(%NKeyOpt4)&emsp;&emsp;&emsp;&emsp;#! Key option 4&emsp;&emsp;&emsp;[EXTERNAL name]         #! External key name <BR/>
+#!DECLARE(%NKeyOpt1)&emsp;&emsp;&emsp;&emsp;#! Key option 1&emsp;&emsp;&emsp;[NO]                    #! Ignore this key <BR/>
+#!DECLARE(%NKeyOpt2)&emsp;&emsp;&emsp;&emsp;#! Key option 2 <BR/>
+#!DECLARE(%NKeyOpt3)&emsp;&emsp;&emsp;&emsp;#! Key option 3 <BR/>
+#!DECLARE(%NKeyOpt4)&emsp;&emsp;&emsp;&emsp;#! Key option 4&emsp;&emsp;&emsp;[EXTERNAL name]         #! External key name <BR/>
 
 ### Relations: RASQL(1,2,3,4)
 
-#!DECLARE(%NRelationOpt1)&emsp;&emsp;&emsp;&emsp;#! Relation option 1&emsp;&emsp;&emsp;[NO]               #! Ignore this relation <BR/>
-#!DECLARE(%NRelationOpt2)&emsp;&emsp;&emsp;&emsp;#! Relation option 2 <BR/>
-#!DECLARE(%NRelationOpt3)&emsp;&emsp;&emsp;&emsp;#! Relation option 3 <BR/>
-#!DECLARE(%NRelationOpt4)&emsp;&emsp;&emsp;&emsp;#! Relation option 4&emsp;&emsp;&emsp;[EXTERNAL name]    #! External relation name <BR/>
+DECLARE(%NRelationOpt1)&emsp;&emsp;&emsp;&emsp;#! Relation option 1&emsp;&emsp;&emsp;[NO]               #! Ignore this relation <BR/>
+DECLARE(%NRelationOpt2)&emsp;&emsp;&emsp;&emsp;#! Relation option 2 <BR/>
+DECLARE(%NRelationOpt3)&emsp;&emsp;&emsp;&emsp;#! Relation option 3 <BR/>
+DECLARE(%NRelationOpt4)&emsp;&emsp;&emsp;&emsp;#! Relation option 4&emsp;&emsp;&emsp;[EXTERNAL name]    #! External relation name <BR/>
 
 ## Primary Single-Field-Key
 

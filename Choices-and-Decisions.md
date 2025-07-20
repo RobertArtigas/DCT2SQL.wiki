@@ -28,10 +28,10 @@ Furthermore, that primary key will need to be a single-field-key. That single fi
 
 If you have a multiple-field-key for your primary record, change it to your second key, create a primary single-field-key for your dictionary and you can continue. This should eliminate a number of possible browse and process errors that will cause time to disappear into a black hole of frustration.
 
-## RASQL(,,,) Options
+## RASQL(1,2,3,4) Options
 
 ### File: RASQL(1,2,3,4)
-DECLARE(%NFileUser)                    #! File user options [RASQL(,,,)] <BR/>
+DECLARE(%NFileUser)&emsp;&emsp;#! File user options [RASQL(,,,)] <BR/>
 DECLARE(%NFileOpt1)                    #! File option 1 [NO]                   #! Ignore this table <BR/>
 DECLARE(%NFileOpt2)                    #! File option 2 <BR/>
 DECLARE(%NFileOpt3)                    #! File option 3 <BR/>

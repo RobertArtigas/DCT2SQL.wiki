@@ -2,7 +2,7 @@
 
 The **biggest** choice you have to make is which _SQL backend engine_ you are going to implement for your solution. Most SQL engine have a way to go from a single local installation to some form of the cloud, so that should be just a simple part of the decision. 
 
-Once your selection of the SQL engine happens, all your database scripting language in the database will be for that engine, and that is **not** very portable across different engine. Effectively, you are now locked-in to that engine. At that point, you have made a commitment to learn everything possible about your selected engine.
+Once your selection of the SQL engine happens, all your database scripting language in the database will be for that engine, and that is **not** very portable across different engines. Effectively, you are now locked-in to that engine. At that point, you have made a commitment to learn everything possible about your selected engine.
 
 If you are a large Clarion shop, chances are good that the business parameters and goals are defined, and the backend engine to be selected becomes obvious or has been decided already.
 

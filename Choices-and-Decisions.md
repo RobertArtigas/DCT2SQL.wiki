@@ -40,8 +40,8 @@ DECLARE(%NFileOpt4)&emsp;&emsp;&emsp;&emsp;#! File option 4&emsp;&emsp;&emsp;[EX
 ### Field: RASQL(1,2,3,4)
 
 DECLARE(%NFieldOpt1)&emsp;&emsp;&emsp;&emsp;#! Field option 1&emsp;&emsp;&emsp;[NO]                  #! Ignore this field <BR/>
-DECLARE(%NFieldOpt2)&emsp;&emsp;&emsp;&emsp;#! Field option 2&emsp;&emsp;&emsp;[<FieldType>]         #! SQL field type override <BR/>
-DECLARE(%NFieldOpt3)&emsp;&emsp;&emsp;&emsp;#! Field option 3&emsp;&emsp;&emsp;[<Default>]           #! SQL field default override <BR/>
+DECLARE(%NFieldOpt2)&emsp;&emsp;&emsp;&emsp;#! Field option 2&emsp;&emsp;&emsp;[FieldType]           #! SQL field type override <BR/>
+DECLARE(%NFieldOpt3)&emsp;&emsp;&emsp;&emsp;#! Field option 3&emsp;&emsp;&emsp;[Default]             #! SQL field default override <BR/>
 DECLARE(%NFieldOpt4)&emsp;&emsp;&emsp;&emsp;#! Field option 4&emsp;&emsp;&emsp;[EXTERNAL name]       #! External field name <BR/>
 
 ### Keys: RASQL(1,2,3,4)

@@ -43,10 +43,10 @@ DECLARE(%NFieldOpt4)&emsp;&emsp;&emsp;&emsp;#! Field option 4&emsp;&emsp;&emsp;[
 
 ### Keys: RASQL(1,2,3,4)
 
-#!DECLARE(%NKeyOpt1)&emsp;&emsp;&emsp;&emsp;#! Key option 1&emsp;&emsp;&emsp;[NO]                    #! Ignore this key <BR/>
-#!DECLARE(%NKeyOpt2)&emsp;&emsp;&emsp;&emsp;#! Key option 2 <BR/>
-#!DECLARE(%NKeyOpt3)&emsp;&emsp;&emsp;&emsp;#! Key option 3 <BR/>
-#!DECLARE(%NKeyOpt4)&emsp;&emsp;&emsp;&emsp;#! Key option 4&emsp;&emsp;&emsp;[EXTERNAL name]         #! External key name <BR/>
+DECLARE(%NKeyOpt1)&emsp;&emsp;&emsp;&emsp;#! Key option 1&emsp;&emsp;&emsp;[NO]                    #! Ignore this key <BR/>
+DECLARE(%NKeyOpt2)&emsp;&emsp;&emsp;&emsp;#! Key option 2 <BR/>
+DECLARE(%NKeyOpt3)&emsp;&emsp;&emsp;&emsp;#! Key option 3 <BR/>
+DECLARE(%NKeyOpt4)&emsp;&emsp;&emsp;&emsp;#! Key option 4&emsp;&emsp;&emsp;[EXTERNAL name]         #! External key name <BR/>
 
 ### Relations: RASQL(1,2,3,4)
 

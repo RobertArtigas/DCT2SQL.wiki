@@ -139,11 +139,11 @@ Please note that this template is the only one currently that will show you the 
 
 ## SQL Conversion
 
-* Engine: Mimer
-* Engine: MSSQL
-* Engine: MySQL
-* Engine: PostgreSQL
-*[Engine: SQLAnywhere](https://github.com/RobertArtigas/DCT2SQL/wiki/Engine:-SQLAnywhere )
+Engine: Mimer <BR/>
+Engine: MSSQL <BR/>
+Engine: MySQL <BR/>
+Engine: PostgreSQL <BR/>
+[Engine: SQLAnywhere](https://github.com/RobertArtigas/DCT2SQL/wiki/Engine:-SQLAnywhere) <BR/>
 
 ## SQL Post-Conversion
 

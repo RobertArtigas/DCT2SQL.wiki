@@ -30,7 +30,7 @@ Your first decision will be what SQL engine backend you will choose. Your option
 
 These are production level tools that I created from myself, support for myself, and use periodically. They took a while to build. 
 
-**FREE as to cost, copyrighted, MIT license, create your own as a derivative work, do your own support.**
+**FREE as to cost, copyrighted world wide, MIT license, create your own as a derivative work, do your own support.**
 
 Internally there is a variable called %BaseName that contains the SQL engine backend constant. When the DCT2SQL templates were refactored, parameters were passed more often. Some of the older engines were not converted, since they were not as popular.
 

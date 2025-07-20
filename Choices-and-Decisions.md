@@ -31,11 +31,11 @@ If you have a multiple-field-key for your primary record, change it to your seco
 ## RASQL(1,2,3,4) Options
 
 ### File: RASQL(1,2,3,4)
-DECLARE(%NFileUser)&emsp;&emsp;#! File user options [RASQL(,,,)] <BR/>
-DECLARE(%NFileOpt1)                    #! File option 1 [NO]                   #! Ignore this table <BR/>
-DECLARE(%NFileOpt2)                    #! File option 2 <BR/>
-DECLARE(%NFileOpt3)                    #! File option 3 <BR/>
-DECLARE(%NFileOpt4)                    #! File option 4 [EXTERNAL name]        #! External table name <BR/>    
+DECLARE(%NFileUser)&emsp;&emsp;&emsp;&emsp;#! File user options&emsp;[RASQL(,,,)] <BR/>
+DECLARE(%NFileOpt1)&emsp;&emsp;&emsp;&emsp;#! File option 1&emsp;&emsp;[NO]                   #! Ignore this table <BR/>
+DECLARE(%NFileOpt2)&emsp;&emsp;&emsp;&emsp;#! File option 2&emsp;&emsp;<BR/>
+DECLARE(%NFileOpt3)&emsp;&emsp;&emsp;&emsp;#! File option 3&emsp;&emsp;<BR/>
+DECLARE(%NFileOpt4)&emsp;&emsp;&emsp;&emsp;#! File option 4&emsp;&emsp;[EXTERNAL name]        #! External table name <BR/>    
 
 ### Field: RASQL(1,2,3,4)
 

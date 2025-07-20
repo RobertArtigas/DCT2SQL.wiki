@@ -24,7 +24,7 @@ Consider your short term, medium term, and long term; goals and choices.
 
 ## SQL engine backend
 
-Your first decision will be what SQL engine backend you will choose. Your options are **PostgreSQL**, **MySQL**, **MSSQL**, **SQLAnywhere**, and **Mimer**.These templates have been around since _**1998-1999**_ when they were started doing conversions at that time for a few individuals.  You need something else, you can choose to take the templates and build the option for your preferred engine. 
+Your first decision will be what SQL engine backend you will choose. Your options are **PostgreSQL**, **MySQL**, **MSSQL**, **SQLAnywhere**, and **Mimer**.These templates have been around since _**1998-1999**_ when they were started for doing conversions at that time for a few individuals.  You need something else, you can choose to take the templates and build the option for your preferred engine. 
 
 **They are free, they are MIT license, they have documentation, and they are not officially supported.** I will answer questions on the forums, and will continue enhancing the documentation as time allows. I will accept new engine backend submissions, corrections, and enhancements to the template to evaluate, IF and WHEN they make it to the official DCT2SQL installer, at my discretion, choice, and timing. 
 

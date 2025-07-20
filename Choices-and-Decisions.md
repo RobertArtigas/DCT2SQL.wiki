@@ -35,6 +35,7 @@ These are production level tools that I created from myself, support for myself,
 Internally there is a variable called %BaseName that contains the SQL engine backend constant. When the DCT2SQL templates were refactored, parameters were passed more often. Some of the older engines were not converted, since they were not as popular.
 
 | | |
+|:-----|:-----:|-----:|
 | #DECLARE(%BaseName) | #! Define the BACKEND here |
 | #SET(%BaseName, 'PSQL') | #! PSQL: ??? <BR/> 
 | #SET(%BaseName, 'INTERBASE') &emsp;&emsp;&emsp;&emsp; #! INTERBASE: ??? <BR/>
@@ -49,6 +50,7 @@ Internally there is a variable called %BaseName that contains the SQL engine bac
 | #SET(%BaseName, 'MSSQL') &emsp;&emsp;&emsp;&emsp; #! MSSQL:         RAYS.2018.06.03: Tested. <BR/>
 | #SET(%BaseName, 'MIMER') &emsp;&emsp;&emsp;&emsp; #! MIMER:         RAYS.2018.04.07: Tested. <BR/>
 | #SET(%BaseName, 'METABASE') &emsp;&emsp;&emsp;&emsp; #! METABASE:      Generic-Skeleton. NO backend. <BR/>
+|:-----|:-----:|-----:|
 | | | 
 
 

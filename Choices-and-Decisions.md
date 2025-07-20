@@ -22,13 +22,27 @@ Consider your short term, medium term, and long term; goals and choices.
 
 ## Primary Single-Field-Key
 
-There is one for every table and there will be validations checks for it. So you are going to need a primary single-field-key for every table you will need to convert.
+There is one for every table and there will be validations checks for it. So you are going to need a **primary single-field-key** for every table you will need to convert.
 
-Furthermore, that primary key will need to be a single-field-key. That single field is either a GUID type field or an Auto-Increment type field. Makes sure that you have a UNIQUE record for each record in your table. That is a design constraint for the DCT2SQL templates. There is no way to get around it since all template code is based on that constraint.
+Furthermore, that primary key will need to be a single-field-key. That single field is either a **GUID type** field or an **Auto-Increment type** field. This makes sure that you have a **UNIQUE record** for each record in your table. That is a design constraint for the DCT2SQL templates. There is no way to get around it since all template code is based on that constraint.
 
-If you have a multiple-field-key for your primary record, change it to your second key, create a primary single-field-key for your dictionary and you can continue. This will eliminate a number of browse and process errors that will cause time to disappear into a black hole of frustration.
+If you have a multiple-field-key for your primary record, change it to your second key, create a primary single-field-key for your dictionary and you can continue. This should eliminate a number of possible browse and process errors that will cause time to disappear into a black hole of frustration.
+
+## RASQL(,,,) Options
+
+### File: RASQL(1,2,3,4)
+DECLARE(%NFileUser)                    #! File user options [RASQL(,,,)] <BR/>
+DECLARE(%NFileOpt1)                    #! File option 1 [NO]                   #! Ignore this table <BR/>
+DECLARE(%NFileOpt2)                    #! File option 2 <BR/>
+DECLARE(%NFileOpt3)                    #! File option 3 <BR/>
+DECLARE(%NFileOpt4)                    #! File option 4 [EXTERNAL name]        #! External table name <BR/>    
+
+### Field: RASQL(1,2,3,4)
 
 
+### Keys: RASQL(1,2,3,4)
+
+### Relations: RASQL(1,2,3,4)
 
 ##
 

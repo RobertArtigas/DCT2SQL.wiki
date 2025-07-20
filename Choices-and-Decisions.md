@@ -39,19 +39,16 @@ Internally there is a variable called %BaseName that contains the SQL engine bac
 | #SET(%BaseName, 'PSQL') &nbsp; &nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;| #! PSQL: | ??? &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;|
 | #SET(%BaseName, 'PSQL') | #! INTERBASE: &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; | ???  |
 | #SET(%BaseName, 'PERVASIVE') | #! PERVASIVE: | ??? |
-| #SET(%BaseName, 'FIREBIRD') &emsp;&emsp;&emsp;&emsp;  #! FIREBIRD: ???
+| #SET(%BaseName, 'FIREBIRD') &emsp;&emsp;&emsp;&emsp; | #! FIREBIRD:| ???
 | #SET(%BaseName, 'SYBASE') &emsp;&emsp;&emsp;&emsp; #! SYBASE: ???
-| #SET(%BaseName, 'DB2') &emsp;&emsp;&emsp;&emsp; #! DB2: ???
-| #SET(%BaseName, 'ORACLE') &emsp;&emsp;&emsp;&emsp; #! ORACLE: ???
-| #SET(%BaseName, 'MYSQL') &emsp;&emsp;&emsp;&emsp; #! MYSQL:         RAYS.2018.09.03: Tested.
-| #SET(%BaseName, 'SQLANYWHERE') &emsp;&emsp;&emsp;&emsp; #! SQLANYWHERE:   RAYS.2018.06.12: Tested.
-| #SET(%BaseName, 'POSTGRESQL') &emsp;&emsp;&emsp;&emsp; #! POSTGRESQL:    RAYS.2018.06.10: Tested.
-| #SET(%BaseName, 'MSSQL') &emsp;&emsp;&emsp;&emsp; #! MSSQL:         RAYS.2018.06.03: Tested.
-| #SET(%BaseName, 'MIMER') &emsp;&emsp;&emsp;&emsp; #! MIMER:         RAYS.2018.04.07: Tested.
+| #SET(%BaseName, 'DB2') &emsp;&emsp;&emsp;&emsp; | #! DB2: | ???
+| #SET(%BaseName, 'ORACLE') &emsp;&emsp;&emsp;&emsp; | #! ORACLE: | ???
+| #SET(%BaseName, 'MYSQL') &emsp;&emsp;&emsp;&emsp;| #! MYSQL:| RAYS.2018.09.03: Tested.
+| #SET(%BaseName, 'SQLANYWHERE') &emsp;&emsp;&emsp;&emsp; | #! SQLANYWHERE: | RAYS.2018.06.12: Tested.
+| #SET(%BaseName, 'POSTGRESQL') &emsp;&emsp;&emsp;&emsp; | #! POSTGRESQL: | RAYS.2018.06.10: Tested.
+| #SET(%BaseName, 'MSSQL') &emsp;&emsp;&emsp;&emsp; | #! MSSQL: | RAYS.2018.06.03: Tested.
+| #SET(%BaseName, 'MIMER') &emsp;&emsp;&emsp;&emsp; | #! MIMER: | RAYS.2018.04.07: Tested.
 | #SET(%BaseName, 'METABASE') &emsp;&emsp;&emsp;&emsp; | #! METABASE: | Generic-Skeleton. NO backend. |
-|:-----|:-----:|-----:|
-| | | 
-
 
 ## RASQL(1,2,3,4) Options
 

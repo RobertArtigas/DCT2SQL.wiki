@@ -34,8 +34,8 @@ These are production level tools that I created from myself, support for myself,
 
 Internally there is a variable called %BaseName that contains the SQL engine backend constant. When the DCT2SQL templates were refactored, parameters were passed more often. Some of the older engines were not converted, since they were not as popular.
 
-#DECLARE(%BaseName) &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; #! Define the BACKEND here <BR/>
-#SET(%BaseName, 'PSQL') &emsp;&emsp;&emsp;&emsp;&emsp;&emsp; #! PSQL: ??? <BR/> 
+#DECLARE(%BaseName) &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; #! Define the BACKEND here <BR/>
+#SET(%BaseName, 'PSQL') &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; #! PSQL: ??? <BR/> 
 #SET(%BaseName, 'INTERBASE') &emsp;&emsp;&emsp;&emsp; #! INTERBASE: ??? <BR/>
 #SET(%BaseName, 'PERVASIVE') &emsp;&emsp;&emsp;&emsp; #! PERVASIVE: ??? <BR/>
 #SET(%BaseName, 'FIREBIRD') &emsp;&emsp;&emsp;&emsp;  #! FIREBIRD: ??? <BR/>

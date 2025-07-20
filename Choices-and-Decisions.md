@@ -89,11 +89,11 @@ DECLARE(%NRelationOpt4)&emsp;&emsp;&emsp;&emsp;#! Relation option 4&emsp;&emsp;&
 
 There is one for every table and there will be validations checks for it. So you are going to need a **primary single-field-key** for every table you will need to convert.
 
-Furthermore, that primary key will need to be a single-field-key. 
+**Furthermore, that primary key will need to be a single-field-key.** 
 
-That single field is either a **GUID type** field or an **Auto-Increment type** field. This makes sure that you have a **UNIQUE record** for each record in your table. That is a design constraint for the DCT2SQL templates. There is no way to get around it since all template code is based on that constraint.
+That single field is either a **GUID type** field or an **Auto-Increment type** field. This makes sure that you have a **UNIQUE record** for each record in your table. That is a design constraint for the DCT2SQL templates. There is no way to get around this requirement, since all template code is based on that very specific constraint.
 
-If you have a multiple-field-key for your primary record, change it to your second key, create a primary single-field-key for your dictionary and you can continue. This should eliminate a number of possible browse and process errors that will cause time to disappear into a black hole of frustration.
+If you have a **multiple-field-key** for your primary record, change it to your second key, create a primary **single-field-key** for your dictionary and you can continue. This should eliminate a number of possible browse and process errors that will cause time to disappear into a black hole of frustration.
 
 
 ##

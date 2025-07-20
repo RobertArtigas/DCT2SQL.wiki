@@ -40,7 +40,7 @@ Internally there is a variable called %BaseName that contains the SQL engine bac
 | #SET(%BaseName, 'PSQL') | #! INTERBASE: &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; | ???  |
 | #SET(%BaseName, 'PERVASIVE') | #! PERVASIVE: | ??? |
 | #SET(%BaseName, 'FIREBIRD') &emsp;&emsp;&emsp;&emsp; | #! FIREBIRD:| ???
-| #SET(%BaseName, 'SYBASE') &emsp;&emsp;&emsp;&emsp; #! SYBASE: ???
+| #SET(%BaseName, 'SYBASE') &emsp;&emsp;&emsp;&emsp; | #! SYBASE: | ???
 | #SET(%BaseName, 'DB2') &emsp;&emsp;&emsp;&emsp; | #! DB2: | ???
 | #SET(%BaseName, 'ORACLE') &emsp;&emsp;&emsp;&emsp; | #! ORACLE: | ???
 | #SET(%BaseName, 'MYSQL') &emsp;&emsp;&emsp;&emsp;| #! MYSQL:| RAYS.2018.09.03: Tested.

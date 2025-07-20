@@ -34,27 +34,21 @@ These are production level tools that I created from myself, support for myself,
 
 Internally there is a variable called %BaseName that contains the SQL engine backend constant. When the DCT2SQL templates were refactored, parameters were passed more often. Some of the older engines were not converted, since they were not as popular.
 
-| #DECLARE(%BaseName) | #! Define the BACKEND here | |
+| #DECLARE(%BaseName) | #! Define the BACKEND here | #! Implementation Date |
 |:-----|:-----|:-----|
 | #SET(%BaseName, 'PSQL') &nbsp; &nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;| #! PSQL: | ??? &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;|
 | #SET(%BaseName, 'PSQL') | #! INTERBASE: &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; | ???  |
 | #SET(%BaseName, 'PERVASIVE') | #! PERVASIVE: | ??? |
-
-|:-----|:-----:|-----:|
-| #DECLARE(%BaseName) | #! Define the BACKEND here |
-| #SET(%BaseName, 'PSQL') | #! PSQL: ??? <BR/> 
-| #SET(%BaseName, 'INTERBASE') &emsp;&emsp;&emsp;&emsp; #! INTERBASE: ??? <BR/>
-| #SET(%BaseName, 'PERVASIVE') &emsp;&emsp;&emsp;&emsp; #! PERVASIVE: ??? <BR/>
-| #SET(%BaseName, 'FIREBIRD') &emsp;&emsp;&emsp;&emsp;  #! FIREBIRD: ??? <BR/>
-| #SET(%BaseName, 'SYBASE') &emsp;&emsp;&emsp;&emsp; #! SYBASE: ??? <BR/>
-| #SET(%BaseName, 'DB2') &emsp;&emsp;&emsp;&emsp; #! DB2: ??? <BR/>
-| #SET(%BaseName, 'ORACLE') &emsp;&emsp;&emsp;&emsp; #! ORACLE: ??? <BR/>
-| #SET(%BaseName, 'MYSQL') &emsp;&emsp;&emsp;&emsp; #! MYSQL:         RAYS.2018.09.03: Tested. <BR/> 
-| #SET(%BaseName, 'SQLANYWHERE') &emsp;&emsp;&emsp;&emsp; #! SQLANYWHERE:   RAYS.2018.06.12: Tested. <BR/>
-| #SET(%BaseName, 'POSTGRESQL') &emsp;&emsp;&emsp;&emsp; #! POSTGRESQL:    RAYS.2018.06.10: Tested. <BR/>
-| #SET(%BaseName, 'MSSQL') &emsp;&emsp;&emsp;&emsp; #! MSSQL:         RAYS.2018.06.03: Tested. <BR/>
-| #SET(%BaseName, 'MIMER') &emsp;&emsp;&emsp;&emsp; #! MIMER:         RAYS.2018.04.07: Tested. <BR/>
-| #SET(%BaseName, 'METABASE') &emsp;&emsp;&emsp;&emsp; #! METABASE:      Generic-Skeleton. NO backend. <BR/>
+| #SET(%BaseName, 'FIREBIRD') &emsp;&emsp;&emsp;&emsp;  #! FIREBIRD: ???
+| #SET(%BaseName, 'SYBASE') &emsp;&emsp;&emsp;&emsp; #! SYBASE: ???
+| #SET(%BaseName, 'DB2') &emsp;&emsp;&emsp;&emsp; #! DB2: ???
+| #SET(%BaseName, 'ORACLE') &emsp;&emsp;&emsp;&emsp; #! ORACLE: ???
+| #SET(%BaseName, 'MYSQL') &emsp;&emsp;&emsp;&emsp; #! MYSQL:         RAYS.2018.09.03: Tested.
+| #SET(%BaseName, 'SQLANYWHERE') &emsp;&emsp;&emsp;&emsp; #! SQLANYWHERE:   RAYS.2018.06.12: Tested.
+| #SET(%BaseName, 'POSTGRESQL') &emsp;&emsp;&emsp;&emsp; #! POSTGRESQL:    RAYS.2018.06.10: Tested.
+| #SET(%BaseName, 'MSSQL') &emsp;&emsp;&emsp;&emsp; #! MSSQL:         RAYS.2018.06.03: Tested.
+| #SET(%BaseName, 'MIMER') &emsp;&emsp;&emsp;&emsp; #! MIMER:         RAYS.2018.04.07: Tested.
+| #SET(%BaseName, 'METABASE') &emsp;&emsp;&emsp;&emsp; | #! METABASE: | Generic-Skeleton. NO backend. |
 |:-----|:-----:|-----:|
 | | | 
 

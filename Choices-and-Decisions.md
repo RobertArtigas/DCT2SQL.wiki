@@ -31,6 +31,7 @@ If you have a multiple-field-key for your primary record, change it to your seco
 ## RASQL(1,2,3,4) Options
 
 ### File: RASQL(1,2,3,4)
+
 DECLARE(%NFileOpt1)&emsp;&emsp;&emsp;&emsp;#! File option 1&emsp;&emsp;&emsp;[NO]                   #! Ignore this table <BR/>
 DECLARE(%NFileOpt2)&emsp;&emsp;&emsp;&emsp;#! File option 2&emsp;&emsp;&emsp;<BR/>
 DECLARE(%NFileOpt3)&emsp;&emsp;&emsp;&emsp;#! File option 3&emsp;&emsp;&emsp;<BR/>
@@ -38,6 +39,10 @@ DECLARE(%NFileOpt4)&emsp;&emsp;&emsp;&emsp;#! File option 4&emsp;&emsp;&emsp;[EX
 
 ### Field: RASQL(1,2,3,4)
 
+DECLARE(%NFieldOpt1)&emsp;&emsp;&emsp;&emsp;#! Field option 1&emsp;&emsp;&emsp;[NO]                  #! Ignore this field
+DECLARE(%NFieldOpt2)&emsp;&emsp;&emsp;&emsp;#! Field option 2&emsp;&emsp;&emsp;[<FieldType>]         #! SQL field type override
+DECLARE(%NFieldOpt3)&emsp;&emsp;&emsp;&emsp;#! Field option 3&emsp;&emsp;&emsp;[<Default>]           #! SQL field default override
+DECLARE(%NFieldOpt4)&emsp;&emsp;&emsp;&emsp;#! Field option 4&emsp;&emsp;&emsp;[EXTERNAL name]       #! External field name
 
 ### Keys: RASQL(1,2,3,4)
 

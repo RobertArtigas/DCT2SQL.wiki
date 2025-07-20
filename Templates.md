@@ -11,7 +11,7 @@ These templates are the check and audit verifications that you should attempt to
 If you have done a few conversions from ISAM to SQL, experience will have taught you to get your ISAM dictionary as clean as possible.
 That is the "why" reason these before conversion AUDIT templates exist. 
 
-There has been "some" cleaning up of every ISAM dictionary that has been converted, by everyone that has provided feedback.
+There has been "some" cleaning up of every ISAM dictionary that has been converted to an SQL engine, by everyone that has provided feedback.
 
 ### Verify GUID Implementation
 

@@ -43,6 +43,7 @@ Internally there is a variable called %BaseName that contains the SQL engine bac
 | #SET(%BaseName, 'SYBASE') &emsp;&emsp;&emsp;&emsp; | #! SYBASE: | ???
 | #SET(%BaseName, 'DB2') &emsp;&emsp;&emsp;&emsp; | #! DB2: | ???
 | #SET(%BaseName, 'ORACLE') &emsp;&emsp;&emsp;&emsp; | #! ORACLE: | ???
+| #SET(%BaseName, 'SQLITE') &emsp;&emsp;&emsp;&emsp; | #! SQLITE: | ???
 | #SET(%BaseName, 'MYSQL') &emsp;&emsp;&emsp;&emsp;| #! MYSQL:| RAYS.2018.09.03: Tested.
 | #SET(%BaseName, 'SQLANYWHERE') &emsp;&emsp;&emsp;&emsp; | #! SQLANYWHERE: | RAYS.2018.06.12: Tested.
 | #SET(%BaseName, 'POSTGRESQL') &emsp;&emsp;&emsp;&emsp; | #! POSTGRESQL: | RAYS.2018.06.10: Tested.

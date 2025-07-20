@@ -71,14 +71,14 @@ DECLARE(%NFieldOpt2)&emsp;&emsp;&emsp;&emsp;#! Field option 2&emsp;&emsp;&emsp;[
 DECLARE(%NFieldOpt3)&emsp;&emsp;&emsp;&emsp;#! Field option 3&emsp;&emsp;&emsp;[Default]             #! SQL field default override <BR/>
 DECLARE(%NFieldOpt4)&emsp;&emsp;&emsp;&emsp;#! Field option 4&emsp;&emsp;&emsp;[EXTERNAL name]       #! External field name <BR/>
 
-### Keys: RASQL(1,2,3,4)
+### Key: RASQL(1,2,3,4)
 
 DECLARE(%NKeyOpt1)&emsp;&emsp;&emsp;&emsp;#! Key option 1&emsp;&emsp;&emsp;[NO]                    #! Ignore this key <BR/>
 DECLARE(%NKeyOpt2)&emsp;&emsp;&emsp;&emsp;#! Key option 2 <BR/>
 DECLARE(%NKeyOpt3)&emsp;&emsp;&emsp;&emsp;#! Key option 3 <BR/>
 DECLARE(%NKeyOpt4)&emsp;&emsp;&emsp;&emsp;#! Key option 4&emsp;&emsp;&emsp;[EXTERNAL name]         #! External key name <BR/>
 
-### Relations: RASQL(1,2,3,4)
+### Relation: RASQL(1,2,3,4)
 
 DECLARE(%NRelationOpt1)&emsp;&emsp;&emsp;&emsp;#! Relation option 1&emsp;&emsp;&emsp;[NO]               #! Ignore this relation <BR/>
 DECLARE(%NRelationOpt2)&emsp;&emsp;&emsp;&emsp;#! Relation option 2 <BR/>

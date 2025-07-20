@@ -139,7 +139,6 @@ Please note that this template is the only one currently that will show you the 
 
 ## SQL Conversion
 
-* Engine: Metabase - Skeleton
 * Engine: Mimer
 * Engine: MSSQL
 * Engine: MySQL

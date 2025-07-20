@@ -137,11 +137,13 @@ Please note that this template is the only one currently that will show you the 
 ![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/DCT2SQL_UTIL_LENGTHS_04.png)
 ![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/DCT2SQL_UTIL_LENGTHS_05.png)
 
-
-
-
 ## SQL Conversion
 
+* Engine: Mimer
+* Engine: MSSQL
+* Engine: MySQL
+* Engine: PostgreSQL
+* Engine: SQLAnywhere
 
 ## SQL Post-Conversion
 

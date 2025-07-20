@@ -10,7 +10,9 @@ If you are a small to medium Clarion shop or a single person developer and suppo
 
 The most important part of the **conversion criteria** is your _customer base_. They just want to use your solution to run their business with the minimum amount of training and effort. You provide manuals and support. You provide periodic releases to update the software if their yearly subscription is up-to-date. Table conversions are taken care off automatically by the software. They have read the part of the manual that shows how to do backups and do not skip the prompt to do a backup to a different location, backing up every day. If they are small businesses, they have no IT staff.
 
-If you go and replace your ISAM solution for an SQL solution, you have just added a level of complexity to the backup and support issues. So make sure you have easy ways for your customer base to deal with these issues. As much as you can, have automated everything with a backup to another location. Have some programs or utilities that can do diagnostics on the hardware, devices, and network. Make sure you have the up-to-date configurations of your customers. There will be a need to think about these things up front, before you start rolling out conversion installs.
+If you go and replace your ISAM solution for an SQL solution, you have just added a level of complexity to the backup and support issues. 
+
+So make sure you have easy ways for your customer base to deal with these issues. As much as you can, have automated everything with a backup to another location. Have some programs or utilities that can do diagnostics on the hardware, devices, and network. Make sure you have the up-to-date configurations of your customers. There will be a need to think about these things up front, before you start rolling out conversion installs.
     
 **Recall that while you have might experience in an IT background, your customers might not.**
 

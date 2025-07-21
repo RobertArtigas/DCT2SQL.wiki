@@ -16,7 +16,7 @@ There has been "some" cleaning up of every ISAM dictionary that has been convert
 [Verify GUID Implementation](https://github.com/RobertArtigas/DCT2SQL/wiki/Verify-GUID-Implementation) <BR/>
 [Verify Data Load Order](https://github.com/RobertArtigas/DCT2SQL/wiki/Verify-Data-Load-Order) <BR/>
 [Verify Table PREFIX Order]() <BR/>
-[Verify FILE information]() <BR/>
+[Verify FILE information](https://github.com/RobertArtigas/DCT2SQL/wiki/Verify-File-Information) <BR/>
 
 [Check RESERVED Words]() <BR/>
 [Check DUPLICATE Table Keys]() <BR/>

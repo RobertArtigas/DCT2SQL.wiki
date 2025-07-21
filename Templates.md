@@ -20,20 +20,6 @@ There has been "some" cleaning up of every ISAM dictionary that has been convert
 
 ### Verify Table PREFIX Order
 
-Please note that this template is the only one currently that will show you the ALIAS in your dictionary. The prefix has to be unique. This is where some discipline and internal standards for your dictionary makes a big difference.
-
-###
-![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/DCT2SQL_UTIL_PREFIX_01.png)
-###
-![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/DCT2SQL_UTIL_PREFIX_02.png)
-###
-![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/DCT2SQL_UTIL_PREFIX_03.png)
-###
-![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/DCT2SQL_UTIL_PREFIX_04.png)
-###
-![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/DCT2SQL_UTIL_PREFIX_12.png)
-###
-![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/DCT2SQL_UTIL_PREFIX_14.png)
 
 
 ### Verify FILE information

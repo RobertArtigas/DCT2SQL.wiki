@@ -22,7 +22,7 @@ There has been "some" cleaning up of every ISAM dictionary that has been convert
 [Check DUPLICATE Table Keys](https://github.com/RobertArtigas/DCT2SQL/wiki/Check-DUPLICATE-Table-Keys) <BR/>
 [Check XREF Field Names](https://github.com/RobertArtigas/DCT2SQL/wiki/Check-XREF-Field-Names) <BR/>
 [Check XREF Key Names](https://github.com/RobertArtigas/DCT2SQL/wiki/Check-XREF-Key-Names) <BR/>
-[Check LENGTHS of names]() <BR/>
+[Check LENGTHS of names](https://github.com/RobertArtigas/DCT2SQL/wiki/Check-LENGTH-Names) <BR/>
 
 
 ## SQL Conversion

@@ -19,7 +19,7 @@ There has been "some" cleaning up of every ISAM dictionary that has been convert
 [Verify FILE information](https://github.com/RobertArtigas/DCT2SQL/wiki/Verify-File-Information) <BR/>
 
 [Check RESERVED Words]() <BR/>
-[Check DUPLICATE Table Keys]() <BR/>
+[Check DUPLICATE Table Keys](https://github.com/RobertArtigas/DCT2SQL/wiki/Check-DUPLICATE-Table-Keys) <BR/>
 [Check XREF Field Names]() <BR/>
 [Check XREF Key Names]() <BR/>
 [Check LENGTHS of names]() <BR/>

@@ -34,16 +34,6 @@ There has been "some" cleaning up of every ISAM dictionary that has been convert
 
 ### Check XREF field names
 
-###
-![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/DCT2SQL_XREF_FIELDS_01.png)
-###
-![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/DCT2SQL_XREF_FIELDS_02.png)
-###
-![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/DCT2SQL_XREF_FIELDS_03.png)
-###
-![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/DCT2SQL_XREF_FIELDS_04.png)
-![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/DCT2SQL_XREF_FIELDS_05.png)
-
 ### Check XREF key names
 
 ###

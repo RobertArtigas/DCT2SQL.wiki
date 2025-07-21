@@ -18,7 +18,7 @@ There has been "some" cleaning up of every ISAM dictionary that has been convert
 [Verify Table PREFIX Order](https://github.com/RobertArtigas/DCT2SQL/wiki/Verify-Table-Prefix-Order) <BR/>
 [Verify FILE information](https://github.com/RobertArtigas/DCT2SQL/wiki/Verify-File-Information) <BR/>
 
-[Check RESERVED Words]() <BR/>
+[Check RESERVED Words](https://github.com/RobertArtigas/DCT2SQL/wiki/Check-RESERVED-Words) <BR/>
 [Check DUPLICATE Table Keys](https://github.com/RobertArtigas/DCT2SQL/wiki/Check-DUPLICATE-Table-Keys) <BR/>
 [Check XREF Field Names]() <BR/>
 [Check XREF Key Names]() <BR/>

@@ -13,16 +13,16 @@ That is the "why" reason these before conversion AUDIT templates exist.
 
 There has been "some" cleaning up of every ISAM dictionary that has been converted to an SQL engine, by everyone that has provided feedback.
 
-[Verify GUID Implementation]()
-[Verify Data Load Order]()
-[Verify Table PREFIX Order]()
-[Verify FILE information]()
+[Verify GUID Implementation]() <BR/>
+[Verify Data Load Order]() <BR/>
+[Verify Table PREFIX Order]() <BR/>
+[Verify FILE information]() <BR/>
 
-[Check RESERVED Words]()
-[Check DUPLICATE Table Keys]()
-[Check XREF Field Names]()
-[Check XREF Key Names]()
-[Check LENGTHS of names]()
+[Check RESERVED Words]() <BR/>
+[Check DUPLICATE Table Keys]() <BR/>
+[Check XREF Field Names]() <BR/>
+[Check XREF Key Names]() <BR/>
+[Check LENGTHS of names]() <BR/>
 
 
 ## SQL Conversion

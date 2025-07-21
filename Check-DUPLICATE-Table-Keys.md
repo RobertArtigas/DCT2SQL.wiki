@@ -1,3 +1,12 @@
+###
+![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/DCT2SQL_UTIL_DUPKEYS_01.png)
+###
+![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/DCT2SQL_UTIL_DUPKEYS_02.png)
+###
+![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/DCT2SQL_UTIL_DUPKEYS_03.png)
+###
+![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/DCT2SQL_UTIL_DUPKEYS_04.png)
+
 ##
 
 [Code](https://github.com/RobertArtigas/DCT2SQL) 

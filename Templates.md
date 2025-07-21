@@ -36,16 +36,6 @@ There has been "some" cleaning up of every ISAM dictionary that has been convert
 
 ### Check XREF key names
 
-###
-![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/DCT2SQL_XREF_KEYS_01.png)
-###
-![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/DCT2SQL_XREF_KEYS_02.png)
-###
-![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/DCT2SQL_XREF_KEYS_03.png)
-###
-![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/DCT2SQL_XREF_KEYS_04.png)
-![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/DCT2SQL_XREF_KEYS_05.png)
-
 
 ### Check LENGTHS of names
 

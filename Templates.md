@@ -29,25 +29,8 @@ There has been "some" cleaning up of every ISAM dictionary that has been convert
 
 ### Check RESERVED words
 
-###
-![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/DCT2SQL_UTIL_RESERVED_01.png)
-###
-![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/DCT2SQL_UTIL_RESERVED_02.png)
-###
-![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/DCT2SQL_UTIL_RESERVED_03.png)
-###
-![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/DCT2SQL_UTIL_RESERVED_04.png)
-
 ### Check DUPLICATE table keys
 
-###
-![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/DCT2SQL_UTIL_DUPKEYS_01.png)
-###
-![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/DCT2SQL_UTIL_DUPKEYS_02.png)
-###
-![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/DCT2SQL_UTIL_DUPKEYS_03.png)
-###
-![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/DCT2SQL_UTIL_DUPKEYS_04.png)
 
 ### Check XREF field names
 

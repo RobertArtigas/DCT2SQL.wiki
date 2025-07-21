@@ -25,10 +25,32 @@
 ###
 ![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/D2M2_ENG00_POSTGRESQL_12.png)
 
-
-
-
 ## Combined DDL Script
+
+###
+![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/D2M2_ENG01_POSTGRESQL_01.png)
+###
+![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/D2M2_ENG01_POSTGRESQL_02.png)
+###
+![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/D2M2_ENG01_POSTGRESQL_03.png)
+###
+![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/D2M2_ENG01_POSTGRESQL_04.png)
+###
+![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/D2M2_ENG01_POSTGRESQL_05.png)
+###
+![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/D2M2_ENG01_POSTGRESQL_06.png)
+###
+![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/D2M2_ENG01_POSTGRESQL_07.png)
+###
+![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/D2M2_ENG01_POSTGRESQL_08.png)
+###
+![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/D2M2_ENG01_POSTGRESQL_09.png)
+###
+![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/D2M2_ENG01_POSTGRESQL_10.png)
+###
+![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/D2M2_ENG01_POSTGRESQL_11.png)
+###
+![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/D2M2_ENG01_POSTGRESQL_12.png)
 
 
 ##

@@ -8,7 +8,7 @@ There are **conversion** templates. You will have to select the type of backend 
 
 There are no **post-conversion** templates. Mostly after conversions you will be speeding up browses and creating filters for searching databases.
 
-
+<!--
 ## DCT2SQL
 ### Dictionary Validation
 
@@ -19,6 +19,8 @@ There are no **post-conversion** templates. Mostly after conversions you will be
 
 ##
 ## Editors
+
+-->
 
 ##
 

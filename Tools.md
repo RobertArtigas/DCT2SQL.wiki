@@ -6,7 +6,7 @@ The main tools here are the **DCT2SQL** utility [templates](https://github.com/R
 
 There are **conversion** [templates](https://github.com/RobertArtigas/DCT2SQL/wiki/Templates#sql-conversion). You will have to select the type of backend you want to use. Once you select the back end SQL processing engine, then the real fun begins. Your [To-Do-List](https://github.com/RobertArtigas/DCT2SQL/wiki/To-Do-List) really helps here. After you have cleaned up your dictionary take one of the lists for all the clean tables and use it as your _**this table is done**_ check off list. Then you choose priorities as to what to convert first.
 
-There are no **post-conversion** templates. Mostly after conversions you will be speeding up browses and creating filters for searching databases.
+There are no **post-conversion** [templates](https://github.com/RobertArtigas/DCT2SQL/wiki/Templates#sql-post-conversion). Mostly after conversions you will be speeding up browses and creating filters for searching databases.
 
 <!--
 ## DCT2SQL

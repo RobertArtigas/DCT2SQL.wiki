@@ -7,7 +7,7 @@
 ###
 ![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/DCT2SQL_UTIL_RESERVED_04.png)
 ###
-![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/DCT2SQL_UTIL_RESERVED_05.png)
+<!--[A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/DCT2SQL_UTIL_RESERVED_05.png) -->
 
 ##
 

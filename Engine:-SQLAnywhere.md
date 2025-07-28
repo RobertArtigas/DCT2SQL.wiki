@@ -29,7 +29,6 @@
 ##
 ###
 
-First, you must learn to control your self. The rest follows. Blessed is he who knows himself and commands himself, for the world is his and love and happiness and peace walk with him wherever he goes.<BR/>
-_Robert A. Heinlein_
-
+Let’s not wish we could turn back time or remake the universe according to our preference. Not when it would be far better and far easier to remake ourselves. <BR/>
+_-- Ryan Holiday_
 ##

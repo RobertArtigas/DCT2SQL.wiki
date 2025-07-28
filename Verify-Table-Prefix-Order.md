@@ -23,7 +23,6 @@ Please note that this template is the only one currently that will show you the 
 ##
 ###
 
-First, you must learn to control your self. The rest follows. Blessed is he who knows himself and commands himself, for the world is his and love and happiness and peace walk with him wherever he goes.<BR/>
-_Robert A. Heinlein_
-
+The way to create something great is to create something simple... progress requires simplicity; and simplicity requires ruthlessness. This helps to explain why simple is as rare as it is beautiful. <BR/>
+- [Richard Koch](https://mergersandinquisitions.com/net-worth-100-million-richard-koch/)
 ##

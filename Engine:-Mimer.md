@@ -29,7 +29,6 @@
 ##
 ###
 
-First, you must learn to control your self. The rest follows. Blessed is he who knows himself and commands himself, for the world is his and love and happiness and peace walk with him wherever he goes.<BR/>
-_Robert A. Heinlein_
-
+Communication is the highest-leverage career skill: If you’re not getting the reaction you want, focus on improving how you communicate rather than blaming others for not understanding.
+_- Wes Kao_
 ##

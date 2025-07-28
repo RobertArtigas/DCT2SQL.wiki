@@ -64,14 +64,12 @@
 ###
 
 Do not take the slights of the day personally. <BR/>
- <BR/>
 _- Marcus Aurelius_
 
 ##
 ###
 
 Technology doesn’t care about your opinions; it just keeps moving.  <BR/>
- <BR/>
 _- Gary Vaynerchuk_
 
 ##

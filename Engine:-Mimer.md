@@ -29,6 +29,6 @@
 ##
 ###
 
-Communication is the highest-leverage career skill: If you’re not getting the reaction you want, focus on improving how you communicate rather than blaming others for not understanding.
+Communication is the highest-leverage career skill: If you’re not getting the reaction you want, focus on improving how you communicate rather than blaming others for not understanding. <br/>
 _- Wes Kao_
 ##

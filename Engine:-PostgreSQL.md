@@ -63,7 +63,12 @@
 ##
 ###
 
-First, you must learn to control your self. The rest follows. Blessed is he who knows himself and commands himself, for the world is his and love and happiness and peace walk with him wherever he goes.<BR/>
-_Robert A. Heinlein_
+Do not take the slights of the day personally. <BR/>
+ <BR/>
+_- Marcus Aurelius_
+
+Technology doesn’t care about your opinions; it just keeps moving.  <BR/>
+ <BR/>
+_- Gary Vaynerchuk_
 
 ##

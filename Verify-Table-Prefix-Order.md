@@ -24,5 +24,6 @@ Please note that this template is the only one currently that will show you the 
 ###
 
 The way to create something great is to create something simple... progress requires simplicity; and simplicity requires ruthlessness. This helps to explain why simple is as rare as it is beautiful. <BR/>
-- [Richard Koch](https://mergersandinquisitions.com/net-worth-100-million-richard-koch/)
+_- [Richard Koch](https://mergersandinquisitions.com/net-worth-100-million-richard-koch/)_
+
 ##

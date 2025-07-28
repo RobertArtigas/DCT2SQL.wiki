@@ -19,7 +19,5 @@
 ##
 ###
 
-First, you must learn to control your self. The rest follows. Blessed is he who knows himself and commands himself, for the world is his and love and happiness and peace walk with him wherever he goes.<BR/>
-_Robert A. Heinlein_
-
-##
+When the power of love is greater than the love of power, there will be peace. <br/>
+_— Jimi Hendrix_

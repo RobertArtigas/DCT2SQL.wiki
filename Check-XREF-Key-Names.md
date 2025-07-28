@@ -19,7 +19,16 @@
 ##
 ###
 
-First, you must learn to control your self. The rest follows. Blessed is he who knows himself and commands himself, for the world is his and love and happiness and peace walk with him wherever he goes.<BR/>
-_Robert A. Heinlein_
+**DOGS** <br/>
+ <br/>
+Dogs die. But dogs live, too. <br/>
+Right up until they die, they live. <br/>
+They live brave, beautiful lives. <br/>
+They protect their families. And love us. <br/>
+And make our lives a little brighter. <br/>
+And they don't waste time <br/>
+being afraid of tomorrow. <br/>
+ <br/>
+_Dan Gemeinhart_ <br/>
 
 ##

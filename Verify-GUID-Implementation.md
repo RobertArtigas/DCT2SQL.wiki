@@ -24,7 +24,6 @@
 ##
 ###
 
-First, you must learn to control your self. The rest follows. Blessed is he who knows himself and commands himself, for the world is his and love and happiness and peace walk with him wherever he goes.<BR/>
-_Robert A. Heinlein_
-
+“Mozart was visited by a prospective student one day, who told the Master, 'I want you to teach me how to write a symphony.' Mozart said, 'I think it would be best if we start with something simpler first, like Minuets.'  Indignant, the student retorted, 'But you were writing symphonies when you were 8 years old!'  Mozart calmly replied, 'Yes...but I didn't have to ask how.' <br/>
+_- Chenmark blog_
 ##

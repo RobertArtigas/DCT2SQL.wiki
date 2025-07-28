@@ -21,7 +21,6 @@
 ##
 ###
 
-First, you must learn to control your self. The rest follows. Blessed is he who knows himself and commands himself, for the world is his and love and happiness and peace walk with him wherever he goes.<BR/>
-_Robert A. Heinlein_
-
+“What,” I said, “in your estimation, is the greatest good a man can do?” 'The greatest good he can do is to cultivate himself, develop his powers, in order that he may be of greater use to humanity.'” <BR/>
+_- [Orison Swett Marden](https://en.wikipedia.org/wiki/Orison_Swett_Marden)_
 ##

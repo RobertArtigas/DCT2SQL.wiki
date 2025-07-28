@@ -18,7 +18,22 @@
 ##
 ###
 
-First, you must learn to control your self. The rest follows. Blessed is he who knows himself and commands himself, for the world is his and love and happiness and peace walk with him wherever he goes.<BR/>
-_Robert A. Heinlein_
+Most people live life <br/>
+on the path we set for them. <br/>
+Too afraid <br/>
+to explore any other. <br/>
+But once in a while, <br/>
+people like you come along <br/>
+who knock down all the obstacles <br/>
+we put in your way. <br/>
+People who realize free will is a gift <br/>
+you'll never know how to use <br/>
+until you fight for it. <br/>
+I think that's the <br/>
+Chairman's real plan <br/>
+that maybe one day <br/>
+we won't write the plan. <br/>
+You will. <br/>
+ _Harry - The Adjustment Bureau_ <br/>
 
 ##

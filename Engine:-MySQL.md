@@ -50,7 +50,8 @@
 ##
 ###
 
-First, you must learn to control your self. The rest follows. Blessed is he who knows himself and commands himself, for the world is his and love and happiness and peace walk with him wherever he goes.<BR/>
-_Robert A. Heinlein_
+When we focus on the competition, we become reactive. When we focus on improving ourselves, we become innovative. <BR/>
+
+_-- Simon Sinek_
 
 ##

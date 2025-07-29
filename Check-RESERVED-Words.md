@@ -42,7 +42,7 @@ But my trip is mad, I ain’t finished, I got loads <BR/>
 I think I’m up for the challenge <BR/>
 To show I got me some mileage <BR/>
 I bought a car and a cottage <BR/>
-I got Suzanne in my baggage <BR/>
+I got 'Suzanne' in my baggage <BR/>
 Got a list in my bucket <BR/>
 Squeeze the sponge, drop the pocket <BR/>
 I fit in any socket <BR/>

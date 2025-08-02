@@ -71,7 +71,8 @@ Additional creation of records can also occur from other external sources. You'r
 
 The **GREEN** block are the standard NetTalk fields that help with synchronization. Pay attentions to the NetTalk options.
 
-The **YELLOW** block is a couple of keys that have duplicate entries for which the SQL is not necessary.
+The **YELLOW** block is a couple of keys that have duplicate entries for which the SQL indexes are not necessary.
+So the SQL side descending indexes are not generated.
 
 ![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/DCT2SQL_UTIL_GUID_08.png)
 

@@ -67,7 +67,10 @@ The **RED** block highlights the standard external names for the NetTalk indexes
 The **PURPLE** block shows the initialization values for all field. Everything gets initialized.
 This simplifies the creation of good records. This is a programming convention. 
 Creation of records can happen from the SQL engine or from Clarion. This takes care of two sources of creation.
+
 Additional creation of records can also occur from other external sources. You're responsible for convention.
+Uninitialed records with bad values in fields will come back and haunt you at the most inconvenient time.
+So it is better to initialize everything even if you have to go the NULL initialization route.
 
 The **GREEN** block are the standard NetTalk fields that help with synchronization. Pay attentions to the NetTalk options.
 

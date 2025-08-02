@@ -47,13 +47,15 @@ The **GREEN** block contains a "1:MANY" relationship between the primary key and
  Part of the naming convention is the four alphanumeric characters prefix for the file. 
  The prefix becomes five alphanumeric characters for aliases.
 
+<!--
 _pkey    Primary Key
 _ukey    Unique Key
 _key     Duplicate Key
 _fkey    Foreign Key
+-->
 
-
-The **YELLOW** block 
+The **YELLOW** block contains the external name for the relationships. 
+ The external names are substituted for the DCT2SQL generated names when the DDL gets generated.
 
 ![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/DCT2SQL_UTIL_GUID_07.png)
 

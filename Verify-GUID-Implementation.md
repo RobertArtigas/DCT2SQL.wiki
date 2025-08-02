@@ -4,7 +4,8 @@ This template is very useful if you have decided to create a complete GUID based
 
 If you are converting from an ISAM implementation,
  your dictionary might not be as well-defined as the current images or reports. Work on your most important primary 
- use files first. Those will give you better results and eliminate possible errors.
+ use files first. Working on those first, will give you better results and eliminate possible errors on the items 
+ that are use the most in production.
 
 ###
 ![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/DCT2SQL_UTIL_GUID_01.png)

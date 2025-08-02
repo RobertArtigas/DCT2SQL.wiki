@@ -34,6 +34,27 @@ The **YELLOW** block is the relation information.
 ![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/DCT2SQL_UTIL_GUID_06.png)
 
 ###
+
+The **RED** block shows the children GUID that are set up when relations are established by a parent. 
+ That is why the initial value is spaces. Please note that the field option is set up as a type GUID.
+ The field name is an internal naming standard to keep things consistently named.
+
+The **PURPLE** block is the field name used in the primary key. The initial field value is set at record creation
+ with the standard procedure ryb_MakeGUID(). The first option is for NetTalk. The second option is for SQL identification purposes.
+
+The **GREEN** block contains a "1:MANY" relationship between the primary key and a foreign key in another table.
+ Looking at the keys above the block, show there is a consistent naming convention for the keys.
+ Part of the naming convention is the four alphanumeric characters prefix for the file. 
+ The prefix becomes five alphanumeric characters for aliases.
+
+_pkey    Primary Key
+_ukey    Unique Key
+_key     Duplicate Key
+_fkey    Foreign Key
+
+
+The **YELLOW** block 
+
 ![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/DCT2SQL_UTIL_GUID_07.png)
 
 ###

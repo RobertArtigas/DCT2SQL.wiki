@@ -70,7 +70,7 @@ Creation of records can happen from the SQL engine or from Clarion. This takes c
 
 Additional creation of records can also occur from other external sources. You're responsible for convention.
 Uninitialed records with bad values in fields will come back and haunt you at the most inconvenient time.
-So it is better to initialize everything even if you have to go the NULL initialization route.
+So it is better to initialize everything even if you have to go the **NULL** initialization route.
 
 The **GREEN** block are the standard NetTalk fields that help with synchronization. Pay attentions to the NetTalk options.
 
@@ -81,6 +81,11 @@ So the SQL side descending indexes are not generated.
 
 ###
 
+This is the generic SQL work record for usage in temporary queries.
+
+The **RED** block are the minimal counts for this generic SQL file.
+
+The **PURPLE** block is the primary key definition.
 
 ![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/DCT2SQL_UTIL_GUID_09.png)
 

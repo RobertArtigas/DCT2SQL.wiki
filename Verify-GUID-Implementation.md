@@ -60,9 +60,24 @@ The **YELLOW** block contains the external name for the relationships.
 ![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/DCT2SQL_UTIL_GUID_07.png)
 
 ###
+
+The **RED** block highlights the standard external names for the NetTalk indexes related to synchronization.
+ They contain a "key0_", file 4 character alphanumeric prefix, and time stamp field name or primary key identifier.
+
+The **PURPLE** block shows the initialization values for all field. Everything gets initialized.
+This simplifies the creation of good records. This is a programming convention. 
+Creation of records can happen from the SQL engine or from Clarion. This takes care of two sources of creation.
+Additional creation of records can also occur from other external sources. You're responsible for convention.
+
+The **GREEN** block are the standard NetTalk fields that help with synchronization. Pay attentions to the NetTalk options.
+
+The **YELLOW** block is a couple of keys that have duplicate entries for which the SQL is not necessary.
+
 ![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/DCT2SQL_UTIL_GUID_08.png)
 
 ###
+
+
 ![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/DCT2SQL_UTIL_GUID_09.png)
 
 ##

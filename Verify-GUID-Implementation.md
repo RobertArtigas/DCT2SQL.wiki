@@ -21,11 +21,25 @@ It reports on finding the fields, keys, and options needed for files that can be
 ###
 ![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/DCT2SQL_UTIL_GUID_05.png)
 ###
-Here...
+
+The **RED** block contains the file information. The header title meanings are defined in the three documentation screens that are on the template.
+There are naming conventions for fields that are required, options that might need to be added, for all NetTalk applications. This is specially true if you are doing synchronization of data across different locations.
+
+The **PURPLE** block is the field information.
+
+The **GREEN** block is the index information.
+
+The **YELLOW** block is the relation information.  
 
 ![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/DCT2SQL_UTIL_GUID_06.png)
+
+###
 ![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/DCT2SQL_UTIL_GUID_07.png)
+
+###
 ![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/DCT2SQL_UTIL_GUID_08.png)
+
+###
 ![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/DCT2SQL_UTIL_GUID_09.png)
 
 ##

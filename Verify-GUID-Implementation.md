@@ -1,3 +1,11 @@
+
+This template is very useful if you have decided to create a complete GUID based dictionary for your applications.
+ It gives you a complete view of how you defined each file. 
+
+If you are converting from an ISAM implementation,
+ your dictionary might not be as well-defined as the current images or reports. Work on your most important primary 
+ use files first. Those will give you better results and eliminate possible errors.
+
 ###
 ![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/DCT2SQL_UTIL_GUID_01.png)
 ###

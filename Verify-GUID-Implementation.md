@@ -10,6 +10,9 @@ If you are converting from an ISAM implementation,
 ###
 ![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/DCT2SQL_UTIL_GUID_01.png)
 ###
+The next three documentation screens provide details as to the report provided file section header and line.
+It reports on finding the fields, keys, and options needed for files that can be used for a NetTalk application.
+
 ![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/DCT2SQL_UTIL_GUID_02.png)
 ###
 ![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/DCT2SQL_UTIL_GUID_03.png)

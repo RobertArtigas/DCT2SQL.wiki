@@ -35,6 +35,8 @@ There has been "some" cleaning up of every ISAM dictionary that has been convert
 
 ## SQL Post-Conversion
 
+There are no post-conversion templates. 
+
 ##
 
 [Code](https://github.com/RobertArtigas/DCT2SQL) 

@@ -72,7 +72,7 @@ Additional creation of records can also occur from other external sources. You'r
 Uninitialed records with bad values in fields will come back and haunt you at the most inconvenient time.
 So it is better to initialize everything even if you have to go the **NULL** initialization route.
 
-The **GREEN** block are the standard NetTalk fields that help with synchronization. Pay attentions to the NetTalk options.
+The **GREEN** block are the standard NetTalk fields that help with synchronization. Pay attention to the NetTalk options.
 
 The **YELLOW** block is a couple of keys that have duplicate entries for which the SQL indexes are not necessary.
 So the SQL side descending indexes are not generated.

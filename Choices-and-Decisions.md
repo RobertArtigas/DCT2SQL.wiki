@@ -77,10 +77,12 @@ Looking at the sample reports of the before conversion templates will show some 
 
 ### Key: RASQL(1,2,3,4)
 
-DECLARE(%NKeyOpt1)&emsp;&emsp;&emsp;&emsp;#! Key option 1&emsp;&emsp;&emsp;[NO]                    #! Ignore this key <BR/>
-DECLARE(%NKeyOpt2)&emsp;&emsp;&emsp;&emsp;#! Key option 2 <BR/>
-DECLARE(%NKeyOpt3)&emsp;&emsp;&emsp;&emsp;#! Key option 3 <BR/>
-DECLARE(%NKeyOpt4)&emsp;&emsp;&emsp;&emsp;#! Key option 4&emsp;&emsp;&emsp;[EXTERNAL name]         #! External key name <BR/>
+| Variable Name | Key Level Option | Variable | Explanation |
+|:-----|:-----|:-----|:-----|
+| DECLARE(%NKeyOpt1) | #! Key option 1 &emsp;&emsp;&emsp; | [NO] | #! Ignore this key |
+| DECLARE(%NKeyOpt2) | #! Key option 2 &emsp;&emsp;&emsp; | |
+| DECLARE(%NKeyOpt3) | #! Key option 3 &emsp;&emsp;&emsp; | |
+| DECLARE(%NKeyOpt4) | #! Key option 4 &emsp;&emsp;&emsp; | [EXTERNAL name] | #! External key name |
 
 ### Relation: RASQL(1,2,3,4)
 

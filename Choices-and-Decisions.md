@@ -59,6 +59,10 @@ Looking at the sample reports of the before conversion templates will show some 
 
 ### File: RASQL(1,2,3,4)
 
+| Variable | Level Option | Function |
+|:-----|:-----|:-----|
+| #SET(%BaseName, 'PSQL') &emsp;&emsp;&emsp;&emsp; | #! PSQL: | ??? &emsp;&emsp;&emsp;&emsp; |
+
 DECLARE(%NFileOpt1)&emsp;&emsp;&emsp;&emsp;#! File option 1&emsp;&emsp;&emsp;[NO]                   #! Ignore this table <BR/>
 DECLARE(%NFileOpt2)&emsp;&emsp;&emsp;&emsp;#! File option 2&emsp;&emsp;&emsp;<BR/>
 DECLARE(%NFileOpt3)&emsp;&emsp;&emsp;&emsp;#! File option 3&emsp;&emsp;&emsp;<BR/>

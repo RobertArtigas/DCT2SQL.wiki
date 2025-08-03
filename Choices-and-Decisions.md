@@ -61,10 +61,10 @@ Looking at the sample reports of the before conversion templates will show some 
 
 | Variable Name| File Level Option | Variable | Explanation |
 |:-----|:-----|:-----|:-----|
-| DECLARE(%NFileOpt1)&emsp;&emsp;&emsp;&emsp; | #! File option 1&emsp;&emsp;&emsp; | [NO] | #! Ignore this table |
-DECLARE(%NFileOpt2)&emsp;&emsp;&emsp;&emsp;#! File option 2&emsp;&emsp;&emsp;<BR/>
-DECLARE(%NFileOpt3)&emsp;&emsp;&emsp;&emsp;#! File option 3&emsp;&emsp;&emsp;<BR/>
-DECLARE(%NFileOpt4)&emsp;&emsp;&emsp;&emsp;#! File option 4&emsp;&emsp;&emsp;[EXTERNAL name]        #! External table name <BR/>    
+| DECLARE(%NFileOpt1)&emsp;&emsp; | #! File option 1&emsp;&emsp;&emsp; | [NO] | #! Ignore this table |
+| DECLARE(%NFileOpt2)&emsp;&emsp; | #! File option 2&emsp;&emsp;&emsp; | | |
+| DECLARE(%NFileOpt3)&emsp;&emsp;&emsp;&emsp;#! File option 3&emsp;&emsp;&emsp;<BR/>
+| DECLARE(%NFileOpt4)&emsp;&emsp;&emsp;&emsp;#! File option 4&emsp;&emsp;&emsp;[EXTERNAL name]        #! External table name <BR/>    
 
 ### Field: RASQL(1,2,3,4)
 

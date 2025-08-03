@@ -91,7 +91,7 @@ Looking at the sample reports of the before conversion templates will show some 
 | DECLARE(%NRelationOpt1) | #! Relation option 1 &emsp;&emsp;&emsp; | [NO] | #! Ignore this relation |
 | DECLARE(%NRelationOpt2) | #! Relation option 2 &emsp;&emsp;&emsp; | |
 | DECLARE(%NRelationOpt3) | #! Relation option 3 &emsp;&emsp;&emsp; | |
-| DECLARE(%NRelationOpt4) | #! Relation option 4 &emsp;&emsp;&emsp;[EXTERNAL name] | #! External relation name|
+| DECLARE(%NRelationOpt4) | #! Relation option 4 &emsp;&emsp;&emsp; | [EXTERNAL name] | #! External relation name |
 
 ## Primary Single-Field-Key
 

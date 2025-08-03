@@ -68,10 +68,12 @@ Looking at the sample reports of the before conversion templates will show some 
 
 ### Field: RASQL(1,2,3,4)
 
-DECLARE(%NFieldOpt1)&emsp;&emsp;&emsp;&emsp;#! Field option 1&emsp;&emsp;&emsp;[NO]                  #! Ignore this field <BR/>
-DECLARE(%NFieldOpt2)&emsp;&emsp;&emsp;&emsp;#! Field option 2&emsp;&emsp;&emsp;[FieldType]           #! SQL field type override <BR/>
-DECLARE(%NFieldOpt3)&emsp;&emsp;&emsp;&emsp;#! Field option 3&emsp;&emsp;&emsp;[Default]             #! SQL field default override <BR/>
-DECLARE(%NFieldOpt4)&emsp;&emsp;&emsp;&emsp;#! Field option 4&emsp;&emsp;&emsp;[EXTERNAL name]       #! External field name <BR/>
+| Variable Name | Field Level Option | Variable | Explanation |
+|:-----|:-----|:-----|:-----|
+| DECLARE(%NFieldOpt1) | #! Field option 1 &emsp;&emsp;&emsp; | [NO] | #! Ignore this field |
+| DECLARE(%NFieldOpt2) | #! Field option 2 &emsp;&emsp;&emsp; | [FieldType] | #! SQL field type override |
+| DECLARE(%NFieldOpt3) | #! Field option 3 &emsp;&emsp;&emsp; | [Default] | #! SQL field default override |
+| DECLARE(%NFieldOpt4) | #! Field option 4 &emsp;&emsp;&emsp; | [EXTERNAL name] | #! External field name |
 
 ### Key: RASQL(1,2,3,4)
 

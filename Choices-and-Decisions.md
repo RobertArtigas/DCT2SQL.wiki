@@ -86,10 +86,12 @@ Looking at the sample reports of the before conversion templates will show some 
 
 ### Relation: RASQL(1,2,3,4)
 
-DECLARE(%NRelationOpt1)&emsp;&emsp;&emsp;&emsp;#! Relation option 1&emsp;&emsp;&emsp;[NO]               #! Ignore this relation <BR/>
-DECLARE(%NRelationOpt2)&emsp;&emsp;&emsp;&emsp;#! Relation option 2 <BR/>
-DECLARE(%NRelationOpt3)&emsp;&emsp;&emsp;&emsp;#! Relation option 3 <BR/>
-DECLARE(%NRelationOpt4)&emsp;&emsp;&emsp;&emsp;#! Relation option 4&emsp;&emsp;&emsp;[EXTERNAL name]    #! External relation name <BR/>
+| Variable Name | Relation Level Option | Variable | Explanation |
+|:-----|:-----|:-----|:-----|
+| DECLARE(%NRelationOpt1) | #! Relation option 1 &emsp;&emsp;&emsp; | [NO] | #! Ignore this relation |
+| DECLARE(%NRelationOpt2) | #! Relation option 2 &emsp;&emsp;&emsp; | |
+| DECLARE(%NRelationOpt3) | #! Relation option 3 &emsp;&emsp;&emsp; | |
+| DECLARE(%NRelationOpt4) | #! Relation option 4 &emsp;&emsp;&emsp;[EXTERNAL name] | #! External relation name|
 
 ## Primary Single-Field-Key
 

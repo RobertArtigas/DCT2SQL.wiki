@@ -8,13 +8,13 @@ Please note that this template is the only one currently that will show you the 
 ![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/DCT2SQL_UTIL_PREFIX_03.png)
 ###
 
-The **RED** block
+The **RED** block is the file information.
 
-The **PURPLE** block 
+The **PURPLE** block are fields necessary for NetTalk synchronization. Pay attention to the field options mentioned in the NetTalk documentation.
 
-The **GREEN** block
+The **GREEN** block are the indexes necessary for NetTalk synchronization mentioned in the NetTalk documentation.
 
-The **YELLOW** block 
+The **YELLOW** block is the alias information.
 
 ![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/DCT2SQL_UTIL_PREFIX_04.png)
 

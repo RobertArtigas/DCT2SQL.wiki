@@ -7,20 +7,86 @@ Please note that this template is the only one currently that will show you the 
 ###
 ![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/DCT2SQL_UTIL_PREFIX_03.png)
 ###
+
+The **RED** block
+
+The **PURPLE** block 
+
+The **GREEN** block
+
+The **YELLOW** block 
+
 ![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/DCT2SQL_UTIL_PREFIX_04.png)
+
 ###
+
+The **RED** block
+
+The **PURPLE** block 
+
+The **GREEN** block
+
+The **YELLOW** block 
+
 ![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/DCT2SQL_UTIL_PREFIX_05.png)
 ###
+
+The **RED** block
+
+The **PURPLE** block 
+
+The **GREEN** block
+
+The **YELLOW** block 
+
 ![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/DCT2SQL_UTIL_PREFIX_06.png)
 ###
+
+The **RED** block
+
+The **PURPLE** block 
+
+The **GREEN** block
+
+The **YELLOW** block 
+
 ![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/DCT2SQL_UTIL_PREFIX_07.png)
 ###
 ![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/DCT2SQL_UTIL_PREFIX_12.png)
 ###
+
+The **RED** block
+
+The **PURPLE** block 
+
+The **GREEN** block
+
+The **YELLOW** block 
+
 ![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/DCT2SQL_UTIL_PREFIX_14.png)
 ###
+
+The **RED** block
+
+The **PURPLE** block 
+
+The **GREEN** block
+
+The **YELLOW** block 
+
 ![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/DCT2SQL_UTIL_PREFIX_15.png)
 ###
+
+
+The **RED** block
+
+The **PURPLE** block 
+
+The **GREEN** block
+
+The **YELLOW** block 
+
+
 ![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/DCT2SQL_UTIL_PREFIX_16.png)
 
 ##

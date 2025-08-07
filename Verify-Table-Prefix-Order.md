@@ -56,13 +56,15 @@ The **YELLOW** block is the aliases for the unit-of measure table.
 ![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/DCT2SQL_UTIL_PREFIX_12.png)
 ###
 
-The **RED** block
+This is the geographic boundary table. Used to correlate GIS data to an SQL row record. The actual GIS latitude, longitude, altitude, and type of feature are kept in another geographical based table. 
 
-The **PURPLE** block 
+The **RED** block is the table and alias information.
 
-The **GREEN** block
+The **PURPLE** block points to the GUID and GUID_Parent. GIS entries tend to be hierarchical entries and if you look at options you might notice the Ultra Tree options for the dealing with those type of relationships/ 
 
-The **YELLOW** block 
+The **GREEN** block contains references to other data sources for GIS data.
+
+The **YELLOW** block contains the references from the GIS entries to the different geographic boundary table entries.
 
 ![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/DCT2SQL_UTIL_PREFIX_14.png)
 ###

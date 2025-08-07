@@ -82,14 +82,15 @@ The **YELLOW** block points to some indexes that are not used on the SQL backend
 ![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/DCT2SQL_UTIL_PREFIX_15.png)
 ###
 
+The conversion of units-of-measure table entries requires some interesting entries.
 
-The **RED** block
+The **RED** block points to the table and alias definitions.
 
-The **PURPLE** block 
+The **PURPLE** block contains the GUIDs for both the FROM and the TO components of the conversion.
 
-The **GREEN** block
+The **GREEN** block contains the values associated with the conversion from one value to another.
 
-The **YELLOW** block 
+The **YELLOW** block shows that the key field list is being trucated.
 
 
 ![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/DCT2SQL_UTIL_PREFIX_16.png)

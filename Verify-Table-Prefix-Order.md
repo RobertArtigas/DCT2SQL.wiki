@@ -43,13 +43,13 @@ The **YELLOW** block shows the field option to make it easier to track the field
 ![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/DCT2SQL_UTIL_PREFIX_06.png)
 ###
 
-The **RED** block
+The **RED** block is the table information. This is the unit-of-measure table. Please note the prefix for this table is U004.
 
-The **PURPLE** block 
+The **PURPLE** block contains the external name for keys for this table. There are naming conventions for external keys. And if you look at the broken arrow you see that the middle component for the external key is the prefix. This guarantees unique key names for your SQL back engine. 
 
-The **GREEN** block
+The **GREEN** block shows the key field list. Please note that these have an asterisk at the end of the list. This is an indicator that the field list is bigger than it will fit on the allotted space, and it has been truncated. 
 
-The **YELLOW** block 
+The **YELLOW** block is the aliases for the unit-of measure table.
 
 ![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/DCT2SQL_UTIL_PREFIX_07.png)
 ###

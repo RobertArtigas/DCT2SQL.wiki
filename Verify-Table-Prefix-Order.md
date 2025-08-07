@@ -8,7 +8,7 @@ Please note that this template is the only one currently that will show you the 
 ![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/DCT2SQL_UTIL_PREFIX_03.png)
 ###
 
-The **RED** block is the file information.
+The **RED** block is the table information. This is the 2nd administrative division, defined as **county** in the US.
 
 The **PURPLE** block are fields necessary for NetTalk synchronization. Pay attention to the field options mentioned in the NetTalk documentation.
 
@@ -19,25 +19,26 @@ The **YELLOW** block is the alias information.
 ![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/DCT2SQL_UTIL_PREFIX_04.png)
 
 ###
+The system defaults file give basic information about internationalization. The country information about international language, calendar, time zones, administrative divisions, continents, currency, and the different names for the components for internationalization.
 
-The **RED** block
+The **RED** block contains the field names.
 
-The **PURPLE** block 
+The **PURPLE** block contains the field external names related to NetTalk synchronization. Check out the NetTalk documentation.
 
-The **GREEN** block
+The **GREEN** block shows the initialization parameters for all the fields.
 
-The **YELLOW** block 
+The **YELLOW** block shows the field option to make it easier to track the fields that are GUID's in this table.
 
 ![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/DCT2SQL_UTIL_PREFIX_05.png)
 ###
 
-The **RED** block
+The **RED** block contains the field names.
 
-The **PURPLE** block 
+The **PURPLE** block is an alias definition for this table.
 
-The **GREEN** block
+The **GREEN** block shows the initialization parameters for all the fields.
 
-The **YELLOW** block 
+The **YELLOW** block shows the field option to make it easier to track the fields that are GUID's in this table.
 
 ![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/DCT2SQL_UTIL_PREFIX_06.png)
 ###

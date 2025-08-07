@@ -69,13 +69,15 @@ The **YELLOW** block contains the references from the GIS entries to the differe
 ![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/DCT2SQL_UTIL_PREFIX_14.png)
 ###
 
-The **RED** block
+This is a sample software system users table.
 
-The **PURPLE** block 
+The **RED** block points to the table and alias definitions.
 
-The **GREEN** block
+The **PURPLE** block points to the different named components for the NetTalk synchronization process.
 
-The **YELLOW** block 
+The **GREEN** block shows some procedures you might need to define to provide data defaults.
+
+The **YELLOW** block points to some indexes that are not used on the SQL backend so the options say not to generate these items.
 
 ![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/DCT2SQL_UTIL_PREFIX_15.png)
 ###

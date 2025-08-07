@@ -96,7 +96,7 @@ The **YELLOW** block shows that the key field list is being trucated.
 ![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/DCT2SQL_UTIL_PREFIX_16.png)
 
 ###
-No checkboxes on. Gets you a file list with aliases.
+**No checkboxes on, gets you a file list with aliases.**
 
 ![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/DCT2SQL_UTIL_PREFIX_51.png)
 ###

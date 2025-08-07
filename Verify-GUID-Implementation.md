@@ -89,6 +89,13 @@ The **PURPLE** block is the primary key definition.
 
 ![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/DCT2SQL_UTIL_GUID_09.png)
 
+###
+**Using no checkboxes, just get you a table list.**
+
+![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/DCT2SQL_UTIL_GUID_51.png)
+###
+![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/DCT2SQL_UTIL_GUID_52.png)
+
 ##
 
 [Code](https://github.com/RobertArtigas/DCT2SQL) 

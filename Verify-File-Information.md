@@ -9,6 +9,17 @@
 ###
 ![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/DCT2SQL_UTIL_FILE_05.png)
 ###
+
+The **RED** block contains the file information. The header title meanings are defined in the three documentation screens that are on the template.
+There are naming conventions for fields that are required, options that might need to be added, for all NetTalk applications. This is specially true if you are doing synchronization of data across different locations.
+
+The **PURPLE** block is the field information.
+
+The **GREEN** block is the index information.
+
+The **YELLOW** block is the relation information.  
+
+
 ![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/DCT2SQL_UTIL_FILE_06.png)
 ###
 **All the checkboxes being blank, just give you a table list.**

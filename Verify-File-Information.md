@@ -1,3 +1,8 @@
+Verifying the table information is one of the original DCT2SQL verification templates for the dictionary.
+It is more horizontally compressed. Same information as the verify GUID information.
+
+No checkbox selection produces a more compact table listing with the better options viewing.
+
 ###
 ![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/DCT2SQL_UTIL_FILE_01.png)
 ###

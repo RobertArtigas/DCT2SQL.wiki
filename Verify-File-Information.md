@@ -22,7 +22,7 @@ The **YELLOW** block is the relation information.
 
 ![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/DCT2SQL_UTIL_FILE_06.png)
 ###
-**All the checkboxes being blank, just give you a table list.**
+**All the checkboxes being blank, just gives you a table list.**
 
 ![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/DCT2SQL_UTIL_FILE_51.png)
 ###

@@ -3,11 +3,12 @@ The verify **D**ata **L**oad **O**rder template is an experimental template that
 
 **IF** I had a relationships constraints on all my tables on, **THEN** what order could the data be loaded to minimize errors when the data gets added?
 
+_That is the first part of this **D**ata **L**oad **O**rder template._
 The assumption is incorrect, since most SQL backends, have bulk data load utilities from some type of CSV data to source into the SQL engine. These types of data loads are normally done before you add the indexes, and then add the relationship constraints.
 
 So there is a way to avoid this template audit analysis and the understanding of the data relationships. However, the knowledge is useful when you get to the eventual large amount of tables, relationships, and possible incorrect data when you insert data.
 
-That is the second part of this **D**ata **L**oad **O**rder template. It will create insert statements using the default data in your dictionary to make sure you got valid data for your SQL statements. Recall that the verify FILE, GUID, and PREFIX will give you field default initialization. This is where those default initialize values get used. You should be able to take those insert statements and add them to a test database.
+_That is the second part of this **D**ata **L**oad **O**rder template._ It will create insert statements using the default data in your dictionary to make sure you got valid data for your SQL statements. Recall that the verify FILE, GUID, and PREFIX will give you field default initialization. This is where those default initialize values get used. You should be able to take those insert statements and add them to a test database.
 
 This gets you better data in tables from the Clarion program side and from the pure SQL insert side. This leaves only the creation of an API to add records from external sources. You have greatly improved your chances of having better data in your SQL engine.
 

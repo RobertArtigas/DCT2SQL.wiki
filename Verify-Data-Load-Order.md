@@ -1,6 +1,5 @@
 
 The verify **D**ata **L**oad **O**rder template is an experimental template that starts with an incorrect assumption.
-
 **IF** I had a relationships constraints on all my tables on, **THEN** what order could the data be loaded to minimize errors when the data gets added?
 
 _That is the first part of this **D**ata **L**oad **O**rder template._

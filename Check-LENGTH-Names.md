@@ -32,9 +32,9 @@ But once in a while, <br/>
 people like you come along <br/>
 who knock down all the obstacles <br/>
 we put in your way. <br/>
-People who realize **free will** is a gift <br/>
-you'll never know how to use <br/>
-until you fight for it. <br/>
+_People who realize **free will** is a gift_ <br/>
+_you'll never know how to use_ <br/>
+_until you fight for it._ <br/>
 I think that's the <br/>
 Chairman's real plan <br/>
 that maybe one day <br/>

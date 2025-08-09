@@ -1,7 +1,7 @@
 There are limits on the length of the names for tables, prefixes, fields, indexes, and relations.
 This template reports on the length of these components.
 
-The one that will cause numerous errors are prefixes that are the same characters when you reach the maximum size.
+The one that will cause numerous errors are **prefixes** that are the same characters when you reach the maximum size.
 The only solution is to make them unique before you reach that limit.
 
 ###

@@ -1,3 +1,14 @@
+There are Clarion reserved words. There are standard SQL reserved words.
+Every specific SQL vendor has their own unique SQL backend engine implementation of reserved words.
+Periodically, the ANSI SQL standards get updated with new features that create new reserved words.
+Then the vendors do the same when they add their own unique features.
+
+**These reserved names may cause conflicts in Clarion dictionary names when they match reserved words.**
+
+This template checks the **reserved names** against the **Clarion dictionary names** and leys you know about possible conflicts.
+There are options that will create external names for the **SQL DDL table create script** that will minimize these conflicts.
+
+
 ###
 ![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/DCT2SQL_UTIL_RESERVED_01.png)
 ###

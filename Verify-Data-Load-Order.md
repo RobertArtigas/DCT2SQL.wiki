@@ -18,12 +18,31 @@ This gets you better data in tables from the Clarion program side and from the p
 ###
 ![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/DCT2SQL_UTIL_DLO_03.png)
 ###
+This is the first section of the **D**ata **L**oad **O**rder template.
+It gives the list of the tables and the order they should be loaded in to minimize errors.
+
 ![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/DCT2SQL_UTIL_DLO_04.png)
 ###
+This is the second section of the **D**ata **L**oad **O**rder template.
+It gives the SQL insert statement with the default data in the dictionary.
+Please check the SQL insert statement for correctness.
+
 ![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/DCT2SQL_UTIL_DLO_05.png)
 ![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/DCT2SQL_UTIL_DLO_06.png)
 ![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/DCT2SQL_UTIL_DLO_07.png)
 ###
+This explains where the data comes from for the **D**ata **L**oad **O**rder template.
+The top screen capture for the specific table comes from the verify FILE template.
+The bottom screen capture for the specific table comes from the verify DLO template.
+
+The **RED** block tells this table is a parent to a number of other tables.
+
+The **PURPLE** block shows this table is a child to a number of other tables.
+
+The **GREEN** block tells the table prefix and the table name.
+
+The **YELLOW** block shows the sort order parameter for the table.
+
 ![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/DCT2SQL_UTIL_DLO_51.png)
 
 

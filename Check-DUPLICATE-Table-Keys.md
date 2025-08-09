@@ -1,3 +1,7 @@
+Some backends require unique index key names at the level of the SQL backend database engine.
+The most common solution is to prefix the **external** index with the **unique table prefix** at the dictionary database level.
+
+
 ###
 ![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/DCT2SQL_UTIL_DUPKEYS_01.png)
 ###

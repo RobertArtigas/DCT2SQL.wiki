@@ -15,6 +15,8 @@ The **PURPLE** right side of the report contains the table name, and prefix name
 
 ###
 
+The different color blocks might be field names that you need to look at.
+
 ![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/DCT2SQL_XREF_FIELDS_05.png)
 
 ##

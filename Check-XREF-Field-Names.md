@@ -1,4 +1,9 @@
 
+The Cross-Reference Key Names Template takes the field names inside the key names and verifies that they are consistent in the picture and format.
+
+Where this comes in handy is where you have browses and forms that show a field name or description that gets mysteriously truncated somewhere.
+That somewhere is going to be on the shorter named field. 
+
 ###
 ![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/DCT2SQL_XREF_FIELDS_01.png)
 ###

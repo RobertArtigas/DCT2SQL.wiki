@@ -1,4 +1,6 @@
 
+The Cross-Reference Key Names Template takes the field names inside the key names and verifies that they are consistent in the picture and format.
+
 ###
 ![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/DCT2SQL_XREF_KEYS_01.png)
 ###

@@ -1,6 +1,9 @@
 
 The Cross-Reference Key Names Template takes the field names inside the key names and verifies that they are consistent in the picture and format.
 
+Where this might come in handy is where you have key index errors where searching tables or finding specific valued records.
+The errors reported will not make any sense, until you track down the individual field names with their different field lengths.
+
 ###
 ![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/DCT2SQL_XREF_KEYS_01.png)
 ###

@@ -7,6 +7,10 @@
 ![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/DCT2SQL_XREF_FIELDS_03.png)
 ###
 
+The ***RED*** left side of the report contains the field name, clarion picture, and SQL variable type.
+
+The **PURPLE** right side of the report contains the table name, and prefix name.
+
 ![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/DCT2SQL_XREF_FIELDS_04.png)
 
 ###

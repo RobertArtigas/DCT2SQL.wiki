@@ -27,6 +27,8 @@ There has been "some" cleaning up of every ISAM dictionary that has been convert
 
 ## SQL Conversion
 
+The SQL DDL creation script templates comes in two versions. The version that create the individual scripts, and the version that creates the combined script. The individual scripts...
+
 [Engine: Mimer](https://github.com/RobertArtigas/DCT2SQL/wiki/Engine:-Mimer) <BR/>
 [Engine: MSSQL](https://github.com/RobertArtigas/DCT2SQL/wiki/Engine:-MSSQL) <BR/>
 [Engine: MySQL](https://github.com/RobertArtigas/DCT2SQL/wiki/Engine:-MySQL) <BR/>

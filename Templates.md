@@ -27,7 +27,9 @@ There has been "some" cleaning up of every ISAM dictionary that has been convert
 
 ## SQL Conversion
 
-The SQL DDL creation script templates comes in two versions. The version that create the individual scripts, and the version that creates the combined script. The individual scripts...
+The SQL DDL creation script templates comes in two versions. The version that create the individual scripts, and the version that creates the combined script. The individual scripts are the ones that you will use normally to build most databases. The combined scripts can be used for small tables that can be built in one complete step.
+
+Usage depends on where you are on your SQL process and how you rather build your backend SQL database. The combined scripts exist for some of the backend vendors because they were requested by individual users. 
 
 [Engine: Mimer](https://github.com/RobertArtigas/DCT2SQL/wiki/Engine:-Mimer) <BR/>
 [Engine: MSSQL](https://github.com/RobertArtigas/DCT2SQL/wiki/Engine:-MSSQL) <BR/>

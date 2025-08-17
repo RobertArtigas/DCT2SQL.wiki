@@ -32,6 +32,8 @@ The SQL DDL creation script templates comes in two versions. The version that cr
 Usage depends on where you are on your SQL process and how you rather build your backend SQL database. The combined scripts exist for some of the backend vendors because they were requested by individual users. 
 
 ### Tab: License
+* MIT License - License text and disclaimer 
+* Information - Template name and Purpose
 ### Tab: Dictionary Name
 ### Tab: Selection
 ### Tab: Defines

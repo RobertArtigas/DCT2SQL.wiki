@@ -38,6 +38,7 @@ Usage depends on where you are on your SQL process and how you rather build your
 * Instructions - Template instructions
 ### Tab: Selection
 * Table Selection List - Complete or individual
+  * Generate SQL for all files in the dictionary?
 ### Tab: Defines
 * Define Constant Names -
   * Database -

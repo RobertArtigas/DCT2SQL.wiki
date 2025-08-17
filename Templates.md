@@ -60,14 +60,20 @@ Usage depends on where you are on your SQL process and how you rather build your
 * Drop Grant? -
 ### Tab: Options
 * Cosmetic Options -
+ * Do DDL table create statement alignment for verification purposes?
 * Tables, Fields, Sequences, Indexes, Relations -
-* Odd and Ends Options-
+ * Add "_" to the end of reserved SQL words?
+ * Add "quotes" around SQL names?
+ * Make SQL names lower case?
+* Odd and Ends Options -
+ * Do not change Clarion LONG to SQL backend DATE and TIME?
 ### Tab: Strings/Keys/Blobs
 * Internal Strings -
 * NOT NULL keys -
 * BLOB to CBLOB -
 ### Tab: Arrays
 * Handle Array Processing -
+ * I DO NOT HAVE ARRAYS OVER GROUPS.
 
 [Engine: Mimer](https://github.com/RobertArtigas/DCT2SQL/wiki/Engine:-Mimer) <BR/>
 [Engine: MSSQL](https://github.com/RobertArtigas/DCT2SQL/wiki/Engine:-MSSQL) <BR/>

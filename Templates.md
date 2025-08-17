@@ -75,11 +75,11 @@ Usage depends on where you are on your SQL process and how you rather build your
 * Odd and Ends Options -
   * Do not change Clarion LONG to SQL backend DATE and TIME?
 ### Tab: Strings/Keys/Blobs
-* Internal Strings -
+* International Strings -
   * Generate international strings?
 * NOT NULL keys -
   * Generate NOT NULL keys?
-* BLOB to CBLOB -
+* BLOB to CLOB -
   * Generate CLOB fields?
 ### Tab: Arrays
 * Handle Array Processing -

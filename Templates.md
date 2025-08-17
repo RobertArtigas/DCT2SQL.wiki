@@ -60,13 +60,13 @@ Usage depends on where you are on your SQL process and how you rather build your
 * Drop Grant? -
 ### Tab: Options
 * Cosmetic Options -
- * Do DDL table create statement alignment for verification purposes?
+  * Do DDL table create statement alignment for verification purposes?
 * Tables, Fields, Sequences, Indexes, Relations -
- * Add "_" to the end of reserved SQL words?
- * Add "quotes" around SQL names?
- * Make SQL names lower case?
+  * Add "_" to the end of reserved SQL words?
+  * Add "quotes" around SQL names?
+  * Make SQL names lower case?
 * Odd and Ends Options -
- * Do not change Clarion LONG to SQL backend DATE and TIME?
+  * Do not change Clarion LONG to SQL backend DATE and TIME?
 ### Tab: Strings/Keys/Blobs
 * Internal Strings -
 * NOT NULL keys -

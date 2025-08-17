@@ -40,8 +40,14 @@ Usage depends on where you are on your SQL process and how you rather build your
 * Table Selection List - Complete or individual
 ### Tab: Defines
 * Define Constant Names -
+  * Database -
+  * Owner -
+  * Use "Owner:" prefix when generating tables?
 * Table Names | File Names -
+  * Table names -
+  * File names -
 * Enable GUID/UUID Generation -
+  * Use backend support for GUID/UUID generation?
 ### Tab: Create
 * Create Table? -
 * Create Sequence? -

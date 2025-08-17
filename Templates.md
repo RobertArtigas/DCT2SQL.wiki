@@ -69,8 +69,11 @@ Usage depends on where you are on your SQL process and how you rather build your
   * Do not change Clarion LONG to SQL backend DATE and TIME?
 ### Tab: Strings/Keys/Blobs
 * Internal Strings -
+  * Generate international strings?
 * NOT NULL keys -
+  * Generate NOT NULL keys?
 * BLOB to CBLOB -
+  * Generate CLOB fields?
 ### Tab: Arrays
 * Handle Array Processing -
   * I DO NOT HAVE ARRAYS OVER GROUPS.

@@ -73,7 +73,7 @@ Usage depends on where you are on your SQL process and how you rather build your
 * BLOB to CBLOB -
 ### Tab: Arrays
 * Handle Array Processing -
- * I DO NOT HAVE ARRAYS OVER GROUPS.
+  * I DO NOT HAVE ARRAYS OVER GROUPS.
 
 [Engine: Mimer](https://github.com/RobertArtigas/DCT2SQL/wiki/Engine:-Mimer) <BR/>
 [Engine: MSSQL](https://github.com/RobertArtigas/DCT2SQL/wiki/Engine:-MSSQL) <BR/>

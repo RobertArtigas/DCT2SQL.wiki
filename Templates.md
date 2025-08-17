@@ -33,15 +33,41 @@ Usage depends on where you are on your SQL process and how you rather build your
 
 ### Tab: License
 * MIT License - License text and disclaimer 
-* Information - Template name and Purpose
+* Information - Template name and purpose
 ### Tab: Dictionary Name
+* Instructions - Template instructions
 ### Tab: Selection
+* Table Selection List - Complete or individual
 ### Tab: Defines
+* Define Constant Names -
+* Table Names | File Names -
+* Enable GUID/UUID Generation -
 ### Tab: Create
+* Create Table? -
+* Create Sequence? -
+* Create Primary Key? -
+* Create Index Unique? -
+* Create Index Not Unique? -
+* Create Relation? -
+* Create Grant? -
 ### Tab: Drop
+* Drop Table? -
+* Drop Sequence? -
+* Drop Primary Key? -
+* Drop Index Unique? -
+* Drop Index Not Unique? -
+* Drop Relation? -
+* Drop Grant? -
 ### Tab: Options
+* Cosmetic Options -
+* Tables, Fields, Sequences, Indexes, Relations -
+* Odd and Ends Options-
 ### Tab: Strings/Keys/Blobs
+* Internal Strings -
+* NOT NULL keys -
+* BLOB to CBLOB -
 ### Tab: Arrays
+* Handle Array Processing -
 
 [Engine: Mimer](https://github.com/RobertArtigas/DCT2SQL/wiki/Engine:-Mimer) <BR/>
 [Engine: MSSQL](https://github.com/RobertArtigas/DCT2SQL/wiki/Engine:-MSSQL) <BR/>

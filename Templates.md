@@ -41,36 +41,36 @@ Usage depends on where you are on your SQL process and how you rather build your
   * Generate SQL for all files in the dictionary?
 ### Tab: Defines
 * Define Constant Names -
-  * Database -
-  * Owner -
-  * Use "Owner:" prefix when generating tables?
-* Table Names | File Names -
-  * Table names -
-  * File names -
-* Enable GUID/UUID Generation -
+  * Database - Database name without DCT suffix. Backend dependent.
+  * Owner - DBO. Schema sometimes needed. Backend dependent.
+  * Use "Owner:" prefix when generating tables? Backend dependent.
+* Table Names | File Names - Selection.
+  * Table names - The internal dictionary table identifier.
+  * File names - The internal dictionary table name. Might contain schema.
+* Enable GUID/UUID Generation - Disabled. Not supported for all backends.
   * Use backend support for GUID/UUID generation?
 ### Tab: Create
-* Create Table? -
-* Create Sequence? -
-* Create Primary Key? -
-* Create Index Unique? -
-* Create Index Not Unique? -
-* Create Relation? -
-* Create Grant? -
+* Create Table? - Name from dictionary.
+* Create Sequence? - Name from dictionary.
+* Create Primary Key? - Name from dictionary.
+* Create Index Unique? - Name from dictionary.
+* Create Index Not Unique? - Name from dictionary.
+* Create Relation? - Name from dictionary.
+* Create Grant? - Skeleton from dictionary.
 ### Tab: Drop
-* Drop Table? -
-* Drop Sequence? -
-* Drop Primary Key? -
-* Drop Index Unique? -
-* Drop Index Not Unique? -
-* Drop Relation? -
-* Drop Grant? -
+* Drop Table? - Name from dictionary.
+* Drop Sequence? - Name from dictionary.
+* Drop Primary Key? - Name from dictionary.
+* Drop Index Unique? - Name from dictionary.
+* Drop Index Not Unique? - Name from dictionary.
+* Drop Relation? - Name from dictionary.
+* Drop Grant? - Skeleton from dictionary.
 ### Tab: Options
 * Cosmetic Options -
   * Do DDL table create statement alignment for verification purposes?
 * Tables, Fields, Sequences, Indexes, Relations -
   * Add "_" to the end of reserved SQL words?
-  * Add "quotes" around SQL names?
+  * Add "quotes" around SQL names? "Quotes" dependent on backend engine.
   * Make SQL names lower case?
 * Odd and Ends Options -
   * Do not change Clarion LONG to SQL backend DATE and TIME?
@@ -82,7 +82,7 @@ Usage depends on where you are on your SQL process and how you rather build your
 * BLOB to CLOB -
   * Generate CLOB fields?
 ### Tab: Arrays
-* Handle Array Processing -
+* Handle Array Processing - Arrays OVER group areas.
   * I DO NOT HAVE ARRAYS OVER GROUPS.
 
 ###

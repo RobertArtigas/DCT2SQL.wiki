@@ -51,7 +51,22 @@
 ###
 
 When we focus on the competition, we become reactive. When we focus on improving ourselves, we become innovative. <BR/>
-
 _-- Simon Sinek_
+
+##
+###
+
+Rite of Shared Souls <br/>
+ <br/>
+By blood and bond, by star and stone, <br/>
+we claim this burden as our own. <br/>
+By pain and promise, by love and loss, <br/>
+We bind ourselves across the cross. <br/>
+What you carry, we carry. <br/>
+What breaks you, we bear. <br/>
+What kills you, we survive together. <br/>
+ <br/>
+_Zero - Daniel Rourke_ <br/>
+
 
 ##

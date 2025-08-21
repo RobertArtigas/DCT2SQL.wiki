@@ -103,6 +103,10 @@ That single field is either a **GUID type** field or an **Auto-Increment type** 
 
 If you have a **multiple-field-key** for your primary record, change it to your second key, create a primary **single-field-key** for your dictionary and you can continue. This should eliminate a number of possible browse and process errors that will cause time to disappear into a black hole of frustration.
 
+## Clarion side procedures
+
+## SQL backend engine procedures
+
 
 ##
 

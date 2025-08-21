@@ -73,3 +73,13 @@ Technology doesn’t care about your opinions; it just keeps moving.  <BR/>
 _- Gary Vaynerchuk_
 
 ##
+###
+
+"By my blood and by my breath. <br/>
+Where I stand, you stand. <br/>
+Where I fall, you fall. <br/>
+I claim you. I bind you. <br/>
+Until the end." <br/>
+_Kalyra - Val'Kor Confederacy_ <br/>
+
+##

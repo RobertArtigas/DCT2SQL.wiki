@@ -105,6 +105,11 @@ If you have a **multiple-field-key** for your primary record, change it to your 
 
 ## Clarion side procedures
 
+| PROCEDURE | Explanation |
+|:-----|:-----| 
+| #SET(%BaseName, 'PSQL') &emsp;&emsp;&emsp;&emsp; | ??? &emsp;&emsp;&emsp;&emsp; |
+| #SET(%BaseName, 'INTERBASE') | ???  |
+
 ## SQL backend engine scripts
 
 

@@ -132,7 +132,8 @@ These can be used in initialization field in the dictionary.
 ### Engine: MYSQL
 
 ### Engine: PostgreSQL
-* define.ryb_sf_getelapsedtimeutc() <BR/>
+* define.ryb_sf_getelapsedtimeutc()
+ <BR/>
 -- FUNCTION: define.ryb_sf_getelapsedtimeutc() <BR/>
 -- DROP FUNCTION define.ryb_sf_getelapsedtimeutc(); <BR/>
 CREATE OR REPLACE FUNCTION define.ryb_sf_getelapsedtimeutc() <BR/>
@@ -151,8 +152,8 @@ GRANT EXECUTE ON FUNCTION define.ryb_sf_getelapsedtimeutc() TO postgres; <BR/>
 GRANT EXECUTE ON FUNCTION define.ryb_sf_getelapsedtimeutc() TO PUBLIC; <BR/>
 GRANT EXECUTE ON FUNCTION define.ryb_sf_getelapsedtimeutc() TO res_dba WITH GRANT OPTION; <BR/>
  <BR/>
-* define.ryb_sf_makeguid() <BR/>
-* define.ryb_sf_random_string(integer) <BR/>
+* define.ryb_sf_makeguid()
+* define.ryb_sf_random_string(integer)
 
 ### Engine: SQLAnywhere
 

@@ -107,8 +107,14 @@ If you have a **multiple-field-key** for your primary record, change it to your 
 
 | PROCEDURE | Explanation |
 |:-----|:-----| 
-| #SET(%BaseName, 'PSQL') &emsp;&emsp;&emsp;&emsp; | ??? &emsp;&emsp;&emsp;&emsp; |
-| #SET(%BaseName, 'INTERBASE') | ???  |
+| ryb_ComputerName &emsp;&emsp;&emsp;&emsp; | ??? &emsp;&emsp;&emsp;&emsp; |
+| ryb_MakeGUID | ???  |
+| ryb_ServerDate | ???  |
+| ryb_ServerStamp | ???  |
+| ryb_ServerStampUTC | ???  |
+| ryb_ServerTime | ???  |
+| ryb_TerminalName | ???  |
+| ryb_UserName | ???  |
 
 ## SQL backend engine scripts
 

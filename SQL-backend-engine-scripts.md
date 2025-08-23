@@ -88,6 +88,21 @@ GRANT EXECUTE ON FUNCTION define.ryb_sf_random_string(integer) TO res_dba WITH G
 
 ## Engine: SQLAnywhere
 
+### define.sql_sf_GetElapsedTimeUTC
+ <BR/>
+ALTER FUNCTION "define"."sql_sf_GetElapsedTimeUTC"() <BR/>
+returns real <BR/>
+not deterministic <BR/>
+begin <BR/>
+  declare "RetVal" real; <BR/>
+  set "RetVal" = (select "DATEDIFF"("millisecond","DATETIME"('1970-01-01 00:00:00.000'),current utc timestamp)); <BR/>
+  return "RetVal" <BR/>
+end <BR/>
+ <BR/>
+
+###
+
+
 ##
 
 [Code](https://github.com/RobertArtigas/DCT2SQL) 

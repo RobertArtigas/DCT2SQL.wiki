@@ -132,6 +132,27 @@ These can be used in initialization field in the dictionary.
 ### Engine: MYSQL
 
 ### Engine: PostgreSQL
+* define.ryb_sf_getelapsedtimeutc()
+
+-- FUNCTION: define.ryb_sf_getelapsedtimeutc()
+-- DROP FUNCTION define.ryb_sf_getelapsedtimeutc();
+CREATE OR REPLACE FUNCTION define.ryb_sf_getelapsedtimeutc()
+    RETURNS bigint
+    LANGUAGE 'plpgsql'
+    COST 100
+    VOLATILE 
+AS $BODY$
+begin
+  RETURN (   SELECT (EXTRACT(EPOCH FROM (SELECT NOW() AT TIME ZONE 'UTC')) * 1000)   );
+end
+$BODY$;
+ALTER FUNCTION define.ryb_sf_getelapsedtimeutc() OWNER TO postgres;
+GRANT EXECUTE ON FUNCTION define.ryb_sf_getelapsedtimeutc() TO res_admin;
+GRANT EXECUTE ON FUNCTION define.ryb_sf_getelapsedtimeutc() TO postgres;
+GRANT EXECUTE ON FUNCTION define.ryb_sf_getelapsedtimeutc() TO PUBLIC;
+GRANT EXECUTE ON FUNCTION define.ryb_sf_getelapsedtimeutc() TO res_dba WITH GRANT OPTION;
+
+
 
 ### Engine: SQLAnywhere
 

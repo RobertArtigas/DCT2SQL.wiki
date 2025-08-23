@@ -118,7 +118,23 @@ In your root DLL, we suggest creating a few systemwide procedures to default com
 | ryb_TerminalName | Terminal identifier  |
 | ryb_UserName | Login user name |
 
+The ones above are the ones that are used on systems that I have created.
+You might need a few more or less depending on your requirements.
+Choose a common prefix for your procedures. 
+These can be used in initialization field in the dictionary.
+
 ## SQL backend engine scripts
+
+### Engine: Mimer
+
+### Engine: MSSQL
+
+### Engine: MYSQL
+
+### Engine: PostgreSQL
+
+### Engine: SQLAnywhere
+
 
 
 ##

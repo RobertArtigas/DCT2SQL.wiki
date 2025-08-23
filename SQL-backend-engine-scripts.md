@@ -88,4 +88,83 @@ GRANT EXECUTE ON FUNCTION define.ryb_sf_random_string(integer) TO res_dba WITH G
 
 ## Engine: SQLAnywhere
 
+##
 
+[Code](https://github.com/RobertArtigas/DCT2SQL) 
+[Wiki](https://github.com/RobertArtigas/DCT2SQL/wiki) 
+[Main](https://github.com/RobertArtigas) 
+[Repositories](https://github.com/RobertArtigas?tab=repositories)
+
+##
+###
+ 
+_Valhalla Calling - Miracle of Sound _ <br/>
+ <br/>
+[Verse 1] <br/>
+Ships on vigor of the waves are skimming <br/>
+Barren summits to the verdant plains <br/>
+Each horizon is a new beginning <br/>
+Rise and reign <br/>
+ <br/>
+Far from the Fjords and the ice cold currents <br/>
+Ravens soar over new frontiers <br/>
+Songs and sagas of a fate determined <br/>
+Shields and spears <br/>
+ <br/>
+Vows of favour or the thrill of plunder <br/>
+Pull together for the clan and kin <br/>
+Clank of hammers and the crash of thunder <br/>
+Pound within <br/>
+ <br/>
+[Chorus] <br/>
+Oh-ho-oh <br/>
+The echoes of eternity <br/>
+Oh-ho-oh <br/>
+Valhalla calling me <br/>
+Oh-ho-oh <br/>
+To pluck the strings of destiny <br/>
+Oh-ho-oh <br/>
+Valhalla calling me <br/>
+Valhalla calling me <br/>
+ <br/>
+[Verse 2] <br/>
+Sails a' swaying on the crimson rivers <br/>
+Blood and glory in the fighting fields <br/>
+Shields a' shatter into splintered timbers <br/>
+Iron and steel <br/>
+ <br/>
+Fires are rising and the bells are ringing <br/>
+Glory take us into Odin's halls <br/>
+Golden glimmer and the sound of singing <br/>
+Asgard's call <br/>
+ <br/>
+[Chorus] <br/>
+Oh-ho-oh <br/>
+The echoes of eternity <br/>
+Oh-ho-oh <br/>
+Valhalla calling me <br/>
+Oh-ho-oh <br/>
+To pluck the strings of destiny <br/>
+Oh-ho-oh <br/>
+Valhalla calling me <br/>
+Valhalla calling me <br/>
+ <br/>
+[Bridge] <br/>
+Wind and the waves will carry me <br/>
+Wind and the waves will set me free <br/>
+Wind and the waves will carry me <br/>
+Wind and the waves will set me free <br/>
+ <br/>
+[Chorus] <br/>
+Oh-ho-oh <br/>
+The echoes of eternity <br/>
+Oh-ho-oh <br/>
+Valhalla calling me <br/>
+Oh-ho-oh <br/>
+To pluck the strings of destiny <br/>
+Oh-ho-oh <br/>
+Valhalla calling me <br/>
+Valhalla calling me <br/>
+ <br/>
+
+##

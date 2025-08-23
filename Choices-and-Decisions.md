@@ -151,7 +151,8 @@ GRANT EXECUTE ON FUNCTION define.ryb_sf_getelapsedtimeutc() TO postgres; <BR/>
 GRANT EXECUTE ON FUNCTION define.ryb_sf_getelapsedtimeutc() TO PUBLIC; <BR/>
 GRANT EXECUTE ON FUNCTION define.ryb_sf_getelapsedtimeutc() TO res_dba WITH GRANT OPTION; <BR/>
  <BR/>
-
+* define.ryb_sf_makeguid() <BR/>
+* define.ryb_sf_random_string(integer) <BR/>
 
 ### Engine: SQLAnywhere
 

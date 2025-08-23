@@ -1,3 +1,8 @@
+There might be some additional backend engine SQL specific that you might need for initializing fields from the SQL side.
+Something that returns a UTC timestamp and something that returns a GUID/UUID.
+I mostly work with PostgreSQL so I can show the ones that I use.
+You can use them as examples to build your own for your backend.
+The internet might have additional examples available.
 
 ## Engine: Mimer
 
@@ -6,6 +11,8 @@
 ## Engine: MYSQL
 
 ## Engine: PostgreSQL
+These script examples are from my PostgreSQL application database.
+
 ### define.ryb_sf_getelapsedtimeutc()
  <BR/>
 -- FUNCTION: define.ryb_sf_getelapsedtimeutc() <BR/>

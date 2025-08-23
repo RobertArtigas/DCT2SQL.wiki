@@ -57,6 +57,33 @@ GRANT EXECUTE ON FUNCTION define.ryb_sf_makeguid() TO res_dba WITH GRANT OPTION;
 
 ### define.ryb_sf_random_string(integer)
 
+ <BR/>
+-- FUNCTION: define.ryb_sf_random_string(integer) <BR/>
+-- DROP FUNCTION define.ryb_sf_random_string(integer); <BR/>
+CREATE OR REPLACE FUNCTION define.ryb_sf_random_string(integer) <BR/>
+    RETURNS text <BR/>
+    LANGUAGE 'sql' <BR/>
+    COST 100 <BR/>
+    VOLATILE  <BR/>
+AS $BODY$ <BR/>
+SELECT array_to_string( <BR/>
+    ARRAY ( <BR/>
+        SELECT substring( <BR/>
+            '0123456789abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ' <BR/>
+            FROM (ceil(random()*62))::int FOR 1 <BR/>
+        ) <BR/>
+        FROM generate_series(1, $1) <BR/>
+    ),  <BR/>
+    '' <BR/>
+) <BR/>
+$BODY$; <BR/>
+ALTER FUNCTION define.ryb_sf_random_string(integer) OWNER TO postgres; <BR/>
+GRANT EXECUTE ON FUNCTION define.ryb_sf_random_string(integer) TO res_admin; <BR/>
+GRANT EXECUTE ON FUNCTION define.ryb_sf_random_string(integer) TO postgres; <BR/>
+GRANT EXECUTE ON FUNCTION define.ryb_sf_random_string(integer) TO PUBLIC; <BR/>
+GRANT EXECUTE ON FUNCTION define.ryb_sf_random_string(integer) TO res_dba WITH GRANT OPTION; <BR/>
+ <BR/>
+
 ## Engine: SQLAnywhere
 
 

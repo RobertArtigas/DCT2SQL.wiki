@@ -11,7 +11,7 @@ The internet might have additional examples available.
 ## Engine: MYSQL
 
 ## Engine: PostgreSQL
-These script examples are from my PostgreSQL application database.
+These script examples are from one of my PostgreSQL application database.
 
 ### define.ryb_sf_getelapsedtimeutc()
  <BR/>

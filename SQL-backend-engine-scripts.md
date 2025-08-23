@@ -111,21 +111,21 @@ begin <BR/>
   declare @dow array(36) of char(1) =  <BR/>
   "array" <BR/>('A','B','C','D','E','F','G','H','I','J','K','L','M','N','O','P','Q','R','S','T','U','V','W','X','Y','Z','0','1','2','3','4','5','6','7','8','9'); <BR/>
   select @dow [ [ "FLOOR"("RAND"()*36)+1 ] ] <BR/>
-     || @dow [[ "FLOOR"("RAND"()*36)+1 ]] <BR/>
-     || @dow [[ "FLOOR"("RAND"()*36)+1 ]] <BR/>
-     || @dow [[ "FLOOR"("RAND"()*36)+1 ]] <BR/>
-     || @dow [[ "FLOOR"("RAND"()*36)+1 ]] <BR/>
-     || @dow [[ "FLOOR"("RAND"()*36)+1 ]] <BR/>
-     || @dow [[ "FLOOR"("RAND"()*36)+1 ]] <BR/>
-     || @dow [[ "FLOOR"("RAND"()*36)+1 ]] <BR/>
-     || @dow [[ "FLOOR"("RAND"()*36)+1 ]] <BR/>
-     || @dow [[ "FLOOR"("RAND"()*36)+1 ]] <BR/>
-     || @dow [[ "FLOOR"("RAND"()*36)+1 ]] <BR/>
-     || @dow [[ "FLOOR"("RAND"()*36)+1 ]] <BR/>
-     || @dow [[ "FLOOR"("RAND"()*36)+1 ]] <BR/>
-     || @dow [[ "FLOOR"("RAND"()*36)+1 ]] <BR/>
-     || @dow [[ "FLOOR"("RAND"()*36)+1 ]] <BR/>
-     || @dow [[ "FLOOR"("RAND"()*36)+1 ]] into "RetVal"; <BR/>
+     || @dow [ [ "FLOOR"("RAND"()*36)+1 ] ] <BR/>
+     || @dow [ [ "FLOOR"("RAND"()*36)+1 ] ] <BR/>
+     || @dow [ [ "FLOOR"("RAND"()*36)+1 ] ] <BR/>
+     || @dow [ [ "FLOOR"("RAND"()*36)+1 ] ] <BR/>
+     || @dow [ [ "FLOOR"("RAND"()*36)+1 ] ] <BR/>
+     || @dow [ [ "FLOOR"("RAND"()*36)+1 ] ] <BR/>
+     || @dow [ [ "FLOOR"("RAND"()*36)+1 ] ] <BR/>
+     || @dow [ [ "FLOOR"("RAND"()*36)+1 ] ] <BR/>
+     || @dow [ [ "FLOOR"("RAND"()*36)+1 ] ] <BR/>
+     || @dow [ [ "FLOOR"("RAND"()*36)+1 ] ] <BR/>
+     || @dow [ [ "FLOOR"("RAND"()*36)+1 ] ] <BR/>
+     || @dow [ [ "FLOOR"("RAND"()*36)+1 ] ] <BR/>
+     || @dow [ [ "FLOOR"("RAND"()*36)+1 ] ] <BR/>
+     || @dow [ [ "FLOOR"("RAND"()*36)+1 ] ] <BR/>
+     || @dow [ [ "FLOOR"("RAND"()*36)+1 ] ] into "RetVal"; <BR/>
   return "RetVal" <BR/>
 end <BR/>
  <BR/>

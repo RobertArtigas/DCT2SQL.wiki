@@ -133,7 +133,6 @@ These can be used in initialization field in the dictionary.
 
 ### Engine: PostgreSQL
 * define.ryb_sf_getelapsedtimeutc()
- <BR/>
 -- FUNCTION: define.ryb_sf_getelapsedtimeutc() <BR/>
 -- DROP FUNCTION define.ryb_sf_getelapsedtimeutc(); <BR/>
 CREATE OR REPLACE FUNCTION define.ryb_sf_getelapsedtimeutc() <BR/>

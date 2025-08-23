@@ -98,7 +98,7 @@ GRANT EXECUTE ON FUNCTION define.ryb_sf_random_string(integer) TO res_dba WITH G
 ##
 ###
  
-_Valhalla Calling - Miracle of Sound _ <br/>
+_Valhalla Calling - Miracle of Sound_ <br/>
  <br/>
 [Verse 1] <br/>
 Ships on vigor of the waves are skimming <br/>

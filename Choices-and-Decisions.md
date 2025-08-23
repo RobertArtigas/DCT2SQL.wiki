@@ -105,16 +105,18 @@ If you have a **multiple-field-key** for your primary record, change it to your 
 
 ## Clarion side procedures
 
+In your root DLL, we suggest creating a few systemwide procedures to default common fields that might exist in your tables.
+
 | PROCEDURE | Explanation |
 |:-----|:-----| 
-| ryb_ComputerName &emsp;&emsp;&emsp;&emsp; | ??? &emsp;&emsp;&emsp;&emsp; |
-| ryb_MakeGUID | ???  |
-| ryb_ServerDate | ???  |
-| ryb_ServerStamp | ???  |
-| ryb_ServerStampUTC | ???  |
-| ryb_ServerTime | ???  |
-| ryb_TerminalName | ???  |
-| ryb_UserName | ???  |
+| ryb_ComputerName &emsp;&emsp;&emsp;&emsp; | Local Computer Name &emsp;&emsp;&emsp;&emsp; |
+| ryb_MakeGUID | Generate GUID/UUID string 16 bytes |
+| ryb_ServerDate | Date 4 bytes  |
+| ryb_ServerStamp | Date/Time 8 bytes  |
+| ryb_ServerStampUTC | Date/Time 8 bytes UTC time zone  |
+| ryb_ServerTime | Time 4 bytes  |
+| ryb_TerminalName | Terminal identifier  |
+| ryb_UserName | Login user name |
 
 ## SQL backend engine scripts
 

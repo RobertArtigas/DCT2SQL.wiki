@@ -9,7 +9,7 @@ If you want to contribute something to the scripts of the supported DCT2SQL back
 It will be appreciated, by the folks getting started on their particular SQL engine backend.
 
 ## Engine: Mimer
-Created with Claude by Roberto Renz from PostgreSQL example. NOT TESTED!
+Created with ChatGPT by Roberto Renz from PostgreSQL example. NOT TESTED!
 
 ### ryb_sf_getelapsedtimeutc ()
  <BR/>
@@ -48,7 +48,7 @@ END; <BR/>
  <BR/>
 
 ## Engine: MSSQL
-Created with Claude by Roberto Renz from PostgreSQL example. NOT TESTED!
+Created with ChatGPT by Roberto Renz from PostgreSQL example. NOT TESTED!
 
 ### dbo.ryb_sf_getelapsedtimeutc()
  <BR/>
@@ -94,7 +94,7 @@ GO <BR/>
  <BR/>
 
 ## Engine: MYSQL
-Created with Claude by Roberto Renz from PostgreSQL example. NOT TESTED!
+Created with ChatGPT by Roberto Renz from PostgreSQL example. NOT TESTED!
 
 ### ryb_sf_getelapsedtimeutc()
  <BR/>

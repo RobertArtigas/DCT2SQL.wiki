@@ -38,65 +38,69 @@ END; <BR/>
  <BR/>
 
 ## Engine: MSSQL
+Created with ChatGPT from PostgreSQL example. NOT TESTED!
 
--- Drop if exists
-IF OBJECT_ID('define.ryb_sf_makeguid', 'FN') IS NOT NULL
-    DROP FUNCTION define.ryb_sf_makeguid;
-GO
- 
--- Create the schema if needed
-IF NOT EXISTS (SELECT * FROM sys.schemas WHERE name = 'define')
-    EXEC('CREATE SCHEMA define');
-GO
- 
--- Create the function
-CREATE FUNCTION define.ryb_sf_makeguid()
-RETURNS NVARCHAR(50)
-AS
-BEGIN
-    DECLARE @chars NVARCHAR(36) = '0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ';
-    DECLARE @result NVARCHAR(50) = '';
-    DECLARE @i INT = 1;
- 
-    WHILE @i <= 16
-    BEGIN
-        -- Random number 1–36
-        DECLARE @pos INT = CAST(RAND(CHECKSUM(NEWID())) * 36 + 1 AS INT);
-        SET @result = @result + SUBSTRING(@chars, @pos, 1);
-        SET @i += 1;
-    END
- 
-    RETURN @result;
-END;
-GO
+### define.ryb_sf_makeguid
+ <BR/>
+-- Drop if exists <BR/>
+IF OBJECT_ID('define.ryb_sf_makeguid', 'FN') IS NOT NULL <BR/>
+    DROP FUNCTION define.ryb_sf_makeguid; <BR/>
+GO <BR/>
+  <BR/>
+-- Create the schema if needed <BR/>
+IF NOT EXISTS (SELECT * FROM sys.schemas WHERE name = 'define') <BR/>
+    EXEC('CREATE SCHEMA define'); <BR/>
+GO <BR/>
+  <BR/>
+-- Create the function <BR/>
+CREATE FUNCTION define.ryb_sf_makeguid() <BR/>
+RETURNS NVARCHAR(50) <BR/>
+AS <BR/>
+BEGIN <BR/>
+    DECLARE @chars NVARCHAR(36) = '0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ'; <BR/>
+    DECLARE @result NVARCHAR(50) = ''; <BR/>
+    DECLARE @i INT = 1; <BR/>
+    WHILE @i <= 16 <BR/>
+    BEGIN <BR/>
+        -- Random number 1–36 <BR/>
+        DECLARE @pos INT = CAST(RAND(CHECKSUM(NEWID())) * 36 + 1 AS INT); <BR/>
+        SET @result = @result + SUBSTRING(@chars, @pos, 1); <BR/>
+        SET @i += 1; <BR/>
+    END <BR/>
+    RETURN @result; <BR/>
+END; <BR/>
+GO <BR/>
+ <BR/>
 
 ## Engine: MYSQL
+Created with ChatGPT from PostgreSQL example. NOT TESTED!
 
--- Drop if exists
-DROP FUNCTION IF EXISTS ryb_sf_makeguid;
- 
-DELIMITER $$
- 
-CREATE FUNCTION ryb_sf_makeguid()
-RETURNS VARCHAR(16)
-DETERMINISTIC
-BEGIN
-    DECLARE chars VARCHAR(36) DEFAULT '0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ';
-    DECLARE result VARCHAR(16) DEFAULT '';
-    DECLARE i INT DEFAULT 1;
-    DECLARE pos INT;
- 
-    WHILE i <= 16 DO
-        -- RAND() returns 0 ≤ x < 1, multiply by 36 → 0–35
-        SET pos = FLOOR(RAND() * 36) + 1; 
-        SET result = CONCAT(result, SUBSTRING(chars, pos, 1));
-        SET i = i + 1;
-    END WHILE;
- 
-    RETURN result;
-END$$
- 
-DELIMITER ;
+### ryb_sf_makeguid
+ <BR/>
+-- Drop if exists <BR/>
+DROP FUNCTION IF EXISTS ryb_sf_makeguid; <BR/>
+ <BR/>
+DELIMITER $$ <BR/>
+ <BR/> 
+CREATE FUNCTION ryb_sf_makeguid() <BR/>
+RETURNS VARCHAR(16) <BR/>
+DETERMINISTIC <BR/>
+BEGIN <BR/>
+    DECLARE chars VARCHAR(36) DEFAULT '0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ'; <BR/>
+    DECLARE result VARCHAR(16) DEFAULT ''; <BR/>
+    DECLARE i INT DEFAULT 1; <BR/>
+    DECLARE pos INT; <BR/>
+    WHILE i <= 16 DO <BR/>
+        -- RAND() returns 0 ≤ x < 1, multiply by 36 → 0–35 <BR/>
+        SET pos = FLOOR(RAND() * 36) + 1;  <BR/>
+        SET result = CONCAT(result, SUBSTRING(chars, pos, 1)); <BR/>
+        SET i = i + 1; <BR/>
+    END WHILE; <BR/>
+    RETURN result; <BR/>
+END$$ <BR/>
+  <BR/>
+DELIMITER ; <BR/>
+ <BR/>
 
 ## Engine: PostgreSQL
 These script examples are from one of my PostgreSQL application databases.

@@ -4,6 +4,10 @@ I mostly work with PostgreSQL so I can show the ones that I use.
 You can use them as examples to build your own for your backend.
 The internet might have additional examples available.
 
+Over time, more scripts should make it to these Wiki pages. 
+If you want to contribute something to the scripts of the supported DCT2SQL backends, your name will be listed as the contributor.
+It will be appreciated, by the folks getting started on their particular SQL engine backend.
+
 ## Engine: Mimer
 
 ## Engine: MSSQL

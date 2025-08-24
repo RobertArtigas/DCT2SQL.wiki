@@ -216,14 +216,19 @@ These have been tested out in an SQLAnywhere database.
 
 ### define.sql_sf_GetElapsedTimeUTC
  <BR/>
-ALTER FUNCTION "define"."sql_sf_GetElapsedTimeUTC"() <BR/>
-returns real <BR/>
-not deterministic <BR/>
-begin <BR/>
-  declare "RetVal" real; <BR/>
-  set "RetVal" = (select "DATEDIFF"("millisecond","DATETIME"('1970-01-01 00:00:00.000'),current utc timestamp)); <BR/>
-  return "RetVal" <BR/>
-end <BR/>
+CREATE OR REPLACE FUNCTION "define"."sql_sf_GetElapsedTimeUTC"() <BR/>
+RETURNS BIGINT  -- more natural than REAL for milliseconds <BR/>
+NOT DETERMINISTIC <BR/>
+BEGIN <BR/>
+    DECLARE retval BIGINT; <BR/>
+    -- DATEDIFF in SQL Anywhere returns an integer value directly <BR/>
+    SET retval = DATEDIFF( <BR/>
+        millisecond, <BR/>
+        TIMESTAMP '1970-01-01 00:00:00',   -- Unix epoch <BR/>
+        CURRENT UTC TIMESTAMP <BR/>
+    ); <BR/>
+    RETURN retval; <BR/>
+END; <BR/>
  <BR/>
 
 ### define.sql_sf_MakeGUID

@@ -11,7 +11,7 @@ The internet might have additional examples available.
 ## Engine: MYSQL
 
 ## Engine: PostgreSQL
-These script examples are from one of my PostgreSQL application database.
+These script examples are from one of my PostgreSQL application databases.
 
 ### define.ryb_sf_getelapsedtimeutc()
  <BR/>
@@ -87,6 +87,7 @@ GRANT EXECUTE ON FUNCTION define.ryb_sf_random_string(integer) TO res_dba WITH G
  <BR/>
 
 ## Engine: SQLAnywhere
+These have been tested out in an SQLAnywhere database.
 
 ### define.sql_sf_GetElapsedTimeUTC
  <BR/>

@@ -11,6 +11,16 @@ It will be appreciated, by the folks getting started on their particular SQL eng
 ## Engine: Mimer
 Created with ChatGPT from PostgreSQL example. NOT TESTED!
 
+### ryb_sf_getelapsedtimeutc ()
+ <BR/>
+CREATE FUNCTION ryb_sf_getelapsedtimeutc () <BR/>
+RETURNS BIGINT <BR/>
+AS <BR/>
+BEGIN <BR/>
+    RETURN SECS_BETWEEN(TIMESTAMP '1970-01-01 00:00:00', CURRENT_TIMESTAMP(0) AT TIME ZONE UTC) * 1000; <BR/>
+END; <BR/>
+ <BR/>
+
 ### define.ryb_sf_makeguid
  <BR/>
 -- Drop existing function if it exists <BR/>
@@ -39,6 +49,17 @@ END; <BR/>
 
 ## Engine: MSSQL
 Created with ChatGPT from PostgreSQL example. NOT TESTED!
+
+### dbo.ryb_sf_getelapsedtimeutc()
+ <BR/>
+CREATE FUNCTION dbo.ryb_sf_getelapsedtimeutc() <BR/>
+RETURNS BIGINT <BR/>
+AS <BR/>
+BEGIN <BR/>
+    RETURN DATEDIFF_BIG(MILLISECOND, '1970-01-01 00:00:00', SYSUTCDATETIME()); <BR/>
+END; <BR/>
+GO <BR/>
+ <BR/>
 
 ### define.ryb_sf_makeguid
  <BR/>
@@ -74,6 +95,18 @@ GO <BR/>
 
 ## Engine: MYSQL
 Created with ChatGPT from PostgreSQL example. NOT TESTED!
+
+### ryb_sf_getelapsedtimeutc()
+ <BR/>
+DELIMITER // <BR/>
+CREATE FUNCTION ryb_sf_getelapsedtimeutc() <BR/>
+RETURNS BIGINT <BR/>
+DETERMINISTIC <BR/>
+BEGIN <BR/>
+    RETURN UNIX_TIMESTAMP(UTC_TIMESTAMP(6)) * 1000; <BR/>
+END// <BR/>
+DELIMITER ; <BR/>
+ <BR/>
 
 ### ryb_sf_makeguid
  <BR/>

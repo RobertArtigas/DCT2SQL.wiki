@@ -252,6 +252,26 @@ BEGIN <BR/>
 END; <BR/>
  <BR/>
 
+## define.sql_sf_GetCurrentTimeInElapsedUTC
+ <BR/>
+CREATE OR REPLACE FUNCTION "define"."sql_sf_GetCurrentTimeInElapsedUTC"( IN "xDate" TIMESTAMP ) <BR/>
+RETURNS BIGINT <BR/>
+NOT DETERMINISTIC <BR/>
+BEGIN <BR/>
+    -- Convert the supplied local timestamp to UTC by applying the current local→UTC offset (in minutes), <BR/>
+    -- then return milliseconds since the Unix epoch. <BR/>
+    DECLARE epoch    TIMESTAMP DEFAULT TIMESTAMP '1970-01-01 00:00:00'; <BR/>
+    DECLARE utc_ts   TIMESTAMP; <BR/>
+    -- Offset = DATEDIFF(minute, local, UTC)  (typically negative in US time zones) <BR/>
+    SET utc_ts = DATEADD( <BR/>
+        minute, <BR/>
+        DATEDIFF( minute, CURRENT TIMESTAMP, CURRENT UTC TIMESTAMP ), <BR/>
+        "xDate" <BR/>
+    ); <BR/>
+    RETURN DATEDIFF( millisecond, epoch, utc_ts ); <BR/>
+END; <BR/>
+ <BR/>
+
 ##
 
 [Code](https://github.com/RobertArtigas/DCT2SQL) 

@@ -9,10 +9,94 @@ If you want to contribute something to the scripts of the supported DCT2SQL back
 It will be appreciated, by the folks getting started on their particular SQL engine backend.
 
 ## Engine: Mimer
+Created with ChatGPT from PostgreSQL example. NOT TESTED!
+
+### define.ryb_sf_makeguid
+ <BR/>
+-- Drop existing function if it exists <BR/>
+DROP FUNCTION IF EXISTS define.ryb_sf_makeguid; <BR/>
+-- Optionally, create the schema if needed (depending on your permissions) <BR/>
+-- CREATE SCHEMA define; <BR/>
+CREATE FUNCTION define.ryb_sf_makeguid() <BR/>
+    RETURNS VARCHAR(16) <BR/>
+    -- You may specify DETERMINISTIC or NOT DETERMINISTIC as needed <BR/>
+    MODIFIES SQL DATA <BR/>
+BEGIN <BR/>
+    DECLARE chars VARCHAR(36) := '0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ'; <BR/>
+    DECLARE result VARCHAR(16) := ''; <BR/>
+    DECLARE i INT := 1; <BR/>
+    DECLARE pos INT; <BR/>
+    REPEAT <BR/>
+        -- Generate a random float between 0 and 1  <BR/>
+        -- Multiply by length (36), use CEILING to get a position 1..36 <BR/>
+        SET pos = CEILING(RAND() * 36); <BR/>
+        SET result = result || SUBSTRING(chars FROM pos FOR 1); <BR/>
+        SET i = i + 1; <BR/>
+    UNTIL i > 16 END REPEAT; <BR/>
+    RETURN result; <BR/>
+END; <BR/>
+ <BR/>
 
 ## Engine: MSSQL
 
+-- Drop if exists
+IF OBJECT_ID('define.ryb_sf_makeguid', 'FN') IS NOT NULL
+    DROP FUNCTION define.ryb_sf_makeguid;
+GO
+ 
+-- Create the schema if needed
+IF NOT EXISTS (SELECT * FROM sys.schemas WHERE name = 'define')
+    EXEC('CREATE SCHEMA define');
+GO
+ 
+-- Create the function
+CREATE FUNCTION define.ryb_sf_makeguid()
+RETURNS NVARCHAR(50)
+AS
+BEGIN
+    DECLARE @chars NVARCHAR(36) = '0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ';
+    DECLARE @result NVARCHAR(50) = '';
+    DECLARE @i INT = 1;
+ 
+    WHILE @i <= 16
+    BEGIN
+        -- Random number 1–36
+        DECLARE @pos INT = CAST(RAND(CHECKSUM(NEWID())) * 36 + 1 AS INT);
+        SET @result = @result + SUBSTRING(@chars, @pos, 1);
+        SET @i += 1;
+    END
+ 
+    RETURN @result;
+END;
+GO
+
 ## Engine: MYSQL
+
+-- Drop if exists
+DROP FUNCTION IF EXISTS ryb_sf_makeguid;
+ 
+DELIMITER $$
+ 
+CREATE FUNCTION ryb_sf_makeguid()
+RETURNS VARCHAR(16)
+DETERMINISTIC
+BEGIN
+    DECLARE chars VARCHAR(36) DEFAULT '0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ';
+    DECLARE result VARCHAR(16) DEFAULT '';
+    DECLARE i INT DEFAULT 1;
+    DECLARE pos INT;
+ 
+    WHILE i <= 16 DO
+        -- RAND() returns 0 ≤ x < 1, multiply by 36 → 0–35
+        SET pos = FLOOR(RAND() * 36) + 1; 
+        SET result = CONCAT(result, SUBSTRING(chars, pos, 1));
+        SET i = i + 1;
+    END WHILE;
+ 
+    RETURN result;
+END$$
+ 
+DELIMITER ;
 
 ## Engine: PostgreSQL
 These script examples are from one of my PostgreSQL application databases.

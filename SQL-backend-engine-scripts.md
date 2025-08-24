@@ -8,6 +8,9 @@ Over time, more scripts should make it to these Wiki pages.
 If you want to contribute something to the scripts of the supported DCT2SQL backends, your name will be listed as the contributor.
 It will be appreciated, by the folks getting started on their particular SQL engine backend.
 
+Please verify and test these scripts in your own SQL engine backend implementation.
+Some of these scripts have been rewriten by ChatGPT into new scripts.
+
 ## Engine: Mimer
 Created with ChatGPT by Roberto Renz from PostgreSQL example. NOT TESTED!
 

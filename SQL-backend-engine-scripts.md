@@ -228,32 +228,23 @@ end <BR/>
 
 ### define.sql_sf_MakeGUID
  <BR/>
-ALTER FUNCTION "define"."sql_sf_MakeGUID"() <BR/>
-returns char(16) <BR/>
-not deterministic <BR/>
-begin <BR/>
-  declare "RetVal" varchar(16); <BR/>
-  declare "i" integer; <BR/>
-  declare @dow array(36) of char(1) =  <BR/>
-  "array" <BR/>('A','B','C','D','E','F','G','H','I','J','K','L','M','N','O','P','Q','R','S','T','U','V','W','X','Y','Z','0','1','2','3','4','5','6','7','8','9'); <BR/>
-  select @dow [ [ "FLOOR"("RAND"()*36)+1 ] ] <BR/>
-     || @dow [ [ "FLOOR"("RAND"()*36)+1 ] ] <BR/>
-     || @dow [ [ "FLOOR"("RAND"()*36)+1 ] ] <BR/>
-     || @dow [ [ "FLOOR"("RAND"()*36)+1 ] ] <BR/>
-     || @dow [ [ "FLOOR"("RAND"()*36)+1 ] ] <BR/>
-     || @dow [ [ "FLOOR"("RAND"()*36)+1 ] ] <BR/>
-     || @dow [ [ "FLOOR"("RAND"()*36)+1 ] ] <BR/>
-     || @dow [ [ "FLOOR"("RAND"()*36)+1 ] ] <BR/>
-     || @dow [ [ "FLOOR"("RAND"()*36)+1 ] ] <BR/>
-     || @dow [ [ "FLOOR"("RAND"()*36)+1 ] ] <BR/>
-     || @dow [ [ "FLOOR"("RAND"()*36)+1 ] ] <BR/>
-     || @dow [ [ "FLOOR"("RAND"()*36)+1 ] ] <BR/>
-     || @dow [ [ "FLOOR"("RAND"()*36)+1 ] ] <BR/>
-     || @dow [ [ "FLOOR"("RAND"()*36)+1 ] ] <BR/>
-     || @dow [ [ "FLOOR"("RAND"()*36)+1 ] ] <BR/>
-     || @dow [ [ "FLOOR"("RAND"()*36)+1 ] ] into "RetVal"; <BR/>
-  return "RetVal" <BR/>
-end <BR/>
+CREATE OR REPLACE FUNCTION "define"."sql_sf_MakeGUID"() <BR/>
+RETURNS CHAR(16) <BR/>
+NOT DETERMINISTIC <BR/>
+BEGIN <BR/>
+    DECLARE retval  CHAR(16) DEFAULT ''; <BR/>
+    DECLARE i       INTEGER  DEFAULT 1; <BR/>
+    -- Candidate characters: A–Z then 0–9 <BR/>
+    DECLARE chars   LONG VARCHAR DEFAULT 'ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789'; <BR/>
+    DECLARE pick    INTEGER; <BR/>
+    WHILE i <= 16 LOOP <BR/>
+        -- RAND() ∈ [0,1); pick ∈ [1,36] <BR/>
+        SET pick  = FLOOR( RAND() * 36 ) + 1; <BR/>
+        SET retval = retval || SUBSTR( chars, pick, 1 ); <BR/>
+        SET i = i + 1; <BR/>
+    END LOOP; <BR/>
+    RETURN retval; <BR/>
+END; <BR/>
  <BR/>
 
 ##

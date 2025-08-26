@@ -74,7 +74,7 @@ IF OBJECT_ID('dbo.ryb_sf_makeguid', 'FN') IS NOT NULL
 GO 
  
 -- Create the function >
-CREATE FUNCTION define.ryb_sf_makeguid() 
+CREATE FUNCTION dbo.ryb_sf_makeguid() 
 RETURNS NVARCHAR(50) 
 AS 
 BEGIN

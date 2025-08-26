@@ -27,30 +27,30 @@ END;
 
 
 ### define.ryb_sf_makeguid
- <BR/>
--- Drop existing function if it exists <BR/>
-DROP FUNCTION IF EXISTS define.ryb_sf_makeguid; <BR/>
--- Optionally, create the schema if needed (depending on your permissions) <BR/>
--- CREATE SCHEMA define; <BR/>
-CREATE FUNCTION define.ryb_sf_makeguid() <BR/>
-    RETURNS VARCHAR(16) <BR/>
-    -- You may specify DETERMINISTIC or NOT DETERMINISTIC as needed <BR/>
-    MODIFIES SQL DATA <BR/>
-BEGIN <BR/>
-    DECLARE chars VARCHAR(36) := '0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ'; <BR/>
-    DECLARE result VARCHAR(16) := ''; <BR/>
-    DECLARE i INT := 1; <BR/>
-    DECLARE pos INT; <BR/>
-    REPEAT <BR/>
-        -- Generate a random float between 0 and 1  <BR/>
-        -- Multiply by length (36), use CEILING to get a position 1..36 <BR/>
-        SET pos = CEILING(RAND() * 36); <BR/>
-        SET result = result || SUBSTRING(chars FROM pos FOR 1); <BR/>
-        SET i = i + 1; <BR/>
-    UNTIL i > 16 END REPEAT; <BR/>
-    RETURN result; <BR/>
-END; <BR/>
- <BR/>
+<pre>
+-- Drop existing function if it exists
+DROP FUNCTION IF EXISTS define.ryb_sf_makeguid;
+-- Optionally, create the schema if needed (depending on your permissions)
+-- CREATE SCHEMA define;
+CREATE FUNCTION define.ryb_sf_makeguid()
+    RETURNS VARCHAR(16)>
+    -- You may specify DETERMINISTIC or NOT DETERMINISTIC as needed
+    MODIFIES SQL DATA
+BEGIN
+    DECLARE chars VARCHAR(36) := '0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ';
+    DECLARE result VARCHAR(16) := '';
+    DECLARE i INT := 1;
+    DECLARE pos INT;
+    REPEAT
+        -- Generate a random float between 0 and 1
+        -- Multiply by length (36), use CEILING to get a position 1..36
+        SET pos = CEILING(RAND() * 36);
+        SET result = result || SUBSTRING(chars FROM pos FOR 1);
+        SET i = i + 1;
+    UNTIL i > 16 END REPEAT;
+    RETURN result;
+END;
+</pre>
 
 ## Engine: MSSQL
 Created with ChatGPT by Roberto Renz from PostgreSQL example. NOT TESTED!

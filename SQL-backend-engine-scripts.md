@@ -16,14 +16,14 @@ Created with ChatGPT by Roberto Renz from PostgreSQL example. NOT TESTED!
 
 ### ryb_sf_getelapsedtimeutc ()
 
-<pre>
+<pre><code>
 CREATE FUNCTION ryb_sf_getelapsedtimeutc ()
 RETURNS BIGINT
 AS
 BEGIN
     RETURN SECS_BETWEEN(TIMESTAMP '1970-01-01 00:00:00', CURRENT_TIMESTAMP(0) AT TIME ZONE UTC) * 1000;
 END;
-<pre/>
+<code/><pre/>
 <BR/>
 
 

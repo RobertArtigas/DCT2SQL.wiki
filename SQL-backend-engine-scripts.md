@@ -97,180 +97,180 @@ GO
 Created with ChatGPT by Roberto Renz from PostgreSQL example. NOT TESTED!
 
 ### ryb_sf_getelapsedtimeutc()
- <BR/>
-DELIMITER // <BR/>
-CREATE FUNCTION ryb_sf_getelapsedtimeutc() <BR/>
-RETURNS BIGINT <BR/>
-DETERMINISTIC <BR/>
-BEGIN <BR/>
-    RETURN UNIX_TIMESTAMP(UTC_TIMESTAMP(6)) * 1000; <BR/>
-END// <BR/>
-DELIMITER ; <BR/>
- <BR/>
+<pre>
+DELIMITER //
+CREATE FUNCTION ryb_sf_getelapsedtimeutc()
+RETURNS BIGINT
+DETERMINISTIC
+BEGIN
+    RETURN UNIX_TIMESTAMP(UTC_TIMESTAMP(6)) * 1000;
+END//
+DELIMITER ;
+</pre>
 
 ### ryb_sf_makeguid
- <BR/>
--- Drop if exists <BR/>
-DROP FUNCTION IF EXISTS ryb_sf_makeguid; <BR/>
- <BR/>
-DELIMITER $$ <BR/>
- <BR/> 
-CREATE FUNCTION ryb_sf_makeguid() <BR/>
-RETURNS VARCHAR(16) <BR/>
-DETERMINISTIC <BR/>
-BEGIN <BR/>
-    DECLARE chars VARCHAR(36) DEFAULT '0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ'; <BR/>
-    DECLARE result VARCHAR(16) DEFAULT ''; <BR/>
-    DECLARE i INT DEFAULT 1; <BR/>
-    DECLARE pos INT; <BR/>
-    WHILE i <= 16 DO <BR/>
-        -- RAND() returns 0 ≤ x < 1, multiply by 36 → 0–35 <BR/>
-        SET pos = FLOOR(RAND() * 36) + 1;  <BR/>
-        SET result = CONCAT(result, SUBSTRING(chars, pos, 1)); <BR/>
-        SET i = i + 1; <BR/>
-    END WHILE; <BR/>
-    RETURN result; <BR/>
-END$$ <BR/>
-  <BR/>
-DELIMITER ; <BR/>
- <BR/>
+<pre>
+-- Drop if exists
+DROP FUNCTION IF EXISTS ryb_sf_makeguid;
+
+DELIMITER $$
+
+CREATE FUNCTION ryb_sf_makeguid()
+RETURNS VARCHAR(16)
+DETERMINISTIC
+BEGIN
+    DECLARE chars VARCHAR(36) DEFAULT '0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ';
+    DECLARE result VARCHAR(16) DEFAULT '';
+    DECLARE i INT DEFAULT 1;
+    DECLARE pos INT;
+    WHILE i <= 16 DO
+        -- RAND() returns 0 ≤ x < 1, multiply by 36 → 0–35
+        SET pos = FLOOR(RAND() * 36) + 1;
+        SET result = CONCAT(result, SUBSTRING(chars, pos, 1));
+        SET i = i + 1;
+    END WHILE;
+    RETURN result;
+END$$
+
+DELIMITER ;
+</pre>
 
 ## Engine: PostgreSQL
 These script examples are from one of my PostgreSQL application databases.
 
 ### define.ryb_sf_getelapsedtimeutc()
- <BR/>
--- FUNCTION: define.ryb_sf_getelapsedtimeutc() <BR/>
--- DROP FUNCTION define.ryb_sf_getelapsedtimeutc(); <BR/>
-CREATE OR REPLACE FUNCTION define.ryb_sf_getelapsedtimeutc() <BR/>
-    RETURNS bigint <BR/>
-    LANGUAGE 'plpgsql' <BR/>
-    COST 100 <BR/>
-    VOLATILE  <BR/>
-AS $BODY$ <BR/>
+<pre>
+-- FUNCTION: define.ryb_sf_getelapsedtimeutc()
+-- DROP FUNCTION define.ryb_sf_getelapsedtimeutc();
+CREATE OR REPLACE FUNCTION define.ryb_sf_getelapsedtimeutc()
+    RETURNS bigint
+    LANGUAGE 'plpgsql'
+    COST 100
+    VOLATILE
+AS $BODY$
 begin
-  RETURN (   SELECT (EXTRACT(EPOCH FROM (SELECT NOW() AT TIME ZONE 'UTC')) * 1000)   ); <BR/> 
-end <BR/>
-$BODY$; <BR/>
-ALTER FUNCTION define.ryb_sf_getelapsedtimeutc() OWNER TO postgres; <BR/>
-GRANT EXECUTE ON FUNCTION define.ryb_sf_getelapsedtimeutc() TO res_admin; <BR/>
-GRANT EXECUTE ON FUNCTION define.ryb_sf_getelapsedtimeutc() TO postgres; <BR/>
-GRANT EXECUTE ON FUNCTION define.ryb_sf_getelapsedtimeutc() TO PUBLIC; <BR/>
-GRANT EXECUTE ON FUNCTION define.ryb_sf_getelapsedtimeutc() TO res_dba WITH GRANT OPTION; <BR/>
- <BR/>
+  RETURN (   SELECT (EXTRACT(EPOCH FROM (SELECT NOW() AT TIME ZONE 'UTC')) * 1000)   );
+end
+$BODY$;
+ALTER FUNCTION define.ryb_sf_getelapsedtimeutc() OWNER TO postgres;
+GRANT EXECUTE ON FUNCTION define.ryb_sf_getelapsedtimeutc() TO res_admin;
+GRANT EXECUTE ON FUNCTION define.ryb_sf_getelapsedtimeutc() TO postgres;
+GRANT EXECUTE ON FUNCTION define.ryb_sf_getelapsedtimeutc() TO PUBLIC;
+GRANT EXECUTE ON FUNCTION define.ryb_sf_getelapsedtimeutc() TO res_dba WITH GRANT OPTION;
+</pre>
 
 ### define.ryb_sf_makeguid()
- <BR/>
--- FUNCTION: define.ryb_sf_makeguid() <BR/>
--- DROP FUNCTION define.ryb_sf_makeguid(); <BR/>
-CREATE OR REPLACE FUNCTION define.ryb_sf_makeguid() <BR/>
-    RETURNS text <BR/>
-    LANGUAGE 'plpgsql' <BR/>
-    COST 100 <BR/>
-    VOLATILE  <BR/>
-AS $BODY$ <BR/>
-declare <BR/>
-  chars text[] := '{0,1,2,3,4,5,6,7,8,9,A,B,C,D,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X,Y,Z}'; <BR/>
-  result text := ''; <BR/>
-  i integer := 0; <BR/>
-begin <BR/>
-  for i in 1..16 loop <BR/>
-    result := result || chars[ceil(35 * random())]; <BR/>
-  end loop; <BR/>
-  return result; <BR/>
-end; <BR/>
-$BODY$; <BR/>
-ALTER FUNCTION define.ryb_sf_makeguid() OWNER TO postgres; <BR/>
-GRANT EXECUTE ON FUNCTION define.ryb_sf_makeguid() TO res_admin; <BR/>
-GRANT EXECUTE ON FUNCTION define.ryb_sf_makeguid() TO postgres; <BR/>
-GRANT EXECUTE ON FUNCTION define.ryb_sf_makeguid() TO PUBLIC; <BR/>
-GRANT EXECUTE ON FUNCTION define.ryb_sf_makeguid() TO res_dba WITH GRANT OPTION; <BR/>
- <BR/>
+<pre>
+-- FUNCTION: define.ryb_sf_makeguid()
+-- DROP FUNCTION define.ryb_sf_makeguid();
+CREATE OR REPLACE FUNCTION define.ryb_sf_makeguid()
+    RETURNS text
+    LANGUAGE 'plpgsql'
+    COST 100
+    VOLATILE
+AS $BODY$
+declare
+  chars text[] := '{0,1,2,3,4,5,6,7,8,9,A,B,C,D,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X,Y,Z}';
+  result text := '';
+  i integer := 0;
+begin
+  for i in 1..16 loop
+    result := result || chars[ceil(35 * random())];
+  end loop;
+  return result;
+end;
+$BODY$;
+ALTER FUNCTION define.ryb_sf_makeguid() OWNER TO postgres;
+GRANT EXECUTE ON FUNCTION define.ryb_sf_makeguid() TO res_admin;
+GRANT EXECUTE ON FUNCTION define.ryb_sf_makeguid() TO postgres;
+GRANT EXECUTE ON FUNCTION define.ryb_sf_makeguid() TO PUBLIC;
+GRANT EXECUTE ON FUNCTION define.ryb_sf_makeguid() TO res_dba WITH GRANT OPTION;
+</pre>
 
 ### define.ryb_sf_random_string(integer)
 
- <BR/>
--- FUNCTION: define.ryb_sf_random_string(integer) <BR/>
--- DROP FUNCTION define.ryb_sf_random_string(integer); <BR/>
-CREATE OR REPLACE FUNCTION define.ryb_sf_random_string(integer) <BR/>
-    RETURNS text <BR/>
-    LANGUAGE 'sql' <BR/>
-    COST 100 <BR/>
-    VOLATILE  <BR/>
-AS $BODY$ <BR/>
-SELECT array_to_string( ARRAY ( <BR/>
-        SELECT substring( '0123456789abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ'  <BR/>
-          FROM ( ceil(random()*62))::int FOR 1 ) <BR/>
-        FROM generate_series(1, $1) <BR/>
-    ), '' ) <BR/>
-$BODY$; <BR/>
-ALTER FUNCTION define.ryb_sf_random_string(integer) OWNER TO postgres; <BR/>
-GRANT EXECUTE ON FUNCTION define.ryb_sf_random_string(integer) TO res_admin; <BR/>
-GRANT EXECUTE ON FUNCTION define.ryb_sf_random_string(integer) TO postgres; <BR/>
-GRANT EXECUTE ON FUNCTION define.ryb_sf_random_string(integer) TO PUBLIC; <BR/>
-GRANT EXECUTE ON FUNCTION define.ryb_sf_random_string(integer) TO res_dba WITH GRANT OPTION; <BR/>
- <BR/>
+<pre>
+-- FUNCTION: define.ryb_sf_random_string(integer)
+-- DROP FUNCTION define.ryb_sf_random_string(integer);
+CREATE OR REPLACE FUNCTION define.ryb_sf_random_string(integer)
+    RETURNS text
+    LANGUAGE 'sql'
+    COST 100
+    VOLATILE
+AS $BODY$
+SELECT array_to_string( ARRAY (
+        SELECT substring( '0123456789abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ'
+          FROM ( ceil(random()*62))::int FOR 1 )
+        FROM generate_series(1, $1)
+    ), '' ) 
+$BODY$;
+ALTER FUNCTION define.ryb_sf_random_string(integer) OWNER TO postgres;
+GRANT EXECUTE ON FUNCTION define.ryb_sf_random_string(integer) TO res_admin;
+GRANT EXECUTE ON FUNCTION define.ryb_sf_random_string(integer) TO postgres;
+GRANT EXECUTE ON FUNCTION define.ryb_sf_random_string(integer) TO PUBLIC;
+GRANT EXECUTE ON FUNCTION define.ryb_sf_random_string(integer) TO res_dba WITH GRANT OPTION;
+</pre>
 
 ## Engine: SQLAnywhere
 These have been tested out in an SQLAnywhere database and rewriten by ChatGPT.
 
 ### define.sql_sf_GetElapsedTimeUTC
- <BR/>
-CREATE OR REPLACE FUNCTION "define"."sql_sf_GetElapsedTimeUTC"() <BR/>
-RETURNS BIGINT  -- more natural than REAL for milliseconds <BR/>
-NOT DETERMINISTIC <BR/>
-BEGIN <BR/>
-    DECLARE retval BIGINT; <BR/>
-    -- DATEDIFF in SQL Anywhere returns an integer value directly <BR/>
-    SET retval = DATEDIFF( <BR/>
-        millisecond, <BR/>
-        TIMESTAMP '1970-01-01 00:00:00',   -- Unix epoch <BR/>
-        CURRENT UTC TIMESTAMP <BR/>
-    ); <BR/>
-    RETURN retval; <BR/>
-END; <BR/>
- <BR/>
+<pre>
+CREATE OR REPLACE FUNCTION "define"."sql_sf_GetElapsedTimeUTC"()
+RETURNS BIGINT  -- more natural than REAL for milliseconds
+NOT DETERMINISTIC
+BEGIN
+    DECLARE retval BIGINT;
+    -- DATEDIFF in SQL Anywhere returns an integer value directly
+    SET retval = DATEDIFF(
+        millisecond,
+        TIMESTAMP '1970-01-01 00:00:00',   -- Unix epoch
+        CURRENT UTC TIMESTAMP
+    );
+    RETURN retval;
+END;
+</pre>
 
 ### define.sql_sf_MakeGUID
- <BR/>
-CREATE OR REPLACE FUNCTION "define"."sql_sf_MakeGUID"() <BR/>
-RETURNS CHAR(16) <BR/>
-NOT DETERMINISTIC <BR/>
-BEGIN <BR/>
-    DECLARE retval  CHAR(16) DEFAULT ''; <BR/>
-    DECLARE i       INTEGER  DEFAULT 1; <BR/>
-    -- Candidate characters: A–Z then 0–9 <BR/>
-    DECLARE chars   LONG VARCHAR DEFAULT 'ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789'; <BR/>
-    DECLARE pick    INTEGER; <BR/>
-    WHILE i <= 16 LOOP <BR/>
-        -- RAND() ∈ [0,1); pick ∈ [1,36] <BR/>
-        SET pick  = FLOOR( RAND() * 36 ) + 1; <BR/>
-        SET retval = retval || SUBSTR( chars, pick, 1 ); <BR/>
-        SET i = i + 1; <BR/>
-    END LOOP; <BR/>
-    RETURN retval; <BR/>
-END; <BR/>
- <BR/>
+<pre>
+CREATE OR REPLACE FUNCTION "define"."sql_sf_MakeGUID"()
+RETURNS CHAR(16)
+NOT DETERMINISTIC
+BEGIN
+    DECLARE retval  CHAR(16) DEFAULT '';
+    DECLARE i       INTEGER  DEFAULT 1;
+    -- Candidate characters: A–Z then 0–9
+    DECLARE chars   LONG VARCHAR DEFAULT 'ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789';
+    DECLARE pick    INTEGER;
+    WHILE i <= 16 LOOP
+        -- RAND() ∈ [0,1); pick ∈ [1,36]
+        SET pick  = FLOOR( RAND() * 36 ) + 1;
+        SET retval = retval || SUBSTR( chars, pick, 1 );
+        SET i = i + 1;
+    END LOOP;
+    RETURN retval;
+END;
+</pre>
 
 ## define.sql_sf_GetCurrentTimeInElapsedUTC
- <BR/>
-CREATE OR REPLACE FUNCTION "define"."sql_sf_GetCurrentTimeInElapsedUTC"( IN "xDate" TIMESTAMP ) <BR/>
-RETURNS BIGINT <BR/>
-NOT DETERMINISTIC <BR/>
-BEGIN <BR/>
-    -- Convert the supplied local timestamp to UTC by applying the current local→UTC offset (in minutes), <BR/>
-    -- then return milliseconds since the Unix epoch. <BR/>
-    DECLARE epoch    TIMESTAMP DEFAULT TIMESTAMP '1970-01-01 00:00:00'; <BR/>
-    DECLARE utc_ts   TIMESTAMP; <BR/>
-    -- Offset = DATEDIFF(minute, local, UTC)  (typically negative in US time zones) <BR/>
-    SET utc_ts = DATEADD( <BR/>
-        minute, <BR/>
-        DATEDIFF( minute, CURRENT TIMESTAMP, CURRENT UTC TIMESTAMP ), <BR/>
-        "xDate" <BR/>
-    ); <BR/>
-    RETURN DATEDIFF( millisecond, epoch, utc_ts ); <BR/>
-END; <BR/>
- <BR/>
+<pre>
+CREATE OR REPLACE FUNCTION "define"."sql_sf_GetCurrentTimeInElapsedUTC"( IN "xDate" TIMESTAMP )
+RETURNS BIGINT
+NOT DETERMINISTIC
+BEGIN
+    -- Convert the supplied local timestamp to UTC by applying the current local→UTC offset (in minutes),
+    -- then return milliseconds since the Unix epoch.
+    DECLARE epoch    TIMESTAMP DEFAULT TIMESTAMP '1970-01-01 00:00:00';
+    DECLARE utc_ts   TIMESTAMP;
+    -- Offset = DATEDIFF(minute, local, UTC)  (typically negative in US time zones)
+    SET utc_ts = DATEADD(
+        minute,
+        DATEDIFF( minute, CURRENT TIMESTAMP, CURRENT UTC TIMESTAMP ),
+        "xDate"
+    );
+    RETURN DATEDIFF( millisecond, epoch, utc_ts );
+END;
+</pre>
 
 ##
 

@@ -15,14 +15,14 @@ Some of these scripts have been rewriten by ChatGPT into new scripts.
 Created with ChatGPT by Roberto Renz from PostgreSQL example. NOT TESTED!
 
 ### ryb_sf_getelapsedtimeutc ()
- <BR/>
+'''
 CREATE FUNCTION ryb_sf_getelapsedtimeutc () <BR/>
 RETURNS BIGINT <BR/>
 AS <BR/>
 BEGIN <BR/>
     RETURN SECS_BETWEEN(TIMESTAMP '1970-01-01 00:00:00', CURRENT_TIMESTAMP(0) AT TIME ZONE UTC) * 1000; <BR/>
 END; <BR/>
- <BR/>
+'''
 
 ### define.ryb_sf_makeguid
  <BR/>

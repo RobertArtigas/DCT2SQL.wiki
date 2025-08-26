@@ -91,7 +91,7 @@ BEGIN
     RETURN @result; 
 END; 
 GO 
- 
+</pre> 
 
 ## Engine: MYSQL
 Created with ChatGPT by Roberto Renz from PostgreSQL example. NOT TESTED!

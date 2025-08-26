@@ -56,47 +56,42 @@ END;
 Created with ChatGPT by Roberto Renz from PostgreSQL example. NOT TESTED!
 
 ### dbo.ryb_sf_getelapsedtimeutc()
- <BR/>
-CREATE FUNCTION dbo.ryb_sf_getelapsedtimeutc() <BR/>
-RETURNS BIGINT <BR/>
-AS <BR/>
-BEGIN <BR/>
-    RETURN DATEDIFF_BIG(MILLISECOND, '1970-01-01 00:00:00', SYSUTCDATETIME()); <BR/>
-END; <BR/>
-GO <BR/>
- <BR/>
+<pre>
+CREATE FUNCTION dbo.ryb_sf_getelapsedtimeutc()
+RETURNS BIGINT
+AS
+BEGIN
+    RETURN DATEDIFF_BIG(MILLISECOND, '1970-01-01 00:00:00', SYSUTCDATETIME());
+END;
+GO
+</pre>
 
-### define.ryb_sf_makeguid
- <BR/>
--- Drop if exists <BR/>
-IF OBJECT_ID('define.ryb_sf_makeguid', 'FN') IS NOT NULL <BR/>
-    DROP FUNCTION define.ryb_sf_makeguid; <BR/>
-GO <BR/>
-  <BR/>
--- Create the schema if needed <BR/>
-IF NOT EXISTS (SELECT * FROM sys.schemas WHERE name = 'define') <BR/>
-    EXEC('CREATE SCHEMA define'); <BR/>
-GO <BR/>
-  <BR/>
--- Create the function <BR/>
-CREATE FUNCTION define.ryb_sf_makeguid() <BR/>
-RETURNS NVARCHAR(50) <BR/>
-AS <BR/>
-BEGIN <BR/>
-    DECLARE @chars NVARCHAR(36) = '0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ'; <BR/>
-    DECLARE @result NVARCHAR(50) = ''; <BR/>
-    DECLARE @i INT = 1; <BR/>
-    WHILE @i <= 16 <BR/>
-    BEGIN <BR/>
-        -- Random number 1–36 <BR/>
-        DECLARE @pos INT = CAST(RAND(CHECKSUM(NEWID())) * 36 + 1 AS INT); <BR/>
-        SET @result = @result + SUBSTRING(@chars, @pos, 1); <BR/>
-        SET @i += 1; <BR/>
-    END <BR/>
-    RETURN @result; <BR/>
-END; <BR/>
-GO <BR/>
- <BR/>
+### dbo.ryb_sf_makeguid
+<pre>
+-- Drop if exists
+IF OBJECT_ID('dbo.ryb_sf_makeguid', 'FN') IS NOT NULL 
+    DROP FUNCTION dbo.ryb_sf_makeguid; 
+GO 
+ 
+-- Create the function >
+CREATE FUNCTION define.ryb_sf_makeguid() 
+RETURNS NVARCHAR(50) 
+AS 
+BEGIN
+    DECLARE @chars NVARCHAR(36) = '0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ'; 
+    DECLARE @result NVARCHAR(50) = ''; 
+    DECLARE @i INT = 1; 
+    WHILE @i <= 16 
+    BEGIN 
+        -- Random number 1–36 
+        DECLARE @pos INT = CAST(RAND(CHECKSUM(NEWID())) * 36 + 1 AS INT); 
+        SET @result = @result + SUBSTRING(@chars, @pos, 1); 
+        SET @i += 1; 
+    END 
+    RETURN @result; 
+END; 
+GO 
+ 
 
 ## Engine: MYSQL
 Created with ChatGPT by Roberto Renz from PostgreSQL example. NOT TESTED!

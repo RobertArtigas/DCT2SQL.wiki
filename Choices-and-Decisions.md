@@ -128,6 +128,13 @@ These can be used in initialization field in the dictionary.
 [SQL backend engine scripts](https://github.com/RobertArtigas/DCT2SQL/wiki/SQL-backend-engine-scripts)
 
 ## SQL User Roles
+<pre>
+ALTER FUNCTION define.ryb_sf_getelapsedtimeutc() OWNER TO postgres;
+GRANT EXECUTE ON FUNCTION define.ryb_sf_getelapsedtimeutc() TO res_admin;
+GRANT EXECUTE ON FUNCTION define.ryb_sf_getelapsedtimeutc() TO postgres;
+GRANT EXECUTE ON FUNCTION define.ryb_sf_getelapsedtimeutc() TO PUBLIC;
+GRANT EXECUTE ON FUNCTION define.ryb_sf_getelapsedtimeutc() TO res_dba WITH GRANT OPTION;
+</pre>
 
 ???
 

@@ -187,7 +187,7 @@ GRANT EXECUTE ON FUNCTION define.ryb_sf_makeguid() TO PUBLIC;
 GRANT EXECUTE ON FUNCTION define.ryb_sf_makeguid() TO res_dba WITH GRANT OPTION;
 </pre>
 
-### Random_String(integer)
+### Random_String
 
 <pre>
 -- FUNCTION: define.ryb_sf_random_string(integer)

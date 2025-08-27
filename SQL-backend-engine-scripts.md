@@ -17,7 +17,7 @@ Created with ChatGPT by Roberto Renz from PostgreSQL example. NOT TESTED!
 ### GetElapsedTimeUTC
 
 <pre>
-CREATE FUNCTION ryb_sf_getelapsedtimeutc ()
+CREATE FUNCTION define.ryb_sf_getelapsedtimeutc ()
 RETURNS BIGINT
 AS
 BEGIN
@@ -32,6 +32,7 @@ END;
 DROP FUNCTION IF EXISTS define.ryb_sf_makeguid;
 -- Optionally, create the schema if needed (depending on your permissions)
 -- CREATE SCHEMA define;
+
 CREATE FUNCTION define.ryb_sf_makeguid()
     RETURNS VARCHAR(16)>
     -- You may specify DETERMINISTIC or NOT DETERMINISTIC as needed

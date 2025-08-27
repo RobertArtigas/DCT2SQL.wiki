@@ -127,6 +127,10 @@ These can be used in initialization field in the dictionary.
 
 [SQL backend engine scripts](https://github.com/RobertArtigas/DCT2SQL/wiki/SQL-backend-engine-scripts)
 
+## SQL User Roles
+
+???
+
 ##
 
 [Code](https://github.com/RobertArtigas/DCT2SQL) 

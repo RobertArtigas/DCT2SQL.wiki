@@ -14,7 +14,7 @@ Some of these scripts have been rewriten by ChatGPT into new scripts.
 ## Engine: Mimer
 Created with ChatGPT by Roberto Renz from PostgreSQL example. NOT TESTED!
 
-### ryb_sf_getelapsedtimeutc ()
+### getelapsedtimeutc ()
 
 <pre>
 CREATE FUNCTION ryb_sf_getelapsedtimeutc ()
@@ -26,7 +26,7 @@ END;
 </pre>
 
 
-### define.ryb_sf_makeguid
+### makeguid
 <pre>
 -- Drop existing function if it exists
 DROP FUNCTION IF EXISTS define.ryb_sf_makeguid;
@@ -55,7 +55,7 @@ END;
 ## Engine: MSSQL
 Created with ChatGPT by Roberto Renz from PostgreSQL example. NOT TESTED!
 
-### dbo.ryb_sf_getelapsedtimeutc()
+### getelapsedtimeutc()
 <pre>
 CREATE FUNCTION dbo.ryb_sf_getelapsedtimeutc()
 RETURNS BIGINT
@@ -66,7 +66,7 @@ END;
 GO
 </pre>
 
-### dbo.ryb_sf_makeguid
+### makeguid
 <pre>
 -- Drop if exists
 IF OBJECT_ID('dbo.ryb_sf_makeguid', 'FN') IS NOT NULL 
@@ -96,7 +96,7 @@ GO
 ## Engine: MYSQL
 Created with ChatGPT by Roberto Renz from PostgreSQL example. NOT TESTED!
 
-### ryb_sf_getelapsedtimeutc()
+### getelapsedtimeutc()
 <pre>
 DELIMITER //
 CREATE FUNCTION ryb_sf_getelapsedtimeutc()
@@ -108,7 +108,7 @@ END//
 DELIMITER ;
 </pre>
 
-### ryb_sf_makeguid
+### makeguid
 <pre>
 -- Drop if exists
 DROP FUNCTION IF EXISTS ryb_sf_makeguid;
@@ -138,7 +138,7 @@ DELIMITER ;
 ## Engine: PostgreSQL
 These script examples are from one of my PostgreSQL application databases.
 
-### define.ryb_sf_getelapsedtimeutc()
+### getelapsedtimeutc
 <pre>
 -- FUNCTION: define.ryb_sf_getelapsedtimeutc()
 -- DROP FUNCTION define.ryb_sf_getelapsedtimeutc();
@@ -159,7 +159,7 @@ GRANT EXECUTE ON FUNCTION define.ryb_sf_getelapsedtimeutc() TO PUBLIC;
 GRANT EXECUTE ON FUNCTION define.ryb_sf_getelapsedtimeutc() TO res_dba WITH GRANT OPTION;
 </pre>
 
-### define.ryb_sf_makeguid()
+### makeguid
 <pre>
 -- FUNCTION: define.ryb_sf_makeguid()
 -- DROP FUNCTION define.ryb_sf_makeguid();
@@ -187,7 +187,7 @@ GRANT EXECUTE ON FUNCTION define.ryb_sf_makeguid() TO PUBLIC;
 GRANT EXECUTE ON FUNCTION define.ryb_sf_makeguid() TO res_dba WITH GRANT OPTION;
 </pre>
 
-### define.ryb_sf_random_string(integer)
+### random_string(integer)
 
 <pre>
 -- FUNCTION: define.ryb_sf_random_string(integer)
@@ -214,7 +214,7 @@ GRANT EXECUTE ON FUNCTION define.ryb_sf_random_string(integer) TO res_dba WITH G
 ## Engine: SQLAnywhere
 These have been tested out in an SQLAnywhere database and rewriten by ChatGPT.
 
-### define.sql_sf_GetElapsedTimeUTC
+### GetElapsedTimeUTC
 <pre>
 CREATE OR REPLACE FUNCTION "define"."sql_sf_GetElapsedTimeUTC"()
 RETURNS BIGINT  -- more natural than REAL for milliseconds
@@ -231,7 +231,7 @@ BEGIN
 END;
 </pre>
 
-### define.sql_sf_MakeGUID
+### MakeGUID
 <pre>
 CREATE OR REPLACE FUNCTION "define"."sql_sf_MakeGUID"()
 RETURNS CHAR(16)
@@ -252,7 +252,7 @@ BEGIN
 END;
 </pre>
 
-## define.sql_sf_GetCurrentTimeInElapsedUTC
+## GetCurrentTimeInElapsedUTC
 <pre>
 CREATE OR REPLACE FUNCTION "define"."sql_sf_GetCurrentTimeInElapsedUTC"( IN "xDate" TIMESTAMP )
 RETURNS BIGINT

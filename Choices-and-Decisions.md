@@ -10,7 +10,7 @@ If you are a small to medium Clarion shop or a single person developer and suppo
 
 The most important part of the **conversion criteria** is your _customer base_. They just want to use your solution to run their business with the minimum amount of training and effort. You provide manuals and support. You provide periodic releases to update the software if their yearly subscription is up-to-date. Table conversions are taken care off automatically by the software. They have read the part of the manual that shows how to do backups and do not skip the prompt to do a backup to a different location, backing up every day. If they are small businesses, they have no IT staff.
 
-If you go and replace your ISAM solution for an SQL solution, you have just added a level of complexity to the backup and support issues. 
+**If you go and replace your ISAM solution for an SQL solution, you have just added a level of complexity to the backup and support issues. **
 
 So make sure you have easy ways for your customer base to deal with these issues. As much as you can, have automated everything with a backup to another location. Have some programs or utilities that can do diagnostics on the hardware, devices, and network. Make sure you have the up-to-date configurations of your customers. There will be a need to think about these things up front, before you start rolling out conversion installs.
     
@@ -24,9 +24,9 @@ Consider your short term, medium term, and long term; goals and choices.
 
 ## SQL engine backend
 
-Your first decision will be what SQL engine backend you will choose. Your options are **PostgreSQL**, **MySQL**, **MSSQL**, **SQLAnywhere**, and **Mimer**. These templates have been around since _**1998-1999**_ when they were started for doing conversions at that time for a few individuals. They were refactored in **2018**. The dates are below. You need something else, you can choose to take the templates and build the option for your preferred engine. 
+Your first decision will be what SQL engine backend you will choose. Your options when using the **DCT2SQL** templates are **PostgreSQL**, **MySQL**, **MSSQL**, **SQLAnywhere**, and **Mimer**. These templates have been around since _**1998-1999**_ when they were started for doing conversions at that time for a few individuals. They were refactored in **2018**. The dates are below. You need something else, you can choose to take the templates and build the option for your preferred engine. 
 
-**They are free, they are MIT license, they have documentation, and they are not officially supported.** I will answer questions on the forums, and will continue enhancing the documentation as time allows. I will accept new engine backend submissions, corrections, and enhancements to the templates to evaluate. **IF** and **WHEN** they make it to the official **DCT2SQL** installer, it will be at my discretion, choice, and timing. 
+**They are free, they are MIT license, they have documentation, and they are not officially supported.** I will answer questions on the forums, and will continue enhancing the documentation and templates as time allows. I will accept new engine backend submissions, corrections, and enhancements to the templates to evaluate. **IF** and **WHEN** they make it to the official **DCT2SQL** installer, it will be at my discretion, choice, and timing. 
 
 These are production level tools that I created for myself, support for myself, and use periodically. They took a while to build. 
 

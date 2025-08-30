@@ -19,7 +19,7 @@ CREATE TABLE calendar (
 )
 ;
 GO
-<pre\>
+</pre>
 
 ## Engine: MSSQL
 

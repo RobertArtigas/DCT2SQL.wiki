@@ -1,5 +1,9 @@
 There might be some additional backend engine SQL specific that you might need for initializing fields from the SQL side.
-Something that returns a **UTC timestamp** and something that returns a **GUID/UUID** in 16 bytes.
+
+Something that returns a **UTC timestamp** and something that returns a **GUID/UUID** in 16 bytes, are very basic scripts.
+The **GUID/UUID** implementations being shown here are Capersoft's implementation of a printable **GUID/UUID**s.
+Most SQL backend engine have traditional **GUID/UUID** implementations.
+
 I mostly work with PostgreSQL so I can show the ones that I use.
 You can use them as examples to build your own for your backend using ChatGPT, Claude, or any other AI coder.
 The internet might have additional examples available.

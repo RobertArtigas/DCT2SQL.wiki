@@ -120,7 +120,7 @@ CREATE TABLE calendar (
  ,calendar_name                                                                              CHAR(240)            DEFAULT 'Gregorian Calendar'
 )
 ;
-</pre?
+</pre>
 
 ##
 

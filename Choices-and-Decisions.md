@@ -130,15 +130,27 @@ These can be used in initialization field in the dictionary.
 [SQL backend engine scripts](https://github.com/RobertArtigas/DCT2SQL/wiki/SQL-backend-engine-scripts)
 
 ## SQL User Roles
+You are going to have users that log in (email and Password) to use your database. These users will have roles and permisions. The permissions will be given with the use of the **grant** SQL command. Below you will find a few **grant** permissions from one of my database implementations.
+
+It shows **grant**ing permission to excecute a PostgreSQL function to several users.
+
 <pre>
 ALTER FUNCTION define.ryb_sf_getelapsedtimeutc() OWNER TO postgres;
-GRANT EXECUTE ON FUNCTION define.ryb_sf_getelapsedtimeutc() TO res_admin;
 GRANT EXECUTE ON FUNCTION define.ryb_sf_getelapsedtimeutc() TO postgres;
-GRANT EXECUTE ON FUNCTION define.ryb_sf_getelapsedtimeutc() TO PUBLIC;
 GRANT EXECUTE ON FUNCTION define.ryb_sf_getelapsedtimeutc() TO res_dba WITH GRANT OPTION;
+GRANT EXECUTE ON FUNCTION define.ryb_sf_getelapsedtimeutc() TO res_admin;
+GRANT EXECUTE ON FUNCTION define.ryb_sf_getelapsedtimeutc() TO PUBLIC;
 </pre>
 
-???
+Above, the user names are after the 'TO' word. The 'postgres' user is the name used to create the original database.
+There is a dba (database administrator) that also can **grant** permissions. 
+There is a addministrator with no **grant** permissions.
+
+Depending on your company hierarchy, or responsabilities levels, or deparments, you might have additional areas where areas of functionality or tables might have persmissions or not. You might not want _accounting_ have permission to access the _human resources_ areas.
+
+Finally, you have the **PUBLIC** area for tables that are available to all guests that might not be logged on. 
+
+What ever choices you make here, you should choose to read about the **grant** for your specific backend engine implementation. 
 
 ##
 

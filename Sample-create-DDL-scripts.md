@@ -19,16 +19,12 @@
 ##
 ###
 
-**DOGS** <br/>
- <br/>
-Dogs die. But dogs live, too. <br/>
-Right up until they die, they live. <br/>
-They live brave, beautiful lives. <br/>
-They protect their families. And love us. <br/>
-And make our lives a little brighter. <br/>
-And they don't waste time <br/>
-being afraid of tomorrow. <br/>
- <br/>
-_Dan Gemeinhart_ <br/>
+"Erosion always begins at the edges. It never announces itself as collapse; it sneaks in as compromise. That’s why vigilance is not paranoia—it’s stewardship." <BR/>
+_- Unknown_
+##
+###
+
+"Decompression matters. The quiet time, the unstructured hours, are not luxuries but fuel. Protect them ruthlessly, because they are the system that sustains you." <BR/>
+_- Robert Greene_
 
 ##

@@ -2,8 +2,8 @@ There might be some additional backend engine SQL specific that you might need f
 
 Something that returns a **UTC timestamp** and something that returns a **GUID/UUID** in 16 bytes, are very basic scripts.
 
-The **GUID/UUID** implementations being shown here are Capersoft's implementation of a printable **GUID/UUID**s.
-Most SQL backend engine have traditional **GUID/UUID** implementations.
+_The **GUID/UUID** implementations being shown here are Capersoft's implementation of a printable **GUID/UUID**s._
+_Most SQL backend engine have traditional **GUID/UUID** implementations._
 
 I mostly work with PostgreSQL so I can show the ones that I use.
 You can use them as examples to build your own for your backend using ChatGPT, Claude, or any other AI coder.

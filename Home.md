@@ -31,7 +31,7 @@ Whether you’re awake to it or not, **you and your environment are the same thi
 _Jedvaita: The Way the World Unfolds_
 
 ##
-##
+###
 
 "A lie can travel halfway around the world while the truth is putting on its shoes".
 _Mark Twain_

@@ -1,5 +1,25 @@
 
 ## Engine: Mimer
+<pre>
+CREATE TABLE calendar (
+  ts                                                                                         FLOAT
+ ,sts                                                                                        FLOAT
+ ,dts                                                                                        FLOAT
+ ,encryptionversion                                                                          INTEGER
+ ,guid                                                                                       VARCHAR(16)          NOT NULL
+ ,date_update                                                                                DATE
+ ,time_update                                                                                TIME
+ ,user_update                                                                                VARCHAR(20)
+ ,guid_le                                                                                    VARCHAR(16)
+ ,active_flag                                                                                VARCHAR(1)           NOT NULL
+ ,le                                                                                         VARCHAR(3)
+ ,p_order                                                                                    SMALLINT             NOT NULL
+ ,calendar_code                                                                              VARCHAR(9)
+ ,calendar_name                                                                              VARCHAR(240)
+)
+;
+GO
+<\pre>
 
 ## Engine: MSSQL
 

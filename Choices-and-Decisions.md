@@ -144,7 +144,7 @@ GRANT EXECUTE ON FUNCTION define.ryb_sf_getelapsedtimeutc() TO PUBLIC;
 
 Above, the user names are after the 'TO' word. The 'postgres' user is the name used to create the original database.
 There is a dba (database administrator) that also can **grant** permissions. 
-There is a addministrator with no **grant** permissions.
+There is a addministrator with **no grant** permissions.
 
 Depending on your company hierarchy, or responsabilities levels, or deparments, you might have additional areas where areas of functionality or tables might have persmissions or not. You might not want _accounting_ have permission to access the _human resources_ areas.
 

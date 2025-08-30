@@ -146,7 +146,7 @@ Above, the user names are after the 'TO' word. The 'postgres' user is the name u
 There is a dba (database administrator) that also can **grant** permissions. 
 There is a addministrator with **no grant** permissions.
 
-Depending on your company hierarchy, or responsabilities levels, or deparments, you might have additional areas where areas of functionality or tables might have persmissions or not. You might not want _accounting_ have permission to access the _human resources_ areas.
+Depending on your company hierarchy, or responsabilities levels, or deparments, you might have additional areas of functionality or tables have persmissions or not. You might not want _accounting_ to have permission to access the _human resources_ areas.
 
 Finally, you have the **PUBLIC** area for tables that are available to all guests that might not be logged on. 
 

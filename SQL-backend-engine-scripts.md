@@ -1,6 +1,7 @@
 There might be some additional backend engine SQL specific that you might need for initializing fields from the SQL side.
 
 Something that returns a **UTC timestamp** and something that returns a **GUID/UUID** in 16 bytes, are very basic scripts.
+
 The **GUID/UUID** implementations being shown here are Capersoft's implementation of a printable **GUID/UUID**s.
 Most SQL backend engine have traditional **GUID/UUID** implementations.
 

@@ -33,6 +33,6 @@ _Jedvaita: The Way the World Unfolds_
 ##
 ###
 
-"A lie can travel halfway around the world while the truth is putting on its shoes".
+"A lie can travel halfway around the world while the truth is putting on its shoes". <BR/>
 _Mark Twain_
 ##

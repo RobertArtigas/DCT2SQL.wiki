@@ -32,15 +32,15 @@ CREATE TABLE dbo.calendar (
  ,sts                                      FLOAT                DEFAULT 0
  ,dts                                      FLOAT                DEFAULT 0
  ,encryptionversion                        INTEGER              DEFAULT 0
- ,guid                                     VARCHAR(16)          NOT NULL DEFAULT '[GUIDPKEY]'
+ ,guid                                     CHAR(16)             NOT NULL DEFAULT ''
  ,date_update                              DATE                 DEFAULT convert(date,sysdatetime())
  ,time_update                              TIME                 DEFAULT convert(time,sysdatetime())
- ,user_update                              VARCHAR(20)          DEFAULT current_user
- ,guid_le                                  VARCHAR(16)          DEFAULT ''
- ,active_flag                              VARCHAR(1)           NOT NULL DEFAULT 'A'
- ,le                                       VARCHAR(3)           DEFAULT 'ENG'
+ ,user_update                              CHAR(20)             DEFAULT current_user
+ ,guid_le                                  CHAR(16)             DEFAULT ''
+ ,active_flag                              CHAR(1)              NOT NULL DEFAULT 'A'
+ ,le                                       CHAR(3)              DEFAULT 'ENG'
  ,p_order                                  SMALLINT             NOT NULL DEFAULT 100
- ,calendar_code                            VARCHAR(9)           DEFAULT 'GRE'
+ ,calendar_code                            CHAR(9)              DEFAULT 'GRE'
  ,calendar_name                            VARCHAR(240)         DEFAULT 'Gregorian Calendar'
 )
 GO
@@ -108,7 +108,7 @@ CREATE TABLE calendar (
  ,sts                                      FLOAT                DEFAULT 0
  ,dts                                      FLOAT                DEFAULT 0
  ,encryptionversion                        INTEGER              DEFAULT 0
- ,guid                                     CHAR(16)             NOT NULL DEFAULT '[GUIDPKEY]'
+ ,guid                                     CHAR(16)             NOT NULL DEFAULT ''
  ,date_update                              DATE                 DEFAULT current date
  ,time_update                              TIME                 DEFAULT current time
  ,user_update                              CHAR(20)             DEFAULT current user

@@ -10,7 +10,7 @@ You can use them as examples to build your own for your backend using ChatGPT, C
 The internet might have additional examples available.
 
 Over time, more scripts should make it to these Wiki pages. 
-If you want to contribute something to the scripts of the supported DCT2SQL backends, your name will be listed as the contributor.
+If you want to contribute something to the scripts of the supported _**DCT2SQL**_ backends, your name will be listed as the contributor.
 It will be appreciated, by the folks getting started on their particular SQL engine backend.
 
 Please verify and test these scripts in your own SQL engine backend implementation.

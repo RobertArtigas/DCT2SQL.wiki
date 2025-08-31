@@ -24,15 +24,15 @@ Consider your short term, medium term, and long term; goals and choices.
 
 ## SQL engine backend
 
-Your first decision will be what SQL engine backend you will choose. Your options when using the **DCT2SQL** templates are **PostgreSQL**, **MySQL**, **MSSQL**, **SQLAnywhere**, and **Mimer**. These templates have been around since _**1998-1999**_ when they were started for doing conversions at that time for a few individuals. They were refactored in **2018**. The dates are below. You need something else, you can choose to take the templates and build the option for your preferred engine. 
+Your first decision will be what SQL engine backend you will choose. Your options when using the **DCT2SQL** templates are **PostgreSQL**, **MySQL**, **MSSQL**, **SQLAnywhere**, and **Mimer**. These templates have been around since _**1998-1999**_ when they were started for doing conversions at that time for a few individuals. They were refactored in **2018**. The dates are below. You need something else, you can choose to take the templates and build the option for your preferred engine. During **2025** quite a bit of documentation was added. 
 
-**They are free, they are MIT license, they have documentation, and they are not officially supported.** 
+_**They are free, they are MIT license, they have documentation, and they are not officially supported.**_ 
 
 I will answer questions on the forums, and will continue enhancing the documentation and templates as time allows. I will accept new engine backend submissions, corrections, and enhancements to the templates to evaluate. **IF** and **WHEN** they make it to the official **DCT2SQL** installer, it will be at my discretion, choice, and timing. 
 
 These are production level tools that I created for myself, support for myself, and use periodically. They took a while to build. 
 
-**FREE as to cost, copyrighted worldwide, MIT license, create your own as a derivative work, do your own support.**
+_**FREE as to cost, copyrighted worldwide, MIT license, create your own as a derivative work, do your own support.**_
 
 Internally there is a variable called %BaseName that contains the SQL engine backend constant. When the **DCT2SQL** templates were refactored in **2018**, parameters were passed more often. Some of the older engines were not converted, since they were not as popular.
 

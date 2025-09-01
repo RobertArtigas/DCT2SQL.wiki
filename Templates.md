@@ -68,12 +68,15 @@ Usage depends on where you are on your SQL process and how you rather build your
 ### Tab: Options
 * Cosmetic Options -
   * Do DDL table create statement alignment for verification purposes?
+  * Pad Length - Column 40
 * Tables, Fields, Sequences, Indexes, Relations -
   * Add "_" to the end of reserved SQL words?
   * Add "quotes" around SQL names? "Quotes" dependent on backend engine.
   * Make SQL names lower case?
 * Odd and Ends Options -
   * Do not change Clarion LONG to SQL backend DATE and TIME?
+  * Make large STRINGs into CSTRINGs (CHAR -> VARCHAR)? (ON=VARCHAR. OFF=No VARCHAR.)
+  * VARCHAR Length: Convert CHARs to VARCHARs at STRING size of 128
 ### Tab: Strings/Keys/Blobs
 * International Strings -
   * Generate international strings?

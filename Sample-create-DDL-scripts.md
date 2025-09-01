@@ -41,7 +41,7 @@ CREATE TABLE dbo.calendar (
  ,le                                       CHAR(3)              DEFAULT 'ENG'
  ,p_order                                  SMALLINT             NOT NULL DEFAULT 100
  ,calendar_code                            CHAR(9)              DEFAULT 'GRE'
- ,calendar_name                            VARCHAR(240)         DEFAULT 'Gregorian Calendar'
+ ,calendar_name                            CHAR(240)            DEFAULT 'Gregorian Calendar'
 )
 GO
 </pre>

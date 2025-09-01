@@ -47,9 +47,9 @@
 ![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/D2M2_ENG01_POSTGRESQL_08.png)
 ###
 ![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/D2M2_ENG01_POSTGRESQL_09.png)
+<!--
 ###
 ![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/D2M2_ENG01_POSTGRESQL_10.png)
-<!--
 ###
 ![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/D2M2_ENG01_POSTGRESQL_11.png)
 ###

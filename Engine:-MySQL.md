@@ -22,7 +22,7 @@
 ## Combined DDL Script
 
 ###
-![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/D2M2_ENG01_MYSQL_01.png)
+![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/D2M1_ENG00_MYSQL_01.png)
 <!--
 ###
 ![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/D2M2_ENG01_MYSQL_02.png)

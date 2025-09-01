@@ -81,7 +81,8 @@ _- Gary Vaynerchuk_
 "By my blood and by my breath. <br/>
 Where I stand, you stand. <br/>
 Where I fall, you fall. <br/>
-I claim you. I bind you. I choose you.<br/>
+I claim you. I bind you. <br/>
+I choose you.<br/>
 Until the end." <br/>
 _Kalyra - Val'Kor Confederacy_ <br/>
 

@@ -23,23 +23,26 @@
 
 ###
 ![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/D2M2_ENG01_MYSQL_01.png)
+<!--
 ###
 ![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/D2M2_ENG01_MYSQL_02.png)
 ###
 ![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/D2M2_ENG01_MYSQL_03.png)
 ###
 ![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/D2M2_ENG01_MYSQL_04.png)
+-->
 ###
 ![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/D2M2_ENG01_MYSQL_05.png)
 ###
 ![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/D2M2_ENG01_MYSQL_06.png)
+<!--
 ###
 ![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/D2M2_ENG01_MYSQL_07.png)
 ###
 ![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/D2M2_ENG01_MYSQL_08.png)
 ###
 ![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/D2M2_ENG01_MYSQL_09.png)
-
+-->
 ##
 
 [Code](https://github.com/RobertArtigas/DCT2SQL) 

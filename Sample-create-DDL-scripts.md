@@ -1,8 +1,10 @@
 
-The image below comes from the 
+The image below comes from the [Verify GUID Implementation](https://github.com/RobertArtigas/DCT2SQL/wiki/Verify-GUID-Implementation) template utility.
+This shows the audit for the specific **Clarion** table.
 
 ![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/DCT2SQL_UTIL_GUID_61.png)
 
+The DDL scripts that are created from the above table are shown below for the specific SQL backend engines.
 
 ## Engine: Mimer
 <pre>

@@ -1,6 +1,6 @@
 
 The image below comes from the [Verify GUID Implementation](https://github.com/RobertArtigas/DCT2SQL/wiki/Verify-GUID-Implementation) template utility.
-This shows the audit for the specific **Clarion** table.
+This shows the audit for the specific **Clarion** dictionary table.
 
 ![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/DCT2SQL_UTIL_GUID_61.png)
 

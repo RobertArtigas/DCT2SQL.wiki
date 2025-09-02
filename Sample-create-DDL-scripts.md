@@ -1,4 +1,6 @@
 
+The image below comes from the 
+
 ![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/DCT2SQL_UTIL_GUID_61.png)
 
 

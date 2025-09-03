@@ -4,7 +4,7 @@ This shows the audit for the specific **Clarion** dictionary table.
 
 ![A](https://github.com/RobertArtigas/DCT2SQL/blob/master/ImagesWiki/DCT2SQL_UTIL_GUID_61.png)
 
-The DDL scripts that are created from the above dictionary table are shown below for the specific SQL backend engines.
+The DDL scripts that are created from the above **Clarion** dictionary table are shown below for the specific **SQL backend** engines.
 
 ## Engine: Mimer
 <pre>

@@ -148,3 +148,10 @@ _- Unknown_
 _- Robert Greene_
 
 ##
+###
+
+**Si vis pacem, para bellum.** (If you want peace, prepare for war.) <br/>
+_Epitoma Rei Militaris - Publius Flavius Vegetius Renatus_
+
+
+##

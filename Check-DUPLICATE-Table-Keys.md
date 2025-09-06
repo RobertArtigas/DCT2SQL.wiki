@@ -25,3 +25,9 @@ First, you must learn to control your self. The rest follows. Blessed is he who 
 _Robert A. Heinlein_
 
 ##
+###
+
+**History is written by the victors.**
+_- Winston Churchill_
+
+##

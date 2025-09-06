@@ -27,7 +27,7 @@ _Robert A. Heinlein_
 ##
 ###
 
-**History is written by the victors.**
+**History is written by the victors.** <br/>
 _- Winston Churchill_
 
 ##

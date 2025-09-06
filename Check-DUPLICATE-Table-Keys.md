@@ -31,3 +31,9 @@ _Robert A. Heinlein_
 _- Winston Churchill_
 
 ##
+###
+
+The victor will always be the judge, and the vanquished the accused. <br/>
+_Farrar, Straus, 1947 - Nuremberg Diary, G. M. Gilbert_
+
+##

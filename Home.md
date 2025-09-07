@@ -8,7 +8,7 @@ This is where things start for your Clarion conversion from an ISAM access to an
 * [Tools](Tools)
 * [To Do List](To-Do-List)
 * [FeedBack](Feedback)
-* [SQL Places]
+* [SQL Places](SQL-Places)
 
 
 ##

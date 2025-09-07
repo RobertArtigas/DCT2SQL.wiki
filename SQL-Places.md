@@ -2,6 +2,9 @@
 
 ## SQL Places List
 
+ * [Modern SQL](https://modern-sql.com/) 
+ * [Use the Index Luke](https://use-the-index-luke.com/)
+
 ## SQL Books List
 
 

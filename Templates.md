@@ -90,6 +90,8 @@ Usage depends on where you are on your SQL process and how you rather build your
 
 ###
 
+These links will take you to the additional documentation associated with the individual SQL backend engines.
+
 [Engine: Mimer](https://github.com/RobertArtigas/DCT2SQL/wiki/Engine:-Mimer) <BR/>
 [Engine: MSSQL](https://github.com/RobertArtigas/DCT2SQL/wiki/Engine:-MSSQL) <BR/>
 [Engine: MySQL](https://github.com/RobertArtigas/DCT2SQL/wiki/Engine:-MySQL) <BR/>

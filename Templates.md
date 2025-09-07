@@ -14,9 +14,9 @@ That is the "why" reason these before conversion AUDIT templates exist.
 There has been "some" cleaning up of every ISAM dictionary that has been converted to an SQL engine, by everyone that has provided feedback.
 
 [Verify GUID Implementation](https://github.com/RobertArtigas/DCT2SQL/wiki/Verify-GUID-Implementation) <BR/>
-[Verify Data Load Order](https://github.com/RobertArtigas/DCT2SQL/wiki/Verify-Data-Load-Order) <BR/>
 [Verify Table PREFIX Order](https://github.com/RobertArtigas/DCT2SQL/wiki/Verify-Table-Prefix-Order) <BR/>
 [Verify FILE information](https://github.com/RobertArtigas/DCT2SQL/wiki/Verify-File-Information) <BR/>
+[Verify Data Load Order](https://github.com/RobertArtigas/DCT2SQL/wiki/Verify-Data-Load-Order) <BR/>
 
 [Check RESERVED Words](https://github.com/RobertArtigas/DCT2SQL/wiki/Check-RESERVED-Words) <BR/>
 [Check DUPLICATE Table Keys](https://github.com/RobertArtigas/DCT2SQL/wiki/Check-DUPLICATE-Table-Keys) <BR/>

@@ -17,6 +17,18 @@
 
 ##
 ###
+ <br/>
+I keep your breath, and you keep mine <br/>
+I set you free, and you set me free. <br/>
+No claim without consent, <br/>
+No service without choice. <br/>
+In pause, in change, in ending - <br/>
+Our yes, remains the law. <br/>
+_Maid Service - Eloya_ <br/>
+ <br/>
+
+##
+###
 
 
 _In Moria, in Khazad-dûm!_ <br/>

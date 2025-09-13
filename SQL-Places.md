@@ -24,7 +24,7 @@ No claim without consent, <br/>
 No service without choice. <br/>
 In pause, in change, in ending - <br/>
 Our yes, remains the law. <br/>
-**Service - Eloya** <br/>
+_Service - Eloya_ <br/>
 
 ##
 ###

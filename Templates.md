@@ -4,6 +4,7 @@ before you start doing your conversion.
 
 Some templates might become more critical as you implement GUIDs for scalability purposes. 
 Your constraints and rules in your dictionary become more important as you get bigger and scale.
+The cleaner your dictionary, the easier your application development.
 
 ## SQL Pre-Conversion
 

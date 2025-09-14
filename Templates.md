@@ -12,6 +12,7 @@ If you have done a few conversions from ISAM to SQL, experience will have taught
 That is the "why" reason these before conversion AUDIT templates exist. 
 
 There has been "some" cleaning up of every ISAM dictionary that has been converted to an SQL engine, by everyone that has provided feedback.
+You can also choose to run these templates even if you are in an SQL backend engine already. 
 
 [Verify FILE information](https://github.com/RobertArtigas/DCT2SQL/wiki/Verify-File-Information) <BR/>
 [Verify GUID Implementation](https://github.com/RobertArtigas/DCT2SQL/wiki/Verify-GUID-Implementation) <BR/>

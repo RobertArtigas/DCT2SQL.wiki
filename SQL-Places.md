@@ -30,7 +30,7 @@ _Service - Eloya_ <br/>
 ###
 
 
-_[Song of Durin](https://www.youtube.com/watch?v=uxfoa23skHg) (Complete Edition)- Clamavi De Profundis_ <br/>
+_[Song of Durin](https://www.youtube.com/watch?v=uxfoa23skHg) - Clamavi De Profundis_ <br/>
  <br/>
 The world was young, the mountains green, <br/>
 No stain yet on the Moon was seen, <br/>

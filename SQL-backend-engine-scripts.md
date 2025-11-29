@@ -288,7 +288,7 @@ END;
 ##
 ###
  
-_Valhalla Calling - Miracle of Sound_ <br/>
+_[Valhalla Calling](https://video.search.yahoo.com/search/video?fr=mcafee&p=Valhalla+Calling+-+Miracle+of+Sound&type=E210US105G0#id=2&vid=fc31f7f36d93da41c764c709b4512463&action=click) - Miracle of Sound_ <br/>
  <br/>
 [Verse 1] <br/>
 Ships on vigor of the waves are skimming <br/>

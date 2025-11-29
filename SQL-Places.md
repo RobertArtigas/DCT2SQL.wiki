@@ -30,7 +30,7 @@ _Service - Eloya_ <br/>
 ###
 
 
-_In Moria, in Khazad-dûm!_ <br/>
+_[In Moria, in Khazad-dûm!](https://www.youtube.com/watch?v=uxfoa23skHg)_ <br/>
  <br/>
 The world was young, the mountains green, <br/>
 No stain yet on the Moon was seen, <br/>

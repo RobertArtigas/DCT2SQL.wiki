@@ -139,12 +139,16 @@ CREATE TABLE calendar (
 ##
 ###
 
-"Erosion always begins at the edges. It never announces itself as collapse; it sneaks in as compromise. That’s why vigilance is not paranoia—it’s stewardship." <BR/>
+"Erosion always begins at the edges. <BR/>
+It never announces itself as collapse; it sneaks in as compromise. <BR/>
+That’s why vigilance is not paranoia—it’s stewardship." <BR/>
 _- Unknown_
 ##
 ###
 
-"Decompression matters. The quiet time, the unstructured hours, are not luxuries but fuel. Protect them ruthlessly, because they are the system that sustains you." <BR/>
+"Decompression matters. <BR/>
+The quiet time, the unstructured hours, are not luxuries but fuel. <BR/> 
+Protect them ruthlessly, because they are the system that sustains you." <BR/>
 _- Robert Greene_
 
 ##
